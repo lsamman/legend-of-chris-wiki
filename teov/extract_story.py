@@ -9,8 +9,10 @@ def cls(font, color):
     if f.startswith('ArialMT') or f.startswith('Arial'): return 'cl'
     if f.startswith('EBGaramond'): return {'#0000ff': 'gb', '#ff0000': 'gr', '#0f0f0f': 'gk', '#000000': 'gk', '#ff9900': 'go', '#ff5600': 'gO'}.get(c, 'gk')
     if f.startswith('Playfair'): return 'pf'
-    if f.startswith('Lobster'): return 'lob'                           # the word "Freedom"
-    if f.startswith('Georgia'): return {'#ff40c0': 'bp', '#ff9900': 'bo'}.get(c, '')
+    if f.startswith('Lobster'): return 'lob'                           # the word "Freedom", and "WONDERFUL"
+    if f.startswith('Impact'): return 'imp'                            # LEFT RIGHT DEBATE NIGHT
+    if f.startswith('Merriweather'): return 'mw'                       # FIVE FAVORITES
+    if f.startswith('Georgia'): return {'#ff40c0': 'bp', '#ff9900': 'bo'}.get(c, 'gi' if 'Italic' in f else '')
     if f.startswith('ComicSansMS'):
         if c == '#ff0000': return 'red'
         if c == '#ffffff': return 'wh'
@@ -25,7 +27,7 @@ for pn, pg in enumerate(d):
     rows = {}
     for b in pg.get_text('dict')['blocks']:
         if b['type'] == 1:
-            items.append(('img', pn, b['bbox'][1], b['width'], b['height'])); continue
+            items.append(('img', pn, b['bbox'][1], b['bbox'][2] - b['bbox'][0], b['bbox'][3] - b['bbox'][1])); continue
         for l in b['lines']:
             for s in l['spans']:
                 t = s['text'].replace('\x00', '▯')               # a glyph the PDF itself shows as an empty box
@@ -34,14 +36,17 @@ for pn, pg in enumerate(d):
                 if not t: continue
                 y = round(s['origin'][1])
                 key = next((k for k in rows if abs(k - y) <= 3), y)
-                rows.setdefault(key, []).append((s['bbox'][0], s['bbox'][2], cls(s['font'], s['color']), t, s['size']))
+                k = cls(s['font'], s['color'])
+                if k == 'gi' and s['size'] <= 18: k = ''             # Georgia italic is only styled in the big THE JERSEY SYSTEM!!!
+                if s['size'] > 18: k = (k + ' big').strip()
+                rows.setdefault(key, []).append((s['bbox'][0], s['bbox'][2], k, t, s['size']))
     for y, sp in rows.items():
         sp.sort()
         if not ''.join(t for _, _, _, t, _ in sp).strip(): continue
         items.append(('line', pn, y, min(s[0] for s in sp if s[3].strip()), max(s[1] for s in sp if s[3].strip()), [(k, t) for _, _, k, t, _ in sp], max(s[4] for s in sp)))
 items.sort(key=lambda i: (i[1], i[2]))
 ENDS = ('.', '!', '?', '”', '…', '"', ')', ']', '’')
-blocks, cur, prev = [], None, None
+blocks, cur, prev, seen = [], None, None, False
 def flush():
     global cur
     if cur: blocks.append(cur)
@@ -51,14 +56,18 @@ for it in items:
         flush(); blocks.append({'k': 'img', 'w': it[3], 'h': it[4]}); prev = None; continue
     _, pn, y, x0, x1, runs, size = it
     text = ''.join(t for _, t in runs).strip()
-    head = size > 18
+    head = size > 18 and (not seen or bool(re.match(r'chapter \S+:', text, re.I)))
+    if head and re.match(r'chapter \S+:', text, re.I): seen = True
+    big, pbig = size > 18, prev is not None and prev[6] > 18
     brk = cur is None or head or cur.get('head')
     if not brk and prev:
         same = prev[1] == pn
         ended = prev[5].rstrip().endswith(ENDS)
         first = text.split(' ')[0]
-        if same and y - prev[2] > 25: brk = True
+        if same and big and not ended: brk = False         # a display line finishes its sentence, even after a blank line
+        elif same and y - prev[2] > 25 + max(0, size - 12) + max(0, prev[6] - 12): brk = True
         elif not same: brk = ended and prev[4] < 470
+        elif pbig: brk = False                              # and the text after it runs on
         elif prev[4] < 470 and not (len(first) > 22 and not ended): brk = True
     if brk:
         flush(); cur = {'k': 'p', 'runs': [], 'head': head}
@@ -68,7 +77,7 @@ for it in items:
         if glue: cur['runs'][-1][1] = last.rstrip()
         elif not last.endswith(' '): cur['runs'].append(['', ' '])
     for k, t in runs: cur['runs'].append([k, t])
-    prev = (0, pn, y, x0, x1, text)
+    prev = (0, pn, y, x0, x1, text, size)
 flush()
 def tidy(runs):
     o = []
@@ -89,15 +98,28 @@ BOX = [[['', 'CHIPS AHOYETH, LANDF*****S!!!!!']],
        [['', 'IM NOT EATING THIS SHIT! ITS NOT A '], ['bx-b', 'DOUBLE WHOPPER WITH CHEESE'], ['', '!']],
        [['', 'I GUESS BRO']],
        [['', 'HOLY SHIT GO BACK GO BACK GO BACK GO BACK GO BACK GO BACK']],
-       [['', 'OH YEAH, THE ROARING KNIGHT IS '], ['bx-y', 'ROARY OLEARY'], ['', ' LMAO']]]
+       [['', 'OH YEAH, THE ROARING KNIGHT IS '], ['bx-y', 'ROARY OLEARY'], ['', ' LMAO']],
+       [['', 'Hey, guys.']],
+       [['', 'Sorry to keep a '], ['bx-b', 'Legend'], ['', ' in waiting.']],
+       [['', 'Super Smash Bros. for the Wii U.']],
+       [['', '...']],
+       [['', 'New side-quest unlocked.']],
+       [['', 'What the fuck happened here?']],
+       [['', 'ma-ma-ma-ma-ma-ma-ma-ma-ma.']],
+       [['', 'WELCOME FOLKS TO LEFT RIGHT DEBATE NIGHT!!!']]]
+WHO = ['gaster'] * 5 + ['flowery'] * 7 + ['tenna']     # whose face is in each box
+PICS = [('story-island.jpg', 'An island with a small building on top of a hill.', 960, 540),
+        ('story-man-ray.jpg', 'Man Ray, arms raised, floating in a beam of green light.', 474, 359)]
 story = {'title': 'The Epic of Vinny', 'chapters': []}
 SLUG = {'?': 'chapter-prologue'}
-ch, nbox = None, 0
+ch, nbox, npic = None, 0, 0
 for b in blocks:
     if b['k'] == 'img':
-        if b['w'] > 1000: ch['blocks'].append({'k': 'pic', 'file': 'story-island.jpg', 'alt': 'An island with a small building on top of a hill.'})
+        if b['w'] < 2.5 * b['h']:                          # a picture; the text boxes are wide strips
+            f, alt, w, h = PICS[npic]; npic += 1
+            ch['blocks'].append({'k': 'pic', 'file': f, 'alt': alt, 'w': w, 'h': h})
         else:
-            ch['blocks'].append({'k': 'box', 'runs': BOX[nbox], 'text': ''.join(t for _, t in BOX[nbox])}); nbox += 1
+            ch['blocks'].append({'k': 'box', 'who': WHO[nbox], 'runs': BOX[nbox], 'text': ''.join(t for _, t in BOX[nbox])}); nbox += 1
         continue
     runs = tidy(b['runs']); text = ''.join(t for _, t in runs)
     if not text: continue
@@ -105,6 +127,7 @@ for b in blocks:
         m = re.match(r'chapter (\S+):', text, re.I)
         if not m: continue                                   # the title line
         n = m.group(1)
+        runs = [[k.replace('big', '').strip(), t] for k, t in runs]
         ch = {'slug': SLUG.get(n, 'chapter-' + n), 'heading': text, 'hruns': runs, 'blocks': []}; story['chapters'].append(ch); continue
     if ch is None: continue                                  # the byline
     kind = 'quote' if ch['slug'] == 'chapter-prologue' and not ch['blocks'] else 'p'
@@ -131,6 +154,7 @@ for c in story['chapters']:
         if b['k'] == 'p':
             for r in b['runs']: r[1] = r[1].replace('C opium', 'Copium')
             b['text'] = ''.join(t for _, t in b['runs'])
+assert nbox == len(BOX) and npic == len(PICS), ('boxes', nbox, len(BOX), 'pictures', npic, len(PICS))
 json.dump(story, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 for c in story['chapters']:
     print('=====', c['heading'], c['hruns'])

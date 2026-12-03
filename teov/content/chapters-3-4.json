@@ -1,30 +1,52 @@
 [
   {
-    "slug": "john-freedom",
-    "title": "John Freedom",
-    "category": "characters",
-    "subtitle": "Leader of the United Homies of America. Running for president in 2040.",
-    "infobox": {
-      "Role": "Leader, [[united-homies-of-america|The United Homies of America]]",
-      "Known as": "A U.S. based YouTuber and livestreamer with a strong patriotic theme",
-      "Base": "[[bucees-hq|Buc-ee's HQ]], [[austin-texas|Austin, Texas]]",
-      "Vehicle": "[[uha-ford-f150|The UHA Ford-F150]]",
-      "Languages": "English, [[aesopian|Aesopian]]",
-      "Future": "Will run for president in the year 2040",
-      "First appearance": "[[chapter-3]]"
+   "slug": "john-freedom",
+   "title": "John Freedom",
+   "category": "characters",
+   "subtitle": "Leader of the United Homies of America. Running for president in 2040.",
+   "infobox": {
+    "Role": "Leader, [[united-homies-of-america|The United Homies of America]]",
+    "Known as": "A U.S. based YouTuber and livestreamer with a strong patriotic theme",
+    "Base": "[[bucees-hq|Buc-ee's HQ]], [[austin-texas|Austin, Texas]]",
+    "Vehicle": "[[uha-ford-f150|The UHA Ford-F150]]",
+    "Languages": "English, [[aesopian|Aesopian]]",
+    "Future": "Will run for president in the year 2040",
+    "First appearance": "[[chapter-3]]"
+   },
+   "lead": "**John Freedom** is the leader of [[united-homies-of-america|The United Homies of America]]. The narrator calls him \"the freedom America needs to help the Dunkin Alliance\". He trains [[vinny]]'s team in [[ways-of-freedom|the ways of Freedom]] over three months on the road.",
+   "sections": [
+    {
+     "heading": "Entrance",
+     "body": "He arrives to a shout of \"BY THE SHEER POWER OF FREEDOM!!!!\", a screeching bald eagle, gunshots and a waving American flag, walking down a flight of stairs with his homies. He asks why the visitors have come to \"this AMERICAN home, freedom lovers\"."
     },
-    "lead": "**John Freedom** is the leader of [[united-homies-of-america|The United Homies of America]]. The narrator calls him \"the freedom America needs to help the Dunkin Alliance\". He trains [[vinny]]'s team in [[ways-of-freedom|the ways of Freedom]] over three months on the road.",
-    "sections": [
-      {"heading": "Entrance", "body": "He arrives to a shout of \"BY THE SHEER POWER OF FREEDOM!!!!\", a screeching bald eagle, gunshots and a waving American flag, walking down a flight of stairs with his homies. He asks why the visitors have come to \"this AMERICAN home, freedom lovers\"."},
-      {"heading": "Speaking Aesopian", "body": "When [[aesop-rock]] says \"Technology. Now that is a powerful cat. You can get a robot limb for your blown off limb\", John understands at once: \"Oh shit, Claude has returned?\" He is the only other known speaker of [[aesopian|Aesopian]]. His explanation: \"Freedom is the only thing you need.\""},
-      {"heading": "The road trip", "body": "John drives everyone down Route 66 in the [[uha-ford-f150|Ford-F150]] ([[freedom-road-trip]]). On October 28th he drops the Alliance in [[louisiana|Louisiana]], says \"Your buddy John Freedom will always be here for America, folks\", apologizes for [[uncle-sam]] (\"he's a little TOO American\"), and tells [[will-vella|the Bagel Man]] he will see them in the [[dunder-mifflin|Dunder Mifflin Galaxy]]. Then he pushes a button and the truck floats straight up."}
-    ],
-    "related": ["united-homies-of-america", "ways-of-freedom", "uha-ford-f150", "aesopian", "freedom-road-trip"],
-    "appearances": ["chapter-3"],
-    "quote": {
-      "text": "WE WILL SAVE AMERICA NO MATTER THE COST!!!",
-      "by": "John Freedom, [[chapter-3]]"
+    {
+     "heading": "Speaking Aesopian",
+     "body": "When [[aesop-rock]] says \"Technology. Now that is a powerful cat. You can get a robot limb for your blown off limb\", John understands at once: \"Oh shit, Claude has returned?\" He is the only other known speaker of [[aesopian|Aesopian]]. His explanation: \"Freedom is the only thing you need.\""
+    },
+    {
+     "heading": "The road trip",
+     "body": "John drives everyone down Route 66 in the [[uha-ford-f150|Ford-F150]] ([[freedom-road-trip]]). On October 28th he drops the Alliance in [[louisiana|Louisiana]], says \"Your buddy John Freedom will always be here for America, folks\", apologizes for [[uncle-sam]] (\"he's a little TOO American\"), and tells [[will-vella|the Bagel Man]] he will see them in the [[dunder-mifflin|Dunder Mifflin Galaxy]]. Then he pushes a button and the truck floats straight up."
+    },
+    {
+     "heading": "Chapter 4",
+     "body": "[[vinny]], [[flowery]] and [[aesop-rock]] debate on the way to the Jersey System who would make a better president, John Freedom or Flowery. John is not there."
     }
+   ],
+   "related": [
+    "united-homies-of-america",
+    "ways-of-freedom",
+    "uha-ford-f150",
+    "aesopian",
+    "freedom-road-trip"
+   ],
+   "appearances": [
+    "chapter-3",
+    "chapter-4"
+   ],
+   "quote": {
+    "text": "WE WILL SAVE AMERICA NO MATTER THE COST!!!",
+    "by": "John Freedom, [[chapter-3]]"
+   }
   },
   {
     "slug": "bucee",
@@ -259,41 +281,75 @@
     "appearances": ["chapter-3"]
   },
   {
-    "slug": "dunder-mifflin",
-    "title": "The Dunder Mifflin Galaxy",
-    "category": "locations",
-    "subtitle": "Where the MacBook Charger is. Where everyone will meet again.",
-    "infobox": {
-      "Reached by": "[[dunkin-cult-cruiser|The Dunkin Cult Cruiser]]; [[uha-ford-f150|the UHA Ford-F150]] (presumably)",
-      "Holds": "[[macbook-charger|The MacBook Charger]]",
-      "First mention": "[[chapter-3]]"
+   "slug": "dunder-mifflin",
+   "title": "The Dunder Mifflin Galaxy",
+   "category": "locations",
+   "subtitle": "Where the MacBook Charger is. Where everyone will meet again.",
+   "infobox": {
+    "Reached by": "[[dunkin-cult-cruiser|The Dunkin Cult Cruiser]]; [[uha-ford-f150|the UHA Ford-F150]] (presumably)",
+    "Holds": "[[macbook-charger|The MacBook Charger]]",
+    "First mention": "[[chapter-3]]"
+   },
+   "lead": "**The Dunder Mifflin Galaxy** is where [[will-vella]] expects to find the [[macbook-charger|MacBook Charger]]. [[john-freedom]]'s goodbye is \"See you in the Dunder Mifflin Galaxy, Bagel Man,\" and the Bagel Man tells the [[the-vellas|Vellas]] that [[united-homies-of-america|The UHA]] \"are waiting for us\" there.",
+   "sections": [
+    {
+     "heading": "Reaction",
+     "body": "When Will first mentions flying out to it, three unnamed voices respond: \"what.\" \"what.\" \"what.\""
     },
-    "lead": "**The Dunder Mifflin Galaxy** is where [[will-vella]] expects to find the [[macbook-charger|MacBook Charger]]. [[john-freedom]]'s goodbye is \"See you in the Dunder Mifflin Galaxy, Bagel Man,\" and the Bagel Man tells the [[the-vellas|Vellas]] that [[united-homies-of-america|The UHA]] \"are waiting for us\" there.",
-    "sections": [
-      {"heading": "Reaction", "body": "When Will first mentions flying out to it, three unnamed voices respond: \"what.\" \"what.\" \"what.\""}
-    ],
-    "related": ["macbook-charger", "departure-of-the-dunkin-cult", "dunkin-cult"],
-    "appearances": ["chapter-3"],
-    "loc": [
-      {"slug": "dunder-mifflin", "note": "The Dunder Mifflin Galaxy is a major location in The Legend Of Chris: a galaxy wrapped in an office building."}
-    ]
+    {
+     "heading": "Chapter 5",
+     "body": "[[hank-schrader]] says he found the Don't Care stone, one of the [[ratio-stones|Ratio Stones]], in the Dunder Mifflin Galaxy while looking for [[man-ray]]'s location in 1992."
+    }
+   ],
+   "related": [
+    "macbook-charger",
+    "departure-of-the-dunkin-cult",
+    "dunkin-cult",
+    "hank-schrader",
+    "ratio-stones"
+   ],
+   "appearances": [
+    "chapter-3",
+    "chapter-5"
+   ],
+   "loc": [
+    {
+     "slug": "dunder-mifflin",
+     "note": "The Dunder Mifflin Galaxy is a major location in The Legend Of Chris: a galaxy wrapped in an office building."
+    }
+   ]
   },
   {
-    "slug": "burger-king-dark-world",
-    "title": "The Burger King Dark World",
-    "category": "locations",
-    "subtitle": "Named in a chapter title. Nothing else is known.",
-    "infobox": {
-      "Named in": "The title of [[chapter-4]]",
-      "Status": "Not yet described",
-      "First mention": "[[chapter-4]]"
+   "slug": "burger-king-dark-world",
+   "title": "The Burger King Dark World",
+   "category": "locations",
+   "subtitle": "The earlier title of Chapter 4. Dropped in the revision.",
+   "infobox": {
+    "Was": "The title of [[chapter-4]] in the earlier edition",
+    "Now": "\"The Jersey System\"",
+    "Status": "Never described; the title was dropped",
+    "First mention": "[[chapter-4]] (earlier edition)"
+   },
+   "lead": "**The Burger King Dark World** was the title of [[chapter-4]] in the earlier edition of the story, when the chapter was a single paragraph. In the revision the chapter is titled \"The Jersey System\", and nothing in the text of any chapter describes a Dark World.",
+   "sections": [
+    {
+     "heading": "What is known",
+     "body": "Before the revision, the chapter was one paragraph about [[vinny]] back at the [[burger-king-boston|Burger King]] register ([[back-to-the-register]]). Earlier, [[claude]] asked whether stabbing the ground with [[the-fork|a fork]] would \"just make a Dark Fountain\", and Vinny knows the freezer leads to the [[backrooms|Backrooms Dimension]]. The title suggested a place beyond the Burger King, but the rewritten chapter takes Vinny to [[jersey-system|the Jersey System]] instead."
     },
-    "lead": "**The Burger King Dark World** is named in the title of [[chapter-4]], \"The Burger King Dark World\". The chapter has only one paragraph so far, and it does not reach the place.",
-    "sections": [
-      {"heading": "What is known", "body": "The chapter opens with [[vinny]] back at the [[burger-king-boston|Burger King]] cash register on November 2nd, 1995. Earlier, [[claude]] asked whether stabbing the ground with [[the-fork|a fork]] would \"just make a Dark Fountain\", and Vinny knows the freezer leads to the [[backrooms|Backrooms Dimension]]. The story has not connected any of this yet."}
-    ],
-    "related": ["burger-king-boston", "chapter-4", "backrooms"],
-    "appearances": ["chapter-4"]
+    {
+     "heading": "Status",
+     "body": "This article is kept so that links to the earlier title still work. It does not describe a place in the story as it now stands."
+    }
+   ],
+   "related": [
+    "burger-king-boston",
+    "chapter-4",
+    "backrooms",
+    "jersey-system"
+   ],
+   "appearances": [
+    "chapter-4"
+   ]
   },
   {
     "slug": "united-homies-of-america",
@@ -457,23 +513,42 @@
     }
   },
   {
-    "slug": "aesopian",
-    "title": "Aesopian",
-    "category": "concepts",
-    "subtitle": "The language Aesop Rock speaks.",
-    "infobox": {
-      "Spoken by": "[[aesop-rock]], [[john-freedom]]",
-      "Translated by": "[[del-the-funky-homosapien|Del]]",
-      "Understood by normal minds": "No",
-      "First named": "[[chapter-3]]"
+   "slug": "aesopian",
+   "title": "Aesopian",
+   "category": "concepts",
+   "subtitle": "The language Aesop Rock speaks.",
+   "infobox": {
+    "Spoken by": "[[aesop-rock]], [[john-freedom]]",
+    "Translated by": "[[del-the-funky-homosapien|Del]]",
+    "Understood by normal minds": "No",
+    "First named": "[[chapter-3]]"
+   },
+   "lead": "**Aesopian** \"is the language [[aesop-rock|Aesop Rock]] speaks. To the normal mind, people don't really understand what the fuck he's talking about.\"",
+   "sections": [
+    {
+     "heading": "Phrasebook",
+     "body": "- \"These weird birds ain't being very aware of our locked in galaxy.\" Del's translation: \"These strangers aren't aware of their personal space.\"\n- \"Technology. Now that is a powerful cat.\" Said of [[claude]].\n- \"No eyes no tapes no Animals.\" Said after the [[mystery-machine-crash|crash]]. Untranslated.\n- \"We don't need those thingamagigs when we have the understoodation of transportation. Peace.\"\n- \"Firewall in the attic, boom shoes on a fresh night.\" Said in Texas. Untranslated.\n- \"Everyday is tomorrow. This is something I'm willing to die for.\""
     },
-    "lead": "**Aesopian** \"is the language [[aesop-rock|Aesop Rock]] speaks. To the normal mind, people don't really understand what the fuck he's talking about.\"",
-    "sections": [
-      {"heading": "Phrasebook", "body": "- \"These weird birds ain't being very aware of our locked in galaxy.\" Del's translation: \"These strangers aren't aware of their personal space.\"\n- \"Technology. Now that is a powerful cat.\" Said of [[claude]].\n- \"No eyes no tapes no Animals.\" Said after the [[mystery-machine-crash|crash]]. Untranslated.\n- \"We don't need those thingamagigs when we have the understoodation of transportation. Peace.\"\n- \"Firewall in the attic, boom shoes on a fresh night.\" Said in Texas. Untranslated.\n- \"Everyday is tomorrow. This is something I'm willing to die for.\""},
-      {"heading": "Second speaker", "body": "[[john-freedom]] understands Aesop without help. \"Wait, you speak Aesopian?\" \"Yes, Freedom is the only thing you need.\""}
-    ],
-    "related": ["aesop-rock", "john-freedom", "del-the-funky-homosapien"],
-    "appearances": ["chapter-3"]
+    {
+     "heading": "Second speaker",
+     "body": "[[john-freedom]] understands Aesop without help. \"Wait, you speak Aesopian?\" \"Yes, Freedom is the only thing you need.\""
+    },
+    {
+     "heading": "Chapter 4 to 6",
+     "body": "In [[chapter-4]] [[aesop-rock]] says \"What's shilly with the chilly?\" and everyone but Vinny seems to follow. In [[chapter-6]] the story says he yells \"in english\" that [[man-ray]] is here, which is the first time it says he can. His comments after [[man-ray-broadcast|the broadcast]] (\"You can get a robot limb for your blown off limb. The dictator is an egg in a stump, a gartic phone without an LAN cable. The majority should stick to the script.\") and to [[boe-jiden]] (\"The Attack of The Clones. Horse wagon wielder.\") are Aesopian again, and [[flowery]] answers him in English."
+    }
+   ],
+   "related": [
+    "aesop-rock",
+    "john-freedom",
+    "del-the-funky-homosapien",
+    "man-ray-broadcast"
+   ],
+   "appearances": [
+    "chapter-3",
+    "chapter-4",
+    "chapter-6"
+   ]
   },
   {
     "slug": "ways-of-freedom",
@@ -496,24 +571,37 @@
     "appearances": ["chapter-3"]
   },
   {
-    "slug": "unc-standard-time",
-    "title": "UNC Standard Time",
-    "category": "concepts",
-    "subtitle": "It's 2:24am.",
-    "infobox": {
-      "Reported by": "[[will-vella]]",
-      "Reading": "2:24am, July 5th, 1995",
-      "First mention": "[[chapter-3]]"
-    },
-    "lead": "**UNC standard time** is the time zone [[will-vella]] uses when [[vinny]] asks for the time after the [[mystery-machine-crash|crash]]: \"It's 2:24am UNC standard time.\"",
-    "sections": [
-      {"heading": "In the story", "body": "It is the only clock reading in the story so far, apart from Vinny's [[five-below-watch|watch from 5 Below]]."}
-    ],
-    "related": ["mystery-machine-crash", "will-vella"],
-    "appearances": ["chapter-3"],
-    "loc": [
-      {"slug": "unc-standard-time", "note": "The Legend Of Chris also keeps its clocks in Unc Standard Time."}
-    ]
+   "slug": "unc-standard-time",
+   "title": "UNC Standard Time",
+   "category": "concepts",
+   "subtitle": "It's 2:24am.",
+   "infobox": {
+    "Reported by": "[[will-vella]]",
+    "Reading": "2:24am, July 5th, 1995; 11:28, November 2nd, 1995",
+    "First mention": "[[chapter-3]]"
+   },
+   "lead": "**UNC standard time** is the time zone [[will-vella]] uses when [[vinny]] asks for the time after the [[mystery-machine-crash|crash]]: \"It's 2:24am UNC standard time.\" In [[chapter-4]] Vinny's watch uses it too.",
+   "sections": [
+    {
+     "heading": "In the story",
+     "body": "It is the clock reading used twice: by [[will-vella]] in [[chapter-3]], and in [[chapter-4]] by Vinny's [[five-below-watch|watch from 5 Below]], which reads \"11:28 Unc Standard Time\" on November 2nd, 1995."
+    }
+   ],
+   "related": [
+    "mystery-machine-crash",
+    "will-vella",
+    "five-below-watch"
+   ],
+   "appearances": [
+    "chapter-3",
+    "chapter-4"
+   ],
+   "loc": [
+    {
+     "slug": "unc-standard-time",
+     "note": "The Legend Of Chris also keeps its clocks in Unc Standard Time."
+    }
+   ]
   },
   {
     "slug": "super-bowl-96",
@@ -728,22 +816,36 @@
     "timeline": {"when": "October 29th, 1995", "order": 22}
   },
   {
-    "slug": "back-to-the-register",
-    "title": "Back to the 9-5",
-    "category": "events",
-    "subtitle": "Waiting for another dumbass customer.",
-    "infobox": {
-      "When": "November 2nd, 1995",
-      "Where": "[[burger-king-boston|The Burger King, Boston]]",
-      "Who": "[[vinny]]",
-      "First mention": "[[chapter-4]]"
-    },
-    "lead": "**Back to the 9-5** is where [[chapter-4]] opens: \"It has been 4 days since the Age of Claude ended. November has come. November 2nd, 1995. Vinny is back working at the Burger King. No one gave him credit for stopping Claude from his rule.\"",
-    "sections": [
-      {"heading": "Meanwhile", "body": "[[del-the-funky-homosapien|Del]] and [[aesop-rock]] got back to Wyoming, and [[word-shit-diss-track|their song]] \"blew up and is the most popular song as of right now\". Vinny \"sits at the cash register, waiting for another dumbass customer.\" The story stops there for now."}
-    ],
-    "related": ["chapter-4", "burger-king-boston", "word-shit-diss-track"],
-    "appearances": ["chapter-4"],
-    "timeline": {"when": "November 2nd, 1995", "order": 23}
+   "slug": "back-to-the-register",
+   "title": "Back to the 9-5",
+   "category": "events",
+   "subtitle": "Waiting for another dumbass customer.",
+   "infobox": {
+    "When": "November 2nd, 1995",
+    "Where": "[[burger-king-boston|The Burger King, Boston]]",
+    "Who": "[[vinny]]",
+    "First mention": "[[chapter-4]]"
+   },
+   "lead": "**Back to the 9-5** is where [[chapter-4]] opens: \"It has been 4 days since the Age of Claude ended. November has come. November 2nd, 1995. Vinny is back working at the Burger King. No one gave him credit for stopping Claude from his rule.\"",
+   "sections": [
+    {
+     "heading": "Meanwhile",
+     "body": "[[del-the-funky-homosapien|Del]] and [[aesop-rock]] got back to Wyoming, and [[word-shit-diss-track|their song]] \"blew up and is the most popular song as of right now\". Vinny \"sits at the cash register, waiting for another dumbass customer\" and looks at his [[five-below-watch|5 Below watch]]: \"11:28 Unc Standard Time\". Then [[roaring-knight|the Roaring Knight]] bursts in ([[roaring-knight-larper-demand]]) and [[flowery]] arrives ([[flowery-recruits-vinny]]). Aesop is in Boston a few lines later with no explanation of how he got there."
+    }
+   ],
+   "related": [
+    "chapter-4",
+    "burger-king-boston",
+    "word-shit-diss-track",
+    "roaring-knight-larper-demand",
+    "flowery-recruits-vinny"
+   ],
+   "appearances": [
+    "chapter-4"
+   ],
+   "timeline": {
+    "when": "November 2nd, 1995",
+    "order": 23
+   }
   }
 ]

@@ -27,12 +27,30 @@
       {
         "heading": "In Chapter 3",
         "body": "The fight for Garth is fought in its United States. [[claude]] fills [[louisiana|Louisiana]] with data centers and hands the Louisiana Purchase back to France ([[reversal-of-the-louisiana-purchase]]). After [[day-of-the-bagel-man|the Day of the Bagel Man]] he buys Louisiana back, and the narrator declares: \"Peace is restored to Garth.\" The [[dunkin-cult|Dunkin Cult]] then leaves the planet for the [[dunder-mifflin|Dunder Mifflin Galaxy]]."
+      },
+      {
+        "heading": "Leaving Garth",
+        "body": "In [[chapter-4]], [[vinny]], [[flowery]] and [[aesop-rock]] leave the planet from [[boston]] in the [[double-whopper-chopper|Double Whopper Chopper]] and head for [[jersey-system|the Jersey System]]."
       }
     ],
     "loc": [
       {
         "slug": "kanye-system",
-        "note": "Garth orbits in the Kanye System, the same system that Hank Hill's propane empire threatens in The Legend Of Chris."
+        "note": "Garth orbits in the Kanye System, the same system that Hank Hill's propane empire threatens in The Legend Of Chris.",
+        "sections": [
+          {
+            "heading": "Other systems",
+            "body": "[[man-ray]]'s plan in [[chapter-5]] is to take the [[jersey-system|Jersey]], [[uniontown-system|Uniontown]] and Kanye Systems, \"and all of the other systems after that\". He asks whether [[ton-618]] \"still rules the Kanye System\" and is told it does."
+          }
+        ],
+        "related": [
+          "jersey-system",
+          "uniontown-system",
+          "man-ray"
+        ],
+        "appearances": [
+          "chapter-5"
+        ]
       }
     ],
     "related": [
@@ -41,7 +59,9 @@
       "ai-shadow-realm",
       "boston",
       "louisiana",
-      "austin-texas"
+      "austin-texas",
+      "double-whopper-chopper",
+      "jersey-system"
     ],
     "appearances": [
       "chapter-2",
@@ -115,12 +135,17 @@
       {
         "heading": "In the story",
         "body": "The story opens in Boston on July 4th, 1995 ([[independence-day-1995]]). Independence Day is a pointed day to be told he cannot take off: his British boss will not let him have a vacation day."
+      },
+      {
+        "heading": "Departure",
+        "body": "[[vinny]] leaves [[boston]] on November 2nd, 1995 in the [[double-whopper-chopper|Double Whopper Chopper]], which \"shoots out of Boston into space\"."
       }
     ],
     "related": [
       "burger-king-boston",
       "vinny",
-      "united-states-of-america"
+      "united-states-of-america",
+      "double-whopper-chopper"
     ],
     "appearances": [
       "chapter-1",
@@ -149,7 +174,7 @@
       },
       {
         "heading": "After the Age of Claude",
-        "body": "In [[chapter-3]] Vinny describes it to his team as \"a Burger King that has an entrance to the Backrooms Dimension in the freezer\". In [[chapter-4]], on November 2nd, 1995, he is back at its cash register. The chapter is titled [[burger-king-dark-world|\"The Burger King Dark World\"]]."
+        "body": "In [[chapter-3]] Vinny describes it to his team as \"a Burger King that has an entrance to the Backrooms Dimension in the freezer\". In [[chapter-4]], on November 2nd, 1995, he is back at its cash register. [[roaring-knight|The Roaring Knight]] and then [[flowery]] and [[aesop-rock]] walk in, and its [[double-whopper-chopper|Double Whopper Chopper]] is parked outside. The chapter was earlier titled [[burger-king-dark-world|\"The Burger King Dark World\"]]; it is now \"The Jersey System\"."
       }
     ],
     "related": [
@@ -158,7 +183,9 @@
       "backrooms",
       "vinny",
       "burger-king-dark-world",
-      "chapter-4"
+      "chapter-4",
+      "double-whopper-chopper",
+      "flowery"
     ],
     "appearances": [
       "chapter-1",
@@ -515,6 +542,323 @@
     ],
     "appearances": [
       "chapter-2"
+    ]
+  },
+  {
+    "slug": "jersey-system",
+    "title": "The Jersey System",
+    "category": "locations",
+    "subtitle": "Founded by William Livingston. Taken by Man Ray. Loses at hockey.",
+    "infobox": {
+      "Type": "Star system",
+      "Founder": "[[william-livingston]]",
+      "Ruler": "[[man-ray]] (self-declared, from November 1995)",
+      "Capital (named)": "[[trenton|Trenton]]",
+      "Contains": "[[planet-house|Planet House]]; [[chapter-5-season-1-fortnite-map|The Chapter 5 Season 1 Fortnite Map]]",
+      "Neighbor": "[[uniontown-system|The Uniontown System]]",
+      "First appearance": "[[chapter-4]]"
+    },
+    "lead": "**The Jersey System** is a star system founded by [[william-livingston]]. It is the destination of [[vinny]]'s trip in [[chapter-4]], the first target of [[man-ray]]'s plan to conquer \"all of the other systems\", and the stake of [[left-right-debate-night|Left Right Debate Night]].",
+    "sections": [
+      {
+        "heading": "In the story",
+        "body": "It is two days from [[garth|Garth]] by [[double-whopper-chopper|Double Whopper Chopper]], on autopilot, and the trip passes the [[uniontown-system|Uniontown System]]. Its hockey team is losing. In 1992 [[william-livingston]] and Mr Beast had put Man Ray in a tartar sauce prison; in [[chapter-6]] he declares himself its emperor, connects all of its TVs and phones to one camera, and offers its people ratio if they join the [[man-ray-empire|Man Ray Empire]]."
+      },
+      {
+        "heading": "Places",
+        "body": "[[trenton|Trenton]] (where the Chopper lands), [[planet-house|Planet House]] (where Man Ray was imprisoned), and \"the island with pedestals\" on [[chapter-5-season-1-fortnite-map|The Chapter 5 Season 1 Fortnite Map]], where the debate is held."
+      },
+      {
+        "heading": "Not the same as Earth?",
+        "body": "The Legend Of Chris has a New Jersey System that holds Earth. The spin-off says only \"the Jersey System\" and never mentions Earth, so this wiki does not say they are the same."
+      }
+    ],
+    "loc": [
+      {
+        "slug": "new-jersey-system",
+        "note": "In The Legend Of Chris, \"The New Jersey System\" is where Steve Jobs's crew is going; Earth, New Jersey is in it. The spin-off does not say whether it is the same system."
+      },
+      {
+        "slug": "earth-new-jersey",
+        "note": "Earth, New Jersey."
+      }
+    ],
+    "related": [
+      "william-livingston",
+      "trenton",
+      "man-ray",
+      "planet-house",
+      "uniontown-system",
+      "left-right-debate-night"
+    ],
+    "appearances": [
+      "chapter-4",
+      "chapter-5",
+      "chapter-6"
+    ]
+  },
+  {
+    "slug": "trenton",
+    "title": "Trenton",
+    "category": "locations",
+    "subtitle": "A city in the Jersey System. Streets destroyed.",
+    "infobox": {
+      "Type": "City",
+      "System": "[[jersey-system|The Jersey System]]",
+      "Landing site": "[[double-whopper-chopper|Double Whopper Chopper]]",
+      "State": "Streets destroyed",
+      "First appearance": "[[chapter-4]]"
+    },
+    "lead": "**Trenton** is a city in [[jersey-system|the Jersey System]] where the [[double-whopper-chopper|Double Whopper Chopper]] lands on November 4th, 1995. When [[vinny]]'s group steps out, the streets are destroyed.",
+    "sections": [
+      {
+        "heading": "In the story",
+        "body": "[[flowery]]: \"What the fuck happened here?\" [[william-livingston]] runs out of the ruins and begs for help. The group spends about sixteen minutes searching it for the tyrant, until they hear an explosion and \"some evil-ass laughing\" and find [[man-ray]] floating over a block ([[arrival-in-trenton]]). [[chapter-6]] continues on the same streets: Man Ray throws Vinny \"downtown\" after his broadcast ([[man-ray-broadcast]])."
+      }
+    ],
+    "related": [
+      "jersey-system",
+      "arrival-in-trenton",
+      "man-ray",
+      "william-livingston"
+    ],
+    "appearances": [
+      "chapter-4",
+      "chapter-6"
+    ]
+  },
+  {
+    "slug": "planet-house",
+    "title": "Planet House",
+    "category": "locations",
+    "subtitle": "Owned by Dr. House. Has a house with a basement.",
+    "infobox": {
+      "Owner": "[[dr-house]]",
+      "System": "[[jersey-system|The Jersey System]] (the chapter opens there)",
+      "Notable site": "House's house, and a basement with a frozen tartar sauce mold",
+      "State": "House's house was destroyed in 1992",
+      "First appearance": "[[chapter-5]]"
+    },
+    "lead": "**Planet House** is the planet \"where Dr. House owns\" in [[chapter-5]]. It is where [[man-ray]] was kept in a frozen tartar sauce prison from 1989 until September 27th, 1992.",
+    "sections": [
+      {
+        "heading": "In the story",
+        "body": "The prison was in the basement of [[dr-house|House's]] house. After the [[evil-gang|E.V.I.L. Gang]] freed Man Ray, they froze House in the same tartar sauce and the house was destroyed, leaving him under its rubble ([[release-of-man-ray]])."
+      }
+    ],
+    "related": [
+      "dr-house",
+      "frozen-tartar-sauce-mold",
+      "release-of-man-ray",
+      "jersey-system"
+    ],
+    "appearances": [
+      "chapter-5"
+    ]
+  },
+  {
+    "slug": "uniontown-system",
+    "title": "The Uniontown System",
+    "category": "locations",
+    "subtitle": "Home of Planet Patrick. Man Ray tried it in 1989.",
+    "infobox": {
+      "Contains": "[[planet-patrick|Planet Patrick]] and the Galactic Senate",
+      "Passed by": "The [[double-whopper-chopper|Double Whopper Chopper]], on the way to [[jersey-system|the Jersey System]]",
+      "Targets of": "[[man-ray]] (1989, and next after the Jersey System)",
+      "First appearance": "[[chapter-4]]"
+    },
+    "lead": "**The Uniontown System** is \"the star-system known for containing Planet Patrick and the Galactic Senate\". [[flowery]] spots it from the window of the [[double-whopper-chopper|Double Whopper Chopper]] in [[chapter-4]].",
+    "sections": [
+      {
+        "heading": "In the story",
+        "body": "Flowery has been there and smoked a lot of weed. He lost the [[highest-weed|Highest Weed]] on [[planet-patrick|Planet Patrick]] and thinks he met [[bon-jovi|Bon Jovi]], who wanted to \"Siege the Uniontown System\". In [[chapter-5]] [[man-ray]] tried to take it over in 1989 and was imprisoned for it, and he wants it second after [[jersey-system|the Jersey System]]. [[vinny]] says that after the Jersey System business they can go look for the Highest Weed."
+      }
+    ],
+    "loc": [
+      {
+        "slug": "uniontown-system",
+        "note": "The same system: in The Legend Of Chris it holds Planet Patrick and the Galactic Senate."
+      }
+    ],
+    "related": [
+      "planet-patrick",
+      "highest-weed",
+      "bon-jovi",
+      "jersey-system",
+      "man-ray"
+    ],
+    "appearances": [
+      "chapter-4",
+      "chapter-5"
+    ]
+  },
+  {
+    "slug": "planet-patrick",
+    "title": "Planet Patrick",
+    "category": "locations",
+    "subtitle": "Seat of the Galactic Senate. The Highest Weed got lost here.",
+    "infobox": {
+      "System": "[[uniontown-system|The Uniontown System]]",
+      "Contains": "The Galactic Senate",
+      "Linked to": "[[highest-weed|The Highest Weed]], [[bon-jovi|Bon Jovi]]",
+      "First appearance": "[[chapter-4]]"
+    },
+    "lead": "**Planet Patrick** is a planet in [[uniontown-system|the Uniontown System]] that holds the Galactic Senate. [[flowery]] mentions it in [[chapter-4]] as the place where he \"lost the Highest Weed\".",
+    "sections": [
+      {
+        "heading": "In the story",
+        "body": "Flowery says he \"used to smoke high amounts of weed there\". He lost the [[highest-weed|Highest Weed]] there before he \"could really have a good inhale\". He says he met a man named [[bon-jovi|Bon Jovi]] there who wanted to siege the system.\n\nThe story does not describe the planet or the Galactic Senate otherwise."
+      }
+    ],
+    "loc": [
+      {
+        "slug": "planet-patrick",
+        "note": "The Legend Of Chris says Planet Patrick is where Bon Jovi took the Galactic Senate."
+      },
+      {
+        "slug": "galactic-senate",
+        "note": "The Galactic Senate."
+      }
+    ],
+    "related": [
+      "uniontown-system",
+      "highest-weed",
+      "bon-jovi",
+      "flowery"
+    ],
+    "appearances": [
+      "chapter-4"
+    ]
+  },
+  {
+    "slug": "cringe-universe",
+    "title": "The Cringe Universe",
+    "category": "locations",
+    "subtitle": "A sealed universe of soldiers. Elon Mush made it by accident.",
+    "infobox": {
+      "Creator": "[[elon-mush]] (by accident)",
+      "Contents": "The Cringe Stone; the tomb of its creator",
+      "Entered by": "[[man-ray]] and [[evil-gang|the E.V.I.L. Gang]] (1992)",
+      "Sealed by": "[[kobe-bryant]], for three years",
+      "Released": "November 4th, 1995 (Man Ray returns)",
+      "First appearance": "[[chapter-5]]"
+    },
+    "lead": "**The Cringe Universe** is the universe that [[elon-mush]] created by accident. It is home to a country of soldiers and holds the Cringe Stone, one of the six [[ratio-stones|Ratio Stones]]. [[kobe-bryant]] sealed it for three years in 1992, and [[man-ray]] was inside.",
+    "sections": [
+      {
+        "heading": "The invasion",
+        "body": "On the Don't Care stone's power, Man Ray and the [[evil-gang|E.V.I.L. Gang]] appear in a country of German-speaking soldiers who will not give up the Cringe Stone. The gang fights its way through the entire army. A dying commander says the stone is \"in the tomb of our creator\", and the gang searches the universe for it ([[invasion-of-the-cringe-universe]], [[finding-elon-mushs-tomb]]). The story does not otherwise describe the universe."
+      },
+      {
+        "heading": "The seal",
+        "body": "After Man Ray takes the stones, Kobe Bryant seals the universe so that no one can enter or leave for three years ([[sealing-of-the-cringe-universe]]). In [[chapter-6]], Man Ray calls it a \"disgusting fascist prison of a universe\" and returns to [[trenton|Trenton]] on November 4th, 1995."
+      },
+      {
+        "heading": "Note",
+        "body": "The soldiers use symbols and speech from a real-world regime. This wiki describes them neutrally and does not repeat their lines."
+      }
+    ],
+    "loc": [
+      {
+        "slug": "cringe-universe",
+        "note": "The Legend Of Chris also has a Cringe Universe, created by accident by Elon Mush, which gets its name from LeBron James's reaction to it."
+      }
+    ],
+    "related": [
+      "elon-mush",
+      "ratio-stones",
+      "man-ray",
+      "kobe-bryant",
+      "tomb-of-elon-mush",
+      "sealing-of-the-cringe-universe"
+    ],
+    "appearances": [
+      "chapter-5",
+      "chapter-6"
+    ]
+  },
+  {
+    "slug": "tomb-of-elon-mush",
+    "title": "The Mushroom Planet and the Tomb of Elon Mush",
+    "category": "locations",
+    "subtitle": "A mushroom kingdom with a bunker under it.",
+    "infobox": {
+      "Found by": "[[bronny-james]], November 4th, 1992",
+      "Location": "Somewhere in [[cringe-universe|the Cringe Universe]]",
+      "Terrain": "A mushroom forest (\"a mushroom kingdom, if you're feeling proper\")",
+      "Contains": "Three murals; [[elon-mush]]'s skeleton; the Cringe Stone",
+      "First appearance": "[[chapter-5]]"
+    },
+    "lead": "**The Tomb of Elon Mush** is an oak-trapdoor bunker under a mushroom forest on an unmarked planet in the [[cringe-universe|Cringe Universe]]. It is where [[man-ray]] gets the Cringe Stone and where [[kobe-bryant]] fails to stop him.",
+    "sections": [
+      {
+        "heading": "Finding it",
+        "body": "[[bronny-james]] noticed the planet while cruising in his Lakers wheelchair, \"a planet no one had marked before\". Nobody had visited it \"in years\". Man Ray beams the forest with lasers, revealing the oak trapdoor ([[finding-elon-mushs-tomb]])."
+      },
+      {
+        "heading": "Murals",
+        "body": "Three: [[elon-mush]] creating the Multiverse because he wanted to recreate *Spider-Man Across the Spider-Verse*; Elon Mush creating the Cringe Universe by accident; and on the final door, \"After which there was a great famine and elon mush died of nfl poisoning.\""
+      },
+      {
+        "heading": "The fight",
+        "body": "Past the door, Elon Mush's skeleton holds the Cringe Stone, and Kobe waits behind them with four stones ([[battle-for-the-ratio-stones]]). The fight ends outside, on the fungus."
+      }
+    ],
+    "loc": [
+      {
+        "slug": "nfl-poisoning",
+        "note": "The cause of Elon Mush's death in The Legend Of Chris."
+      },
+      {
+        "slug": "multiverse",
+        "note": "Elon Mush created the Multiverse in both."
+      }
+    ],
+    "related": [
+      "elon-mush",
+      "cringe-universe",
+      "bronny-james",
+      "finding-elon-mushs-tomb",
+      "ratio-stones"
+    ],
+    "appearances": [
+      "chapter-5"
+    ]
+  },
+  {
+    "slug": "chapter-5-season-1-fortnite-map",
+    "title": "The Chapter 5 Season 1 Fortnite Map",
+    "category": "locations",
+    "subtitle": "The only place where two men can debate.",
+    "infobox": {
+      "System": "[[jersey-system|The Jersey System]]",
+      "Date of the debate": "November 7th, 1995",
+      "Notable site": "A stage on an island, with pedestals",
+      "Event": "[[left-right-debate-night|Left Right Debate Night]]",
+      "First appearance": "[[chapter-6]]"
+    },
+    "lead": "**The Chapter 5 Season 1 Fortnite Map** is where [[boe-jiden]] says \"two men can debate\". It is named by a title card in [[chapter-6]] and is the setting of [[left-right-debate-night|Left Right Debate Night]].",
+    "sections": [
+      {
+        "heading": "In the story",
+        "body": "The audience, [[mr-ant-tenna]] and the lights are on the map; the debaters stand on \"a stage in the middle of the island with pedestals\". The story does not say why the Jersey System has a copy of it."
+      }
+    ],
+    "loc": [
+      {
+        "slug": "fortnite",
+        "note": "Fortnite is everywhere in The Legend Of Chris: as currency, as a deadline, and as a war."
+      }
+    ],
+    "related": [
+      "left-right-debate-night",
+      "mr-ant-tenna",
+      "boe-jiden",
+      "man-ray",
+      "jersey-system"
+    ],
+    "appearances": [
+      "chapter-6"
     ]
   }
 ]
