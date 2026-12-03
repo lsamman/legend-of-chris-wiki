@@ -147,9 +147,9 @@ def plain(text, n=160):
 
 
 # ----------------------------------------------------------------- layout
-# The logo is a cut-out portrait with no background, if teov/assets/logo.png exists; otherwise a plain grey V.
-if os.path.exists(os.path.join(ASSETS, "logo.png")):
-    LOGO = '<img class="logo-img" src="assets/logo.png" alt="" width="30" height="30">'
+# The logo is a animated star, if teov/assets/logo.gif exists; otherwise a plain grey V.
+if os.path.exists(os.path.join(ASSETS, "logo.gif")):
+    LOGO = '<img class="logo-img" src="assets/logo.gif" alt="" width="30" height="30">'
 else:
     LOGO = ('<svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#55555e"/>'
             '<path d="M7 9h8l5 15 5-15h8L24 33h-8z" fill="#ffd26a"/></svg>')
