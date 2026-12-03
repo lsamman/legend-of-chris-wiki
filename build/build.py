@@ -477,6 +477,10 @@ def render_article(e, R, entries):
             img = ('<figure class="ib-img"><img src="assets/chill-chris.png" alt="The cover of The Legend Of Chris: a smug cartoon dog in a grey sweater, hands in pockets" width="215" height="234">'
                    '<figcaption>Chris, as depicted on the cover of the MASTER FILE</figcaption></figure>')
         for ph in photos:
+            if not ph.get("source"):   # the owner's own picture: no link, no credit line
+                img += (f'<figure class="ib-img"><img src="assets/img/{ph["src"]}" alt="{html.escape(ph["caption"])}" loading="lazy">'
+                        f'<figcaption>{html.escape(ph["caption"])}</figcaption></figure>')
+                continue
             artist = ph["artist"] if len(ph["artist"]) <= 60 else ph["artist"][:57].rstrip() + "…"
             img += (f'<figure class="ib-img"><a href="{html.escape(ph["wiki"])}" target="_blank" rel="noopener">'
                     f'<img src="assets/img/{ph["src"]}" alt="{html.escape(ph["caption"])}" loading="lazy"></a>'

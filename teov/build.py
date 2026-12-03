@@ -252,6 +252,9 @@ def render_article(e, R, entries, loc, maps, ver):
             fig = (f'<figure class="ib-img"><a href="assets/{img["file"]}" target="_blank" rel="noopener">'
                    f'<img src="assets/{img["file"]}?v={ver}" alt="{html.escape(img["alt"])}" loading="lazy"></a>'
                    f'<figcaption>{R.inline(img.get("caption", ""))}</figcaption></figure>')
+        elif photo and not photo.get("source"):   # the owner's own picture: no link, no credit line
+            fig = (f'<figure class="ib-img photo"><img src="../assets/img/{photo["src"]}" alt="{html.escape(photo["caption"])}" loading="lazy">'
+                   f'<figcaption>{html.escape(photo["caption"])}</figcaption></figure>')
         elif photo:
             fig = (f'<figure class="ib-img photo"><a href="{html.escape(photo["source"])}" target="_blank" rel="noopener">'
                    f'<img src="../assets/img/{photo["src"]}" alt="{html.escape(photo["caption"])}" loading="lazy"></a>'

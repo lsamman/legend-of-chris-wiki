@@ -3096,13 +3096,7 @@
  "claude": [
   {
    "src": "claude-1.jpg",
-   "caption": "Humanoid robot. A stand-in picture: the canon has no picture of this.",
-   "artist": "NASA/Bill Stafford, James Blair, Regan Geeseman",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Valkyrie-robot-3.jpg",
-   "wiki": "https://en.wikipedia.org/wiki/Humanoid_robot",
-   "site": "Wikimedia Commons",
-   "standin": true
+   "caption": "Claude, in silver armour with glowing orange eyes."
   }
  ],
  "ai-shadow-butler": [
