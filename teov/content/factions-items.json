@@ -156,10 +156,11 @@
     "lead": "**The Double Whopper with Cheese** is the most-ordered item in the [[kanye-system|Kanye System]]. Literally \"98.578462849224% of the time, someone orders a Double Whopper with Cheese\", because of the prophecy of [[great-double-whopper-with-cheese-war|The Great Double Whopper with Cheese War]].",
     "sections": [
       {"heading": "In the story", "body": "[[vinny]] recommends one to the [[random-customer|random customer]]. [[tyrone]] announces they have run out, and the [[backrooms]] storage room turns out to be full of them. [[friend|FRIEND]] is sent to fetch some for [[wing-ding-gaster|Captain Gaster]] and returns with humans and a soggy Double Whopper without Cheese."},
+      {"heading": "In Chapter 4", "body": "On November 2nd, 1995 a woman at the [[burger-king-boston|Burger King]] asks [[vinny]] for \"a Double Whopper with Cheese and large fries\". He rings it up at 12.78$ while flipping off [[roaring-knight|the Roaring Knight]], and she pays and thanks him. Unlike the [[random-customer|random customer]] of [[chapter-1]], she gets to order it. The Burger King's helicopter is also shaped like one: [[double-whopper-chopper|the Double Whopper Chopper]], which carries Vinny to [[jersey-system|the Jersey System]]."},
       {"heading": "Not to be confused with", "body": "[[great-double-whopper-with-cheese|The Great Double Whopper with Cheese]], the legendary power, which nobody has found."}
     ],
-    "related": ["great-double-whopper-with-cheese", "backrooms", "kanye-system"],
-    "appearances": ["chapter-1", "chapter-2"]
+    "related": ["great-double-whopper-with-cheese", "backrooms", "kanye-system", "double-whopper-chopper"],
+    "appearances": ["chapter-1", "chapter-2", "chapter-4"]
   },
   {
     "slug": "great-double-whopper-with-cheese",
@@ -178,10 +179,11 @@
     "lead": "**The Great Double Whopper with Cheese** is a mythic source of power. Whoever is \"granted\" it by its god \"will have the power of The Great Double Whopper with Cheese\", but \"no one in any galaxy\" has found either the item or the god.",
     "sections": [
       {"heading": "Seekers", "body": "[[wing-ding-gaster|Captain Gaster]] hopes to use it to rule the [[kanye-system|Kanye System]]. [[vinny]] explains to him that only the god has it. Many say [[ton-618]] \"consumed the power of The Great Double Whopper with Cheese to conquer all things\", and many say otherwise."},
-      {"heading": "In the prologue", "body": "[[chapter-prologue]] says \"the power of The Great Double Whopper with Cheese flows through\" Vinny as he fights [[ton-618]]. How he gets it is not yet told."}
+      {"heading": "In the prologue", "body": "[[chapter-prologue]] says \"the power of The Great Double Whopper with Cheese flows through\" Vinny as he fights [[ton-618]]. How he gets it is not yet told."},
+      {"heading": "Chapter 4", "body": "[[flowery]] says that [[william-livingston]] was given \"a vision about forming the Vigorous V\" by [[great-double-whopper-with-cheese-god|the god]], which is the first sign that anyone has dealt with it. At [[trenton|Trenton]] Livingston adds that the god \"cannot wait to meet\" [[vinny]] once [[vigorous-v|the VIGOROUS V]] is formed. The power itself is not mentioned in [[chapter-5]] or [[chapter-6]]."}
     ],
-    "related": ["double-whopper-with-cheese", "great-double-whopper-with-cheese-god", "great-double-whopper-with-cheese-war"],
-    "appearances": ["chapter-prologue", "chapter-1", "chapter-2"]
+    "related": ["double-whopper-with-cheese", "great-double-whopper-with-cheese-god", "great-double-whopper-with-cheese-war", "vigorous-v"],
+    "appearances": ["chapter-prologue", "chapter-1", "chapter-2", "chapter-4"]
   },
   {
     "slug": "vinnys-sword",
