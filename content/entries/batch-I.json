@@ -611,5 +611,67 @@
    "freddy-fazbears-pizza",
    "snapchat-ghost-protocol"
   ]
+ },
+ {
+  "slug": "the-5g-problem",
+  "title": "The 5G Problem",
+  "category": "concepts",
+  "subtitle": "Connect to the Covenant, wake the twin. Pick one. (You can't.)",
+  "infobox": {
+   "Type": "Technical dilemma",
+   "Raised by": "[[steve-jobs|Steve Jobs]]",
+   "Objected to by": "[[chatgpt|ChatGPT]]",
+   "Where": "The [[inav|Inav]], en route to the [[turbografx-16-sector|TurboGrafx 16 Sector]]",
+   "Cause": "[[5g|5G]]",
+   "Threat": "[[elon-mush|Elon Mush]]",
+   "Proposed fix": "Load the socials, then roll back to 3G",
+   "Status": "Unresolved",
+   "First appearance": "[[chapter-maybe-seventh]]"
+  },
+  "quote": {
+   "text": "Load the socials, then went we’re in his face, connect to the covenant and roll back from 5g to…. 3G.",
+   "by": "[[steve-jobs|Steve Jobs]], [[chapter-maybe-seventh]]"
+  },
+  "lead": "**The 5G Problem** is the central technical obstacle in the plan to defeat [[chris|Chris]]. To activate the [[iphone-3g|iPhone 3G]], the heroes must sync it with [[flip-phone-covenant|the Flip Phone Covenant]], but the Covenant now runs on [[5g|5G]], and 5G wakes [[elon-mush|Elon Mush]]. [[steve-jobs|Steve Jobs]]'s fix does not avoid Elon; it only reschedules him to the worst possible moment.",
+  "sections": [
+   {
+    "heading": "Background",
+    "body": "At [[iphone-keynote|the iPhone 3G Keynote]], Jobs listed why the phone runs on 3G: \"3G Speed: Because 4G is for the weak, and 5G awakens Elon Mush's dormant twin.\" [[siri|Siri 3G]] then gave the three steps to defeat Chris: \"Begin the Mixtape. Sync with the Flip Phone Covenant. And remember… never update\".\n\nThe mixtape dropped at [[club-shadowban|Club Shadowban]], and the gang won the [[verizon-contract|3 year contract plan from Verizon]] at [[the-67-casino|the 6 7 Casino]]. That left the second step."
+   },
+   {
+    "heading": "The problem",
+    "body": "Aboard the [[inav|Inav]], flying to the [[turbografx-16-sector|TurboGrafx 16 Sector]] while entering the gift card code, Jobs explains: \"We gotta sync with the flip phone covenant, and then we start with the social media apps.. The only problem im thinking is that the current flip phone covenant uses 5g, and if we connect the iPhone to that..\"\n\n> Elon mush.. yeah that no good boy\n\nThe phone can only do its job through the Covenant, and the Covenant can only be reached over the one network the phone was built to avoid."
+   },
+   {
+    "heading": "The fix",
+    "body": "Jobs leans back in his \"futuristic pilots seat on the second floor main deck of the Inav\" and proposes to \"bypass the G\":\n\n- **Load a social media app first**, before connecting to anything.\n- **Wait** until the last possible moment: \"Right when we’re in Chris’s face\".\n- **Connect to the Covenant and roll back** from 5G to 3G at once.\n\nPressed for a summary (\"So what’s the plan Jawbs\"), he repeats it: \"Load the socials, then went we’re in his face, connect to the covenant and roll back from 5g to…. 3G.\""
+   },
+   {
+    "heading": "The catch",
+    "body": "[[chatgpt|ChatGPT]] points out that the fix only moves the problem: \"If we do that then we have to deal with elon when we deal with chris, if hes coming straight from the [[shadow-realm|shadow realm]] then who know what he’ll want.\" Jobs: \"Its not like we have a choice GPT, its just how it’ll have to go….\"\n\nThe crew's verdict on the resulting final battle:\n\n> Great so we’ll be fighting Elon musk, mush, and the sole nba player of the universe, perfect boi\n\nThe \"sole nba player of the universe\" is generally read as [[lebron-james|LeBron James]]."
+   },
+   {
+    "heading": "Status",
+    "body": "The plan has not been carried out. The chapter ends straight after it, and the story moves on to [[the-prophecy|the Prophecy]] and the hunt for the remaining [[sacred-apps|sacred apps]]."
+   },
+   {
+    "heading": "Continuity notes",
+    "body": "- Elon Mush died of [[nfl-poisoning|NFL poisoning]] in [[great-famine|the Great Famine]]. The keynote's \"dormant twin\" and GPT's mention of the Shadow Realm suggest he can still be woken, but not which Elon is meant.\n- The final fight is described as against \"Elon musk, mush\", so both [[elon-musk|Elon Musk]] and Elon Mush may be involved.\n- The fix seems to bend Siri's own rule, \"never update\". *Fan theory:* a rollback from 5G to 3G is a downgrade, not an update, so the rule holds."
+   }
+  ],
+  "appearances": [
+   "flashback-chapter",
+   "chapter-maybe-seventh"
+  ],
+  "related": [
+   "5g",
+   "flip-phone-covenant",
+   "elon-mush",
+   "iphone-3g",
+   "steve-jobs",
+   "chatgpt",
+   "the-prophecy",
+   "turbografx-16-sector"
+  ]
  }
 ]
