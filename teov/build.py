@@ -25,7 +25,7 @@ LOC_MAP_IMAGES = os.path.join(ROOT, "content", "maps")
 SITE_NAME = "The Epic of Vinny Wiki"
 RESERVED = {"index", "all-pages", "timeline", "random", "read"}
 CATEGORIES = [
-    ("chapters", "Chapters", "The story so far: a prologue, three chapters and the start of a fourth."),
+    ("chapters", "Chapters", "The story so far: a prologue and six chapters, the last unfinished."),
     ("characters", "Characters", "A Burger King cashier, a pirate captain, an AI king, a Bagel Man and the United Homies of America."),
     ("locations", "Locations", "Garth, the backrooms, a castle of AI, a Dunkin in Wyoming, Buc-ee's HQ and a Louisiana made of data centers."),
     ("factions", "Factions", "Crews, alliances, cults, homies and the banished AI."),
@@ -38,9 +38,10 @@ CAT_GLYPH = {"chapters": "§", "characters": "☻", "locations": "⌖", "faction
 ROUTE = [("burger-king-boston", "Burger King, Boston", "chapter-1"), ("backrooms", "The Backrooms", "chapter-1"), ("ss-vessel", "The S.S. Vessel", "chapter-2"),
          ("little-saint-james-sea", "Little Saint James Sea", "chapter-2"), ("ai-shadow-realm", "AI Shadow Realm", "chapter-2"), ("wyoming", "A mountain in Wyoming", "chapter-3"),
          ("dunkin-wyoming", "The Dunkin", "chapter-3"), ("austin-texas", "Austin, Texas", "chapter-3"), ("freedom-road-trip", "Route 66", "chapter-3"),
-         ("louisiana", "Louisiana", "chapter-3"), ("burger-king-boston", "Back at the register", "chapter-4")]
-PARTY = [("vinny", "Hero"), ("will-vella", "Dunkin Alliance"), ("aesop-rock", "Dunkin Alliance"), ("del-the-funky-homosapien", "Dunkin Alliance"),
-         ("john-freedom", "Ally"), ("wing-ding-gaster", "Captain"), ("claude", "Boss"), ("ton-618", "Final boss")]
+         ("louisiana", "Louisiana", "chapter-3"), ("burger-king-boston", "Back at the register", "chapter-4"),
+         ("double-whopper-chopper", "The Double Whopper Chopper", "chapter-4"), ("trenton", "Trenton, the Jersey System", "chapter-4")]
+PARTY = [("vinny", "Hero"), ("flowery", "Party member"), ("aesop-rock", "Party member"), ("william-livingston", "Quest giver"), ("boe-jiden", "Debater"),
+         ("man-ray", "Current boss"), ("claude", "Past boss"), ("ton-618", "Final boss")]
 CAT_NAME = {c[0]: c[1] for c in CATEGORIES}
 _img = os.path.join(ROOT, "content", "images.json")     # the pictures the Legend Of Chris wiki shows for the same articles
 PICTURES = json.load(open(_img, encoding="utf-8")) if os.path.exists(_img) else {}
@@ -353,13 +354,13 @@ def render_index(entries, R, story, ver):
   <div class="hero-mark">{LOGO}</div>
   <p class="hero-kicker">A spin-off of The Legend Of Chris</p>
   <h1 class="hero-title">The Epic of Vinny</h1>
-  <p class="hero-meta">Planet <a href="garth.html">Garth</a> · <a href="kanye-system.html">The Kanye System</a> · 1995 to 1996</p>
+  <p class="hero-meta">Planet <a href="garth.html">Garth</a> · <a href="kanye-system.html">The Kanye System</a> · <a href="jersey-system.html">The Jersey System</a> · 1995 to 1996</p>
   <p class="hero-btns"><a class="btn primary" href="read.html">Read the story</a> <a class="btn" href="chapter-1.html">Chapter 1</a> <a class="btn" href="timeline.html">Timeline</a> <a class="btn gold" href="../index.html">← Legend Of Chris Wiki</a></p>
 </section>
 <section class="save" aria-label="Where the story stands">
-  <div class="save-row"><b>VINNY</b><span>LV {len(chap_slugs) - 1}</span><span>November 2nd, 1995</span></div>
-  <div class="save-place">The Burger King, Boston · {html.escape(latest["title"])}</div>
-  <p class="save-flavor">* The Age of Claude is over. Nobody gave you credit. You are filled with DETERMINATION.</p>
+  <div class="save-row"><b>VINNY</b><span>LV {len(chap_slugs) - 1}</span><span>November 7th, 1995</span></div>
+  <div class="save-place">Trenton, the Jersey System · {html.escape(latest["title"])}</div>
+  <p class="save-flavor">* The Manreign has begun. Left Right Debate Night is on, and someone just asked for the guns. You are filled with DETERMINATION.</p>
   <div class="save-btns"><a href="read.html#{latest["slug"]}"><span aria-hidden="true">♥</span> Continue</a><a href="read.html"><span aria-hidden="true">♥</span> Start from the prologue</a></div>
 </section>
 <p class="drop">Welcome to <b>{SITE_NAME}</b>, the free encyclopedia about <i>The Epic of Vinny</i>: the story of Vinny B. James, a Boston Burger King cashier who walks into a freezer on the Fourth of July and, four months later, has ended the Age of Claude. <b>The story is still being written.</b></p>
@@ -370,7 +371,7 @@ def render_index(entries, R, story, ver):
   <div class="stat wide"><b>98.578462849224%</b><span>of the time, someone in the Kanye System orders a Double Whopper with Cheese</span></div>
 </div>
 <h2 class="home-h">The weird route</h2>
-<p class="muted home-note">Where Vinny has been, in order. July 4th to November 2nd, 1995.</p>
+<p class="muted home-note">Where Vinny has been, in order. July 4th to November 4th, 1995. The Jersey System is off the map of Garth, so it is a stop here only.</p>
 <ol class="route">{route}</ol>
 <h2 class="home-h">The party</h2>
 <div class="cards">{party}</div>
@@ -436,10 +437,13 @@ def story_runs(runs):
     return "".join(f'<span class="s-{k}">{html.escape(t)}</span>' if k else html.escape(t) for k, t in runs)
 
 
+FACES = {"gaster": (5, 62), "flowery": (7, 62), "tenna": (1, 44)}   # portraits per speaker in assets/, and their height at 44 px wide
+
+
 def render_read(entries, R, story, ver):
     """The full text of the story, coloured and set like the PDF, from content/story.json."""
     R.current = "read"
-    out, toc, face = "", "", 0
+    out, toc, face = "", "", {}
     for ch in story["chapters"]:
         a = entries.get(ch["slug"])
         short = ch["heading"].split(":")[0].title().replace("Chapter ?", "Prologue")
@@ -449,14 +453,16 @@ def render_read(entries, R, story, ver):
             out += f'<p class="story-note"><a href="{ch["slug"]}.html">Wiki article: {html.escape(a["title"])}</a></p>'
         for b in ch["blocks"]:
             if b["k"] == "pic":
-                out += f'<figure class="story-pic"><img src="assets/{b["file"]}?v={ver}" alt="{html.escape(b["alt"])}" loading="lazy" width="960" height="540"></figure>'
+                out += f'<figure class="story-pic"><img src="assets/{b["file"]}?v={ver}" alt="{html.escape(b["alt"])}" loading="lazy" width="{b.get("w", 960)}" height="{b.get("h", 540)}"></figure>'
                 continue
             t = story_runs(b["runs"])
             if b["k"] == "quote":
                 out += f'<p class="epigraph">{t}</p>'
             elif b["k"] == "box":
-                face += 1      # Gaster speaks in every text box of the PDF, with his green face
-                out += (f'<figure class="textbox gaster"><img src="assets/gaster-{min(face, 5)}.png" alt="Gaster" width="44" height="62">'
+                who = b.get("who", "gaster")      # each box shows its speaker's face, as in the PDF
+                n, size = FACES[who]
+                face[who] = face.get(who, 0) + 1
+                out += (f'<figure class="textbox {who}"><img src="assets/{who}-{min(face[who], n)}.png" alt="{who.title()}" width="44" height="{size}">'
                         f'<blockquote><p>{t}</p></blockquote></figure>')
             else:
                 out += f"<p>{t}</p>"
@@ -464,11 +470,11 @@ def render_read(entries, R, story, ver):
     words = sum(len(b.get("text", "").split()) for c in story["chapters"] for b in c["blocks"] if b["k"] != "box")
     body = (f'<h1 class="title">Read the story</h1><p class="crumbs">The full text so far · {words:,} words · about {max(1, round(words / 230))} minutes</p>'
             '<p class="story-note muted">Typed up from the PDF, with its colours and fonts: Comic Sans for the narration, Arial for Claude\'s lines. '
-            'The in-story text boxes are rebuilt as text. One word in the first one is partly starred out. The story is unfinished and this page grows with it.</p>'
+            'The in-story text boxes are rebuilt as text, each with its speaker\'s face. One word in the first one is partly starred out. The story is unfinished and this page grows with it.</p>'
             f'<nav class="story-toc" aria-label="Chapters">{toc}</nav>'
             f'<div class="story"><p class="story-title"><span class="s-gb">[The Epic of Vinny]</span></p>{out}'
             '<p class="story-end">* To be continued.</p></div>')
-    fonts = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600&family=Lobster&family=Playfair+Display:wght@600&display=swap">\n')
+    fonts = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=EB+Garamond:ital,wght@0,600;1,700&family=Lobster&family=Merriweather&family=Playfair+Display:wght@600&display=swap">\n')
     return page(entries, "Read the story", body, active="read", description="The full text of The Epic of Vinny.", ver=ver, body_class="reading", head_extra=fonts)
 
 

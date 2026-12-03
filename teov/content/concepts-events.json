@@ -20,30 +20,49 @@
     "appearances": ["chapter-1"]
   },
   {
-    "slug": "final-prophecy",
-    "title": "The Very Violent and Vivid Prophecy",
-    "category": "concepts",
-    "subtitle": "Valuable. Vibrant. Vinny shall not be in Vain.",
-    "infobox": {
-      "Also called": "The Final Prophecy",
-      "Subject": "[[vinny]]",
-      "Source": "The epigraph of [[chapter-prologue]]",
-      "Status": "\"Will come to pass\"",
-      "First appearance": "[[chapter-prologue]]"
+   "slug": "final-prophecy",
+   "title": "The Very Violent and Vivid Prophecy",
+   "category": "concepts",
+   "subtitle": "Valuable. Vibrant. Vinny shall not be in Vain.",
+   "infobox": {
+    "Also called": "The Final Prophecy",
+    "Subject": "[[vinny]]",
+    "Source": "The epigraph of [[chapter-prologue]]",
+    "Status": "\"Will come to pass\"",
+    "First appearance": "[[chapter-prologue]]"
+   },
+   "quote": {
+    "text": "The Very Violent and Vivid Prophecy will come to pass because of how Valuable and Vibrant it is because of how much Vinny shall not be in Vain.",
+    "by": "[[chapter-prologue]]"
+   },
+   "lead": "**The Very Violent and Vivid Prophecy** (the **Final Prophecy**) is the line that opens [[chapter-prologue]]. The text promises it \"will come to pass\" because [[vinny]] \"shall not be in Vain\". Its Vs are why the group around him is called [[vigorous-v|The VIGOROUS V]].",
+   "sections": [
+    {
+     "heading": "Meaning",
+     "body": "The prophecy is not explained. It is paired with the fight against [[ton-618]], which is the subject of the prologue ([[final-battle-with-ton-618]]). It is separate from [[great-double-whopper-with-cheese-war|The Great Double Whopper with Cheese War]], the other prophecy in the text."
     },
-    "quote": {
-      "text": "The Very Violent and Vivid Prophecy will come to pass because of how Valuable and Vibrant it is because of how much Vinny shall not be in Vain.",
-      "by": "[[chapter-prologue]]"
-    },
-    "lead": "**The Very Violent and Vivid Prophecy** (the **Final Prophecy**) is the line that opens [[chapter-prologue]]. The text promises it \"will come to pass\" because [[vinny]] \"shall not be in Vain\". Its Vs are why the group around him is called [[vigorous-v|The VIGOROUS V]].",
-    "sections": [
-      {"heading": "Meaning", "body": "The prophecy is not explained. It is paired with the fight against [[ton-618]], which is the subject of the prologue ([[final-battle-with-ton-618]]). It is separate from [[great-double-whopper-with-cheese-war|The Great Double Whopper with Cheese War]], the other prophecy in the text."}
-    ],
-    "loc": [
-      {"slug": "the-prophecy", "note": "The Legend Of Chris has its own Prophecy: a phone with six apps and a Verizon plan, filled with DETERMINATION."}
-    ],
-    "related": ["vigorous-v", "chapter-prologue", "final-battle-with-ton-618"],
-    "appearances": ["chapter-prologue"]
+    {
+     "heading": "Man Ray's version",
+     "body": "In [[chapter-6]] [[man-ray]] speaks of \"this VERY VIOLENT and VIVID Prophecy that will come to pass because of how VALUABLE and VIBRANT it is\", and claims to be its true Vinny. He says he will legally change his name to Vinny and take down [[ton-618]] \"so that I may be the TRUE VINNY\" ([[man-ray-broadcast]])."
+    }
+   ],
+   "loc": [
+    {
+     "slug": "the-prophecy",
+     "note": "The Legend Of Chris has its own Prophecy: a phone with six apps and a Verizon plan, filled with DETERMINATION."
+    }
+   ],
+   "related": [
+    "vigorous-v",
+    "chapter-prologue",
+    "final-battle-with-ton-618",
+    "man-ray-broadcast",
+    "man-ray"
+   ],
+   "appearances": [
+    "chapter-prologue",
+    "chapter-6"
+   ]
   },
   {
     "slug": "age-of-claude",
@@ -495,5 +514,539 @@
     "timeline": {"when": "Later (flash-forward; exact date not given)", "order": 99},
     "related": ["chapter-prologue", "ton-618", "vigorous-v"],
     "appearances": ["chapter-prologue"]
+  },
+  {
+   "slug": "the-manreign",
+   "title": "The Manreign",
+   "category": "concepts",
+   "subtitle": "The reign of Man Ray. It has begun, bitches.",
+   "infobox": {
+    "Ruler": "[[man-ray]]",
+    "Realm": "[[man-ray-empire|The Man Ray Empire]], over [[jersey-system|the Jersey System]]",
+    "Began": "November 4th, 1995",
+    "Title of": "[[chapter-6]]; also named in [[chapter-5]]",
+    "First appearance": "[[chapter-5]]"
+   },
+   "lead": "**The Manreign** is the narrator's name for [[man-ray]]'s rule over [[jersey-system|the Jersey System]]. It is named in the title of [[chapter-5]] (\"Before The Manreign\") and again for [[chapter-6]], which opens \"The Manreign has begun, bitches.\"",
+   "sections": [
+    {
+     "heading": "In the story",
+     "body": "The date given is November 4th, 1995, the day Man Ray returns from [[cringe-universe|the Cringe Universe]] after three years. He promises a rule where everyone has ratio. It ends, or does not, with [[left-right-debate-night|Left Right Debate Night]], whose winner \"gets to rule over the Jersey System\"."
+    }
+   ],
+   "related": [
+    "man-ray",
+    "man-ray-empire",
+    "chapter-5",
+    "chapter-6",
+    "left-right-debate-night"
+   ],
+   "appearances": [
+    "chapter-5",
+    "chapter-6"
+   ]
+  },
+  {
+   "slug": "left-right-debate-night",
+   "title": "Left Right Debate Night",
+   "category": "concepts",
+   "subtitle": "Whoever wins gets to rule over the Jersey System.",
+   "infobox": {
+    "Date": "November 7th, 1995",
+    "Venue": "[[chapter-5-season-1-fortnite-map|The Chapter 5 Season 1 Fortnite Map]]",
+    "Host": "[[mr-ant-tenna]]",
+    "Debaters": "[[man-ray]] and [[boe-jiden]]",
+    "Stake": "The rule of [[jersey-system|the Jersey System]]",
+    "Rounds": "[[five-favorites|Five Favorites]]",
+    "First appearance": "[[chapter-6]]"
+   },
+   "lead": "**Left Right Debate Night** is the televised debate between [[man-ray]] and [[boe-jiden]] that [[boe-jiden|Boe]] proposes on Man Ray's own broadcast. The winner \"gets to rule over the Jersey System\".",
+   "sections": [
+    {
+     "heading": "Format",
+     "body": "[[mr-ant-tenna|Tenna]] hosts. The debaters speak from a stage on an island with pedestals, in front of a cheering audience. The first part is [[five-favorites|Five Favorites]], in which each debater gives five favorites. Tenna's second part, the questions about what each will do, is interrupted when Man Ray says he will give everyone ratio, and Tenna calls for the guns.\n\nThe first exchange is the debaters trading dance moves (\"The floor is already mine\"; \"Nuh uh, no you don't. You haven't won this debate.\") and a dap ([[debate-night-begins]])."
+    },
+    {
+     "heading": "Result",
+     "body": "The chapter ends before there is a result."
+    }
+   ],
+   "loc": [
+    {
+     "slug": "nuh-uh-debate",
+     "note": "The Legend Of Chris also has a long debate, between Bon Jovi and RFK, that is mostly \"nuh uh\" and \"yuh huh\"."
+    }
+   ],
+   "related": [
+    "five-favorites",
+    "mr-ant-tenna",
+    "man-ray",
+    "boe-jiden",
+    "chapter-5-season-1-fortnite-map",
+    "debate-night-begins"
+   ],
+   "appearances": [
+    "chapter-6"
+   ]
+  },
+  {
+   "slug": "five-favorites",
+   "title": "Five Favorites",
+   "category": "concepts",
+   "subtitle": "A bell dings three times.",
+   "infobox": {
+    "Part of": "[[left-right-debate-night|Left Right Debate Night]]",
+    "Host": "[[mr-ant-tenna]]",
+    "Contestants": "[[man-ray]], [[boe-jiden]]",
+    "First appearance": "[[chapter-6]]"
+   },
+   "lead": "**Five Favorites** is the first round of [[left-right-debate-night|Left Right Debate Night]]. [[mr-ant-tenna|Tenna]] announces it with \"IT'S TIME FOR FIVE FAVORITES!\" and asks each debater five questions.",
+   "sections": [
+    {
+     "heading": "Man Ray's answers",
+     "body": "- Favorite nickname for yourself: \"Manly Raymond.\"\n- Favorite bill: \"The 3 Dollar one.\"\n- Favorite movie: \"Back to the Future 2.\"\n- Favorite animal sound: \"Blurp.\"\n- Favorite scent to smell on a lover: \"Basil.\""
+    },
+    {
+     "heading": "Boe Jiden's answers",
+     "body": "- Favorite nickname for yourself: \"Mmmm, Boe Jiden.\"\n- Favorite shape: \"Boe Jiden.\"\n- Favorite body part: \"Pancreas.\"\n- Favorite meat: \"Pulled Pork.\"\n- Favorite form of arthritis: \"Osteoarthritis.\""
+    },
+    {
+     "heading": "Scoring",
+     "body": "A bell dings three times after each debater's answers. The story does not say what the dings mean."
+    }
+   ],
+   "related": [
+    "left-right-debate-night",
+    "mr-ant-tenna",
+    "man-ray",
+    "boe-jiden"
+   ],
+   "appearances": [
+    "chapter-6"
+   ]
+  },
+  {
+   "slug": "larper",
+   "title": "Larper",
+   "category": "concepts",
+   "subtitle": "The worst thing you can call someone on Garth.",
+   "infobox": {
+    "Meaning": "A person who pretends to be a fan of something",
+    "Severity": "\"The worst thing you can call someone on Garth\"",
+    "Used by": "[[roaring-knight|The Roaring Knight]], [[vinny]]",
+    "First appearance": "[[chapter-4]]"
+   },
+   "lead": "**\"Larper\"** is, according to [[chapter-4]], \"the worst thing you can call someone on Garth\". [[roaring-knight|The Roaring Knight]] makes [[vinny]] say that he is a Taking Back Sunday Larper.",
+   "sections": [
+    {
+     "heading": "In the story",
+     "body": "Vinny says it three times, each time louder: \"I am a Taking Back Sunday Larper.\" \"Louder Now.\" \"I AM a Taking Back Sunday LARPER.\" \"LOUDER NOW, LOUDER NOW!\" \"I AM A TAKING BACK SUNDAY LARPER.\" The people in the Burger King gasp ([[roaring-knight-larper-demand]])."
+    }
+   ],
+   "related": [
+    "roaring-knight",
+    "roaring-knight-larper-demand",
+    "garth"
+   ],
+   "appearances": [
+    "chapter-4"
+   ]
+  },
+  {
+   "slug": "roaring-knight-larper-demand",
+   "title": "The Roaring Knight demands a confession",
+   "category": "events",
+   "subtitle": "\"Louder Now.\"",
+   "infobox": {
+    "When": "November 2nd, 1995",
+    "Where": "[[burger-king-boston|The Burger King, Boston]]",
+    "Who": "[[roaring-knight]], [[vinny]]",
+    "First mention": "[[chapter-4]]"
+   },
+   "quote": {
+    "text": "I SAID I WAS SORRY!! TAKING BACK SUNDAY IS ACTUALLY PRETTY GOOD!!",
+    "by": "Vinny"
+   },
+   "lead": "**The Roaring Knight demands a confession** takes place right after [[back-to-the-register]]. The Knight walks in, waits in line and orders; Vinny, who has apologized, ends up shouting that he is a Taking Back Sunday [[larper|Larper]].",
+   "sections": [
+    {
+     "heading": "What happens",
+     "body": "The Knight orders by threat and swings the [[black-knife|BLACK KNIFE]]. Vinny ducks. Between his apologies he serves a customer a Double Whopper with Cheese and large fries for 12.78$. At the demand, three louder confessions satisfy her. She says that someone is waiting for him, buys a diet coke and glides out."
+    }
+   ],
+   "related": [
+    "roaring-knight",
+    "larper",
+    "black-knife"
+   ],
+   "appearances": [
+    "chapter-4"
+   ],
+   "timeline": {
+    "when": "November 2nd, 1995",
+    "order": 24
+   }
+  },
+  {
+   "slug": "flowery-recruits-vinny",
+   "title": "Flowery recruits Vinny",
+   "category": "events",
+   "subtitle": "\"Aight bet.\"",
+   "infobox": {
+    "When": "November 2nd, 1995",
+    "Where": "[[burger-king-boston|The Burger King, Boston]]",
+    "Who": "[[flowery]], [[aesop-rock]], [[vinny]]",
+    "First mention": "[[chapter-4]]"
+   },
+   "lead": "**Flowery recruits Vinny** is the scene where Flowery and Aesop Rock explain the mission from [[william-livingston]], and Vinny leaves with them.",
+   "sections": [
+    {
+     "heading": "What happens",
+     "body": "Flowery enters to \"Your Dad's Best Friend\" and Aesop Rock to \"None Shall Pass\". Livingston, says Flowery, saw a vision of the [[vigorous-v|Vigorous V]] from the [[great-double-whopper-with-cheese-god|Great Double Whopper with Cheese god]], and needs a Legend named Vinny to stop a man taking over the [[jersey-system|Jersey System]]. Vinny says \"Aight bet.\" [[vinnys-boss|His boss]] lets him go with \"We used to do that back in the day.\""
+    }
+   ],
+   "related": [
+    "flowery",
+    "aesop-rock",
+    "william-livingston",
+    "vinnys-boss"
+   ],
+   "appearances": [
+    "chapter-4"
+   ],
+   "timeline": {
+    "when": "November 2nd, 1995",
+    "order": 25
+   }
+  },
+  {
+   "slug": "flight-of-the-double-whopper-chopper",
+   "title": "Two days in the Double Whopper Chopper",
+   "category": "events",
+   "subtitle": "Smash, StreetPass, gambling and passing out.",
+   "infobox": {
+    "When": "November 2nd to 4th, 1995",
+    "Where": "[[double-whopper-chopper|The Double Whopper Chopper]], from [[boston]] to [[trenton|Trenton]]",
+    "Who": "[[vinny]], [[flowery]], [[aesop-rock]]",
+    "First mention": "[[chapter-4]]"
+   },
+   "lead": "**The flight of the Double Whopper Chopper** is the two-day trip from [[boston]] to [[trenton|Trenton]]. Most of it is video games and drinking.",
+   "sections": [
+    {
+     "heading": "What happens",
+     "body": "Vinny sets the autopilot. They play [[super-smash-bros-wii-u|Smash for the Wii U]] for three hours (Aesop 7, Flowery 21, Vinny 8), pass the [[uniontown-system|Uniontown System]] (where Flowery tells the story of the [[highest-weed|Highest Weed]]) and play [[nintendo-4ds|Nintendo 4DS]]. They also doomscroll, gamble and watch football, debate whether [[john-freedom]] or Flowery would make a better president, and get drunk. Vinny wakes to a trashed Burger King, picks up the [[shadow-cape|Shadow Cape]], and the Chopper lands."
+    }
+   ],
+   "related": [
+    "double-whopper-chopper",
+    "super-smash-bros-wii-u",
+    "highest-weed",
+    "nintendo-4ds"
+   ],
+   "appearances": [
+    "chapter-4"
+   ],
+   "timeline": {
+    "when": "November 2nd to 4th, 1995",
+    "order": 26
+   }
+  },
+  {
+   "slug": "arrival-in-trenton",
+   "title": "Arrival in Trenton",
+   "category": "events",
+   "subtitle": "\"What the fuck happened here?\"",
+   "infobox": {
+    "When": "November 4th, 1995",
+    "Where": "[[trenton|Trenton]], [[jersey-system|the Jersey System]]",
+    "Who": "[[vinny]], [[flowery]], [[aesop-rock]], [[william-livingston]], [[man-ray]]",
+    "First mention": "[[chapter-4]]"
+   },
+   "quote": {
+    "text": "ma-ma-ma-ma-ma-ma-ma-ma-ma.",
+    "by": "Flowery"
+   },
+   "lead": "**Arrival in Trenton** is the end of [[chapter-4]]: the Chopper lands in a destroyed city, [[william-livingston]] begs for help, and [[man-ray]] is found.",
+   "sections": [
+    {
+     "heading": "What happens",
+     "body": "Livingston explains that the system's hockey team keeps losing and a new emperor is taking over. The group searches for sixteen minutes before an explosion and laughing. Flowery sees him first, and so says \"ma-ma-ma-ma-ma-ma-ma-ma-ma\" in a text box. Vinny joins in, and the chapter ends on both of them screaming \"MAN RAY\"."
+    }
+   ],
+   "related": [
+    "trenton",
+    "william-livingston",
+    "man-ray"
+   ],
+   "appearances": [
+    "chapter-4"
+   ],
+   "timeline": {
+    "when": "November 4th, 1995",
+    "order": 27
+   }
+  },
+  {
+   "slug": "release-of-man-ray",
+   "title": "The release of Man Ray",
+   "category": "events",
+   "subtitle": "\"I'M FREE!!!!\"",
+   "infobox": {
+    "When": "September 27th, 1992",
+    "Where": "A basement on [[planet-house|Planet House]]",
+    "Who": "[[man-ray]], [[evil-gang|The E.V.I.L. Gang]], [[dr-house]]",
+    "First mention": "[[chapter-5]]"
+   },
+   "quote": {
+    "text": "I'M FREE!!!!",
+    "by": "Man Ray"
+   },
+   "lead": "**The release of Man Ray** is the first scene of [[chapter-5]], a flashback. Man Ray's gang frees him from the [[frozen-tartar-sauce-mold|frozen tartar sauce mold]] in which he has been kept since 1989.",
+   "sections": [
+    {
+     "heading": "What happens",
+     "body": "[[dr-house]] meets the gang in his basement and refuses. [[bronny-james]] is felled by a diagnosis, [[hank-schrader]] throws minerals, [[the-dirty-bubble]] knocks House over and [[barnacle-man]] pulls the \"Unfreeze\" lever. Man Ray asks if [[ton-618]] still rules the Kanye System, announces his plan to take the Jersey, Uniontown and Kanye Systems, and says he will find the [[ratio-stones|Ratio Stones]]. The gang walks out and freezes House in the tartar sauce."
+    }
+   ],
+   "related": [
+    "man-ray",
+    "dr-house",
+    "frozen-tartar-sauce-mold",
+    "evil-gang"
+   ],
+   "appearances": [
+    "chapter-5"
+   ],
+   "timeline": {
+    "when": "September 27th, 1992",
+    "order": 28
+   }
+  },
+  {
+   "slug": "invasion-of-the-cringe-universe",
+   "title": "The invasion of the Cringe Universe",
+   "category": "events",
+   "subtitle": "The Don't Care stone, used on an army.",
+   "infobox": {
+    "When": "1992 (after September 27th)",
+    "Where": "[[cringe-universe|The Cringe Universe]]",
+    "Who": "[[man-ray]], [[evil-gang|The E.V.I.L. Gang]]",
+    "First mention": "[[chapter-5]]"
+   },
+   "lead": "**The invasion of the Cringe Universe** is how [[man-ray]] gets the location of the Cringe Stone. Using the Don't Care stone he moves his gang to the [[cringe-universe|Cringe Universe]], where an army tries to stop them.",
+   "sections": [
+    {
+     "heading": "What happens",
+     "body": "Soldiers surround the gang. Man Ray asks, in German, for the Cringe Stone, and charges up the Don't Care stone. The gang defeats the whole army. A dying commander says the stone is in \"the tomb of our creator… the one who goes by Elon… Mush…\" The gang splits up to look for it."
+    }
+   ],
+   "related": [
+    "cringe-universe",
+    "ratio-stones",
+    "man-ray"
+   ],
+   "appearances": [
+    "chapter-5"
+   ],
+   "timeline": {
+    "when": "1992 (after September 27th)",
+    "order": 29
+   }
+  },
+  {
+   "slug": "finding-elon-mushs-tomb",
+   "title": "Finding the Tomb of Elon Mush",
+   "category": "events",
+   "subtitle": "Murals, a door and a skeleton.",
+   "infobox": {
+    "When": "November 4th, 1992",
+    "Where": "[[tomb-of-elon-mush|The mushroom planet]]",
+    "Who": "[[bronny-james]], [[man-ray]], [[evil-gang|The E.V.I.L. Gang]]",
+    "First mention": "[[chapter-5]]"
+   },
+   "lead": "**Finding the Tomb of Elon Mush** is the discovery of the bunker under a mushroom forest, where the Cringe Stone lies in the hands of a skeleton.",
+   "sections": [
+    {
+     "heading": "What happens",
+     "body": "[[bronny-james|Bronny]] finds the planet, and Man Ray teleports the gang there. He lasers the forest to reveal a trapdoor. In the bunker they read three murals (the Multiverse, the Cringe Universe, the death of [[elon-mush]] by \"nfl poisoning\"). Man Ray destroys the door, and reaches for the stone."
+    }
+   ],
+   "related": [
+    "tomb-of-elon-mush",
+    "elon-mush",
+    "bronny-james"
+   ],
+   "appearances": [
+    "chapter-5"
+   ],
+   "timeline": {
+    "when": "November 4th, 1992",
+    "order": 30
+   }
+  },
+  {
+   "slug": "battle-for-the-ratio-stones",
+   "title": "The battle for the Ratio Stones",
+   "category": "events",
+   "subtitle": "Don't Care + Cringe vs. L + Didn't ask + Skill Issue + CURSE OF THE NILE.",
+   "infobox": {
+    "When": "November 4th, 1992",
+    "Where": "[[tomb-of-elon-mush|The tomb]] and the mushroom forest above it",
+    "Who": "[[man-ray]], [[kobe-bryant]]",
+    "First mention": "[[chapter-5]]"
+   },
+   "lead": "**The battle for the Ratio Stones** is the fight between [[man-ray]] and [[kobe-bryant]] for the last of the [[ratio-stones|Ratio Stones]].",
+   "sections": [
+    {
+     "heading": "What happens",
+     "body": "Kobe stops Man Ray at the skeleton, wielding four stones, and beats the gang. Man Ray puts the Cringe Stone in his gauntlet and takes Kobe's kick without harm. Kobe: \"I have more ratio then you. How is this possible?!\" Man Ray: \"I Don't Care that you have more ratio.\" He uppercuts Kobe out of the bunker, takes the stones, slams him into the fungus and snaps his fingers."
+    }
+   ],
+   "related": [
+    "ratio-stones",
+    "kobe-bryant",
+    "man-ray"
+   ],
+   "appearances": [
+    "chapter-5"
+   ],
+   "timeline": {
+    "when": "November 4th, 1992",
+    "order": 31
+   }
+  },
+  {
+   "slug": "sealing-of-the-cringe-universe",
+   "title": "The sealing of the Cringe Universe",
+   "category": "events",
+   "subtitle": "Three years, with Man Ray inside.",
+   "infobox": {
+    "When": "November 4th, 1992 (to November 4th, 1995)",
+    "Where": "[[cringe-universe|The Cringe Universe]]",
+    "Who": "[[kobe-bryant]]",
+    "First mention": "[[chapter-5]]"
+   },
+   "lead": "**The sealing of the Cringe Universe** is Kobe Bryant's \"last ditch effort\": he shuts the [[cringe-universe|Cringe Universe]] so that no one can enter or leave for three entire years.",
+   "sections": [
+    {
+     "heading": "What happens",
+     "body": "After losing the stones, Kobe seals the universe. Man Ray, who is still in it, calls it \"a mistake\", and Kobe says he trusts [[william-livingston]] to find a hero. [[chapter-6]] explains that Man Ray \"was trapped in the Cringe Universe for 3 years straight, and now suddenly returns\"."
+    }
+   ],
+   "related": [
+    "cringe-universe",
+    "kobe-bryant",
+    "man-ray"
+   ],
+   "appearances": [
+    "chapter-5",
+    "chapter-6"
+   ],
+   "timeline": {
+    "when": "November 4th, 1992 (to November 4th, 1995)",
+    "order": 32
+   }
+  },
+  {
+   "slug": "man-ray-broadcast",
+   "title": "Man Ray's broadcast",
+   "category": "events",
+   "subtitle": "Join the Man Ray Empire and receive ratio.",
+   "infobox": {
+    "When": "November 4th, 1995",
+    "Where": "[[trenton|Trenton]], [[jersey-system|the Jersey System]]",
+    "Who": "[[man-ray]], [[vinny]], [[flowery]], [[aesop-rock]]",
+    "First mention": "[[chapter-6]]"
+   },
+   "quote": {
+    "text": "Ratio + L",
+    "by": "Man Ray"
+   },
+   "lead": "**Man Ray's broadcast** is the first act of [[the-manreign|The Manreign]]: after beating Vinny's party, Man Ray connects every TV and phone in the system to a camera on himself.",
+   "sections": [
+    {
+     "heading": "What happens",
+     "body": "Aesop shouts that it is Man Ray. Vinny flies at him and is thrown back (\"Ratio + L\"). Flowery's Jarona blasts Man Ray into a building, but the [[the-dirty-bubble|Dirty Bubble]] traps Flowery. Man Ray broadcasts: he offers ratio to anyone who joins the [[man-ray-empire|Man Ray Empire]], presents Vinny as a fake hero in a Burger King uniform, announces that he will legally change his name to Vinny, and throws Vinny \"downtown\". The gang flies to the E.V.I.L. Base."
+    }
+   ],
+   "related": [
+    "man-ray",
+    "man-ray-empire",
+    "the-manreign"
+   ],
+   "appearances": [
+    "chapter-6"
+   ],
+   "timeline": {
+    "when": "November 4th, 1995",
+    "order": 33
+   }
+  },
+  {
+   "slug": "boe-jiden-challenge",
+   "title": "Boe Jiden's challenge",
+   "category": "events",
+   "subtitle": "\"Be there or be square.\"",
+   "infobox": {
+    "When": "November 4th, 1995",
+    "Where": "[[trenton|Trenton]], [[jersey-system|the Jersey System]]",
+    "Who": "[[boe-jiden]], [[vinny]], [[flowery]], [[aesop-rock]]",
+    "First mention": "[[chapter-6]]"
+   },
+   "lead": "**Boe Jiden's challenge** is the reply to [[man-ray-broadcast|Man Ray's broadcast]]: a hooded man steps out of a corner and takes over the camera.",
+   "sections": [
+    {
+     "heading": "What happens",
+     "body": "Flowery says they need a political debate, and [[boe-jiden]] says he can help. He dances twice (\"Damn dude do that shit again\"), takes the camera and calls Man Ray out for a [[left-right-debate-night|Left Right Debate Night]] \"tonight\", \"and we'll see who can rule over the Jersey System better\". Vinny asks where; the answer is the [[chapter-5-season-1-fortnite-map|Chapter 5 Season 1 Fortnite Map]]."
+    }
+   ],
+   "related": [
+    "boe-jiden",
+    "left-right-debate-night",
+    "chapter-5-season-1-fortnite-map"
+   ],
+   "appearances": [
+    "chapter-6"
+   ],
+   "timeline": {
+    "when": "November 4th, 1995",
+    "order": 34
+   }
+  },
+  {
+   "slug": "debate-night-begins",
+   "title": "Left Right Debate Night begins",
+   "category": "events",
+   "subtitle": "\"MIKE! GET THE GUNS!\"",
+   "infobox": {
+    "When": "November 7th, 1995",
+    "Where": "[[chapter-5-season-1-fortnite-map|The Chapter 5 Season 1 Fortnite Map]]",
+    "Who": "[[mr-ant-tenna]], [[man-ray]], [[boe-jiden]], [[mike]]",
+    "First mention": "[[chapter-6]]"
+   },
+   "quote": {
+    "text": "I HAVE RATIO? MIKE! GET THE GUNS!",
+    "by": "Mr. Ant Tenna"
+   },
+   "lead": "**Left Right Debate Night begins** is the last scene told so far. [[mr-ant-tenna|Tenna]] welcomes the audience, introduces the debaters and runs [[five-favorites|Five Favorites]]; the first policy question ends it.",
+   "sections": [
+    {
+     "heading": "What happens",
+     "body": "Tenna announces the winner will rule the Jersey System. Man Ray and Boe do dance moves and a dap. After Five Favorites, Tenna asks Man Ray what he will do when he controls the system. Man Ray: everyone, \"Including you, Anthony Tenna\", will have ratio. Tenna: \"I HAVE RATIO? MIKE! GET THE GUNS!\""
+    }
+   ],
+   "related": [
+    "left-right-debate-night",
+    "five-favorites",
+    "mr-ant-tenna",
+    "mike"
+   ],
+   "appearances": [
+    "chapter-6"
+   ],
+   "timeline": {
+    "when": "November 7th, 1995",
+    "order": 35
+   }
   }
 ]

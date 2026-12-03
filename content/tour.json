@@ -81,7 +81,14 @@
     "dunkin-wyoming":               { "kind": "poi",      "parent": "wyoming", "inside": true },
     "bucees-hq":                    { "kind": "poi",      "parent": "united-states-of-america", "inside": true },
     "louisiana":                    { "kind": "region",   "parent": "united-states-of-america" },
-    "ss-vessel":                    { "kind": "poi",      "parent": "little-saint-james-sea", "inside": true }
+    "ss-vessel":                    { "kind": "poi",      "parent": "little-saint-james-sea", "inside": true },
+    "jersey-system":                { "kind": "system",   "parent": "multiverse",
+                                      "note": "The spin-off's Jersey System. Whether it is the MASTER FILE's New Jersey System is not said." },
+    "planet-house":                 { "kind": "planet",   "parent": "jersey-system" },
+    "trenton":                      { "kind": "poi",      "parent": "jersey-system" },
+    "chapter-5-season-1-fortnite-map": { "kind": "poi",   "parent": "jersey-system" },
+    "cringe-universe":              { "kind": "universe", "parent": "multiverse" },
+    "tomb-of-elon-mush":            { "kind": "poi",      "parent": "cringe-universe", "inside": true }
   },
 
   "stops": {
@@ -175,6 +182,18 @@
     "teov-cult-departs":         "dunder-mifflin",
     "teov-age-ends":             "claudes-castle",
     "teov-back-to-work":         "burger-king-boston",
+    "teov-larper":               "burger-king-boston",
+    "teov-flowery":              "burger-king-boston",
+    "teov-chopper":              "uniontown-system",
+    "teov-trenton":              "trenton",
+    "teov-man-ray-freed":        "planet-house",
+    "teov-cringe-invasion":      "cringe-universe",
+    "teov-tomb":                 "tomb-of-elon-mush",
+    "teov-ratio":                "tomb-of-elon-mush",
+    "teov-cringe-sealed":        "cringe-universe",
+    "teov-broadcast":            "trenton",
+    "teov-boe":                  "trenton",
+    "teov-debate":               "chapter-5-season-1-fortnite-map",
     "teov-final-battle":         "kanye-system"
   }
 }

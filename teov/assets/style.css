@@ -279,6 +279,12 @@ body:not(.reading) .progress { display: none; }
 .s-wh, .s-ye { background: #000; } .s-wh { color: #fff; } .s-ye { color: #ffff00; }
 .s-bp, .s-bo { font-family: Georgia, serif; font-weight: 700; font-style: italic; } .s-bp { color: #ff40c0; } .s-bo { color: #ff9900; }
 .textbox .s-bx-b { color: #1f3cff; } .textbox .s-bx-y { color: #ffe600; }
+/* chapters 4-6: display lines set big in the middle of a sentence, in the PDF's own fonts */
+.story .big { font-size: 1.9em; line-height: 1.25; }
+.story .s-gk.big { font-weight: 700; font-style: italic; }
+.s-imp { font-family: Impact, "Anton", "Arial Narrow Bold", sans-serif; letter-spacing: .01em; }
+.s-mw { font-family: "Merriweather", Georgia, serif; }
+.s-gi { font-family: Georgia, serif; font-style: italic; }
 .story h2::before { content: none !important; }
 .story { margin: 0 auto; box-shadow: var(--shadow); }
 .story-pic { margin: 6px 0 1.2em; text-align: center; }

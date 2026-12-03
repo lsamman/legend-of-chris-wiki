@@ -331,6 +331,7 @@
     },
     {
      "k": "box",
+     "who": "gaster",
      "runs": [
       [
        "",
@@ -351,6 +352,7 @@
     },
     {
      "k": "box",
+     "who": "gaster",
      "runs": [
       [
        "",
@@ -453,6 +455,7 @@
     },
     {
      "k": "box",
+     "who": "gaster",
      "runs": [
       [
        "",
@@ -482,10 +485,13 @@
     {
      "k": "pic",
      "file": "story-island.jpg",
-     "alt": "An island with a small building on top of a hill."
+     "alt": "An island with a small building on top of a hill.",
+     "w": 960,
+     "h": 540
     },
     {
      "k": "box",
+     "who": "gaster",
      "runs": [
       [
        "",
@@ -530,6 +536,7 @@
     },
     {
      "k": "box",
+     "who": "gaster",
      "runs": [
       [
        "",
@@ -1374,21 +1381,816 @@
   },
   {
    "slug": "chapter-4",
-   "heading": "Chapter 4: The Burger King Dark World",
+   "heading": "Chapter 4: The Jersey System",
    "hruns": [
     [
      "gb",
-     "Chapter 4: The Burger King Dark World"
+     "Chapter 4: The Jersey System"
     ]
    ],
    "blocks": [
     {
      "k": "p",
-     "text": "It has been 4 days since the Age of Claude ended. November has come. November 2nd, 1995. Vinny is back working at the Burger King. No one gave him credit for stopping Claude from his rule. Del and Aesop Rock eventually got back to Wyoming and their song “Wordle? More like Word-shit” blew up and is the most popular song as of right now. Want me to play it? Too bad you don't have spotify premium, bitch. Anyway Vinny is back to his 9-5. He sits at the cash register, waiting for another dumbass customer.",
+     "text": "It has been 4 days since the Age of Claude ended. November has come. November 2nd, 1995. Vinny is back working at the Burger King. No one gave him credit for stopping Claude from his rule. Del and Aesop Rock eventually got back to Wyoming and their song “Wordle? More like Word-shit” blew up and is the most popular song as of right now. Want me to play it? Too bad you don't have spotify premium, bitch. Anyway Vinny is back to his 9-5. He sits at the cash register, waiting for another dumbass customer. He looks at his 5-Below watch. “11:28 Unc Standard Time” it reads.",
      "runs": [
       [
        "",
-       "It has been 4 days since the Age of Claude ended. November has come. November 2nd, 1995. Vinny is back working at the Burger King. No one gave him credit for stopping Claude from his rule. Del and Aesop Rock eventually got back to Wyoming and their song “Wordle? More like Word-shit” blew up and is the most popular song as of right now. Want me to play it? Too bad you don't have spotify premium, bitch. Anyway Vinny is back to his 9-5. He sits at the cash register, waiting for another dumbass customer."
+       "It has been 4 days since the Age of Claude ended. November has come. November 2nd, 1995. Vinny is back working at the Burger King. No one gave him credit for stopping Claude from his rule. Del and Aesop Rock eventually got back to Wyoming and their song “Wordle? More like Word-shit” blew up and is the most popular song as of right now. Want me to play it? Too bad you don't have spotify premium, bitch. Anyway Vinny is back to his 9-5. He sits at the cash register, waiting for another dumbass customer. He looks at his 5-Below watch. “11:28 Unc Standard Time” it reads."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Suddenly The Roaring Knight bursts through the entrance. Vinny jumps back, but stands his ground against her. “I SAID I WAS SORRY!! TAKING BACK SUNDAY IS ACTUALLY PRETTY GOOD!!” Vinny says. Roary stares at Vinny, not saying a word. “Alright if that’s how you wanna do it. I’m going full American on your bitchass!” Vinny says, putting his hands up. A customer walks up to the counter. “Hey, can I get a Double Whopper with Cheese and large fries?” she asks. Vinny flips off the Knight. “Yeah, that will be 12.78$.” Vinny responds. “Thanks.” the woman says, paying for the meal. Next in line was The Roaring Knight. “What can I get for you?” Vinny says. “I’m gonna MakeDamnSure that you know What It Feels Like To Be A Ghost.” Roary says.",
+     "runs": [
+      [
+       "",
+       "Suddenly The Roaring Knight bursts through the entrance. Vinny jumps back, but stands his ground against her. “I SAID I WAS SORRY!! TAKING BACK SUNDAY IS ACTUALLY PRETTY GOOD!!” Vinny says. Roary stares at Vinny, not saying a word. “Alright if that’s how you wanna do it. I’m going full American on your bitchass!” Vinny says, putting his hands up. A customer walks up to the counter. “Hey, can I get a Double Whopper with Cheese and large fries?” she asks. Vinny flips off the Knight. “Yeah, that will be 12.78$.” Vinny responds. “Thanks.” the woman says, paying for the meal. Next in line was The Roaring Knight. “What can I get for you?” Vinny says. “I’m gonna MakeDamnSure that you know What It Feels Like To Be A Ghost.” Roary says."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "She grabs the BLACK KNIFE and swings at Vinny. Vinny ducks underneath the counter. “Twenty-Twenty Surgery, BITCH. God forbid.” The Knight says. “OKOKOKOKOKOKOKOKOKOKOKOK WHAT DO YOU WANT?!?” Vinny yells. “I want you to admit that you are a Taking Back Sunday Larper.” The people in the Burger King gasped. “Larper” is the worst thing you can call someone on Garth. Vinny looks at the Roaring Knight. “I am a Taking Back Sunday Larper.” “Louder Now.” “I AM a Taking Back Sunday LARPER.” “LOUDER NOW, LOUDER NOW!” “I AM A TAKING BACK SUNDAY LARPER.” The Knight seems pleased. “Ok cool, now someone is here for you.” “Really? Who would that be?” Vinny asks. “They’re outside.” Roary then jumps behind the counter, grabs a diet coke, pays for it, then glides out the entrance. Vinny seems confused. Nobody visits him. Not even his father when he was born.",
+     "runs": [
+      [
+       "",
+       "She grabs the BLACK KNIFE and swings at Vinny. Vinny ducks underneath the counter. “Twenty-Twenty Surgery, BITCH. God forbid.” The Knight says. “OKOKOKOKOKOKOKOKOKOKOKOK WHAT DO YOU WANT?!?” Vinny yells. “I want you to admit that you are a Taking Back Sunday Larper.” The people in the Burger King gasped. “Larper” is the worst thing you can call someone on Garth. Vinny looks at the Roaring Knight. “I am a Taking Back Sunday Larper.” “Louder Now.” “I AM a Taking Back Sunday LARPER.” “LOUDER NOW, LOUDER NOW!” “I AM A TAKING BACK SUNDAY LARPER.” The Knight seems pleased. “Ok cool, now someone is here for you.” “Really? Who would that be?” Vinny asks. “They’re outside.” Roary then jumps behind the counter, grabs a diet coke, pays for it, then glides out the entrance. Vinny seems confused. Nobody visits him. Not even his father when he was born."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Suddenly “Your Dad’s Best Friend” by Toby Fox starts playing in the Burger King. I don’t know how though. Flowery walks through the door. “Hey, guys.” Flowery says.",
+     "runs": [
+      [
+       "",
+       "Suddenly “Your Dad’s Best Friend” by Toby Fox starts playing in the Burger King. I don’t know how though. Flowery walks through the door. “Hey, guys.” Flowery says."
+      ]
+     ]
+    },
+    {
+     "k": "box",
+     "who": "flowery",
+     "runs": [
+      [
+       "",
+       "Hey, guys."
+      ]
+     ],
+     "text": "Hey, guys."
+    },
+    {
+     "k": "p",
+     "text": "Flowery is holding a bong with the shape of his face on it. “Sorry to keep a Legend in waiting.” Flowery says, walking towards Vinny.",
+     "runs": [
+      [
+       "",
+       "Flowery is holding a bong with the shape of his face on it. “Sorry to keep a Legend in waiting.” Flowery says, walking towards Vinny."
+      ]
+     ]
+    },
+    {
+     "k": "box",
+     "who": "flowery",
+     "runs": [
+      [
+       "",
+       "Sorry to keep a "
+      ],
+      [
+       "bx-b",
+       "Legend"
+      ],
+      [
+       "",
+       " in waiting."
+      ]
+     ],
+     "text": "Sorry to keep a Legend in waiting."
+    },
+    {
+     "k": "p",
+     "text": "“Who the fuck are you?” Vinny asks. “It’s me, Flowery.” Flowery says. “Why are you smoking weed?” “Mysterious Winds.” Suddenly “None Shall Pass” by Aesop Rock starts playing at the same time. I still don’t know how that's happening. Aesop Rock walks through the entrance. “What's shilly with the chilly? ” Aesop Rock says. “What is Aesop doing here?” Vinny asks Flowery. “William Livingston, from the Jersey System, called for us to help stop this random dude from taking over the Jersey System. He said there was a Legend, a Hero, named Vinny on Garth.” Flowery says. “Why does he want me to go to the Jersey System?” Vinny asks. “Livingston said that The Great Double Whopper with Cheese god gave him a vision about forming the Vigorous V. I don’t know, I'm just high.” Flowery says as he inhales on his bong that has his face carved into it. “Are you sure this guy isn’t high aswell?” “Nobody has out-smoked me before. I can tell if someone is high and that man was sober.” “Aight bet.” Vinny says. He looks down at his 5-Below watch. “Boss I’m going on break. I have to stop an empire.” Vinny says to his British boss. “We used to do that back in the day.” Vinny’s boss says.",
+     "runs": [
+      [
+       "",
+       "“Who the fuck are you?” Vinny asks. “It’s me, Flowery.” Flowery says. “Why are you smoking weed?” “Mysterious Winds.” Suddenly “None Shall Pass” by Aesop Rock starts playing at the same time. I still don’t know how that's happening. Aesop Rock walks through the entrance. “What's shilly with the chilly? ” Aesop Rock says. “What is Aesop doing here?” Vinny asks Flowery. “William Livingston, from the Jersey System, called for us to help stop this random dude from taking over the Jersey System. He said there was a Legend, a Hero, named Vinny on Garth.” Flowery says. “Why does he want me to go to the Jersey System?” Vinny asks. “Livingston said that "
+      ],
+      [
+       "gb",
+       "The Great Double Whopper with Cheese god "
+      ],
+      [
+       "",
+       "gave him a vision about forming the Vigorous V. I don’t know, I'm just high.” Flowery says as he inhales on his bong that has his face carved into it. “Are you sure this guy isn’t high aswell?” “Nobody has out-smoked me before. I can tell if someone is high and that man was sober.” “Aight bet.” Vinny says. He looks down at his 5-Below watch. “Boss I’m going on break. I have to stop an empire.” Vinny says to his British boss. “We used to do that back in the day.” Vinny’s boss says."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Vinny, Flowery, and Aesop Rock walk out the Burger King. The Double Whopper Chopper sits outside. It’s a helicopter that can go lightspeed in space, and is shaped like a Double Whopper with Cheese. “We only used this once in the history of Burger King.” Vinny says. He’s referring to when someone tipped an extra 20 bucks for the delivery to be in the Double Whopper Chopper helicopter on May 8th, 1992. They hop inside the Double Whopper Chopper, which is bigger on the inside. It has a Burger King inside, because why not. The Chopper lifts off and shoots out of Boston into space.",
+     "runs": [
+      [
+       "",
+       "Vinny, Flowery, and Aesop Rock walk out the Burger King. The Double Whopper Chopper sits outside. It’s a helicopter that can go lightspeed in space, and is shaped like a Double Whopper with Cheese. “We only used this once in the history of Burger King.” Vinny says. He’s referring to when someone tipped an extra 20 bucks for the delivery to be in the Double Whopper Chopper helicopter on May 8th, 1992. They hop inside the Double Whopper Chopper, which is bigger on the inside. It has a Burger King inside, because why not. The Chopper lifts off and shoots out of Boston into space."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Vinny puts the Double Whopper Chopper into auto pilot and sits down with Aesop and Flowery, who are sitting at a table. “Ngl, it's gonna take like two days to get to the Jersey System.” Vinny says. “What should we do?” “Super Smash Bros. for the Wii U.” Flowery says.",
+     "runs": [
+      [
+       "",
+       "Vinny puts the Double Whopper Chopper into auto pilot and sits down with Aesop and Flowery, who are sitting at a table. “Ngl, it's gonna take like two days to get to the Jersey System.” Vinny says. “What should we do?” “Super Smash Bros. for the Wii U.” Flowery says."
+      ]
+     ]
+    },
+    {
+     "k": "box",
+     "who": "flowery",
+     "runs": [
+      [
+       "",
+       "Super Smash Bros. for the Wii U."
+      ]
+     ],
+     "text": "Super Smash Bros. for the Wii U."
+    },
+    {
+     "k": "p",
+     "text": "Aesop Rock sets the Wii U up to the Burger King Menu TV’s and the trio starts playing. They all pick their mains. Vinny picks Greninja, Aesop picks Donkey Kong, and Flowery picks Olimar. They play for about 3 hours straight. Flowery absolutely cooks Vinny and Aesop. The score was Aesop: 7 Flowery: 21 and Vinny: 8. In case you wanted to know. Flowery tries to hold in his laughter.",
+     "runs": [
+      [
+       "",
+       "Aesop Rock sets the Wii U up to the Burger King Menu TV’s and the trio starts playing. They all pick their mains. Vinny picks Greninja, Aesop picks Donkey Kong, and Flowery picks Olimar. They play for about 3 hours straight. Flowery absolutely cooks Vinny and Aesop. The score was Aesop: 7 Flowery: 21 and Vinny: 8. In case you wanted to know. Flowery tries to hold in his laughter."
+      ]
+     ]
+    },
+    {
+     "k": "box",
+     "who": "flowery",
+     "runs": [
+      [
+       "",
+       "..."
+      ]
+     ],
+     "text": "..."
+    },
+    {
+     "k": "p",
+     "text": "Flowery is just naturally good at Super Smash Bros. for the Wii U, and Hockey. Flowery looks out the window. “Hey guys, I think I found the Uniontown System.” Flowery says. Vinny and Aesop Rock look out the window. The Uniontown System is the star-system known for containing Planet Patrick and the Galactic Senate. “I’ve for real been there once.” Flowery says. “I used to smoke high amounts of weed there, the HIGHEST WEED. I lost the Highest Weed there before I could really have a good inhale, on Planet Patrick. I think I met some dude named Bon Jovi there, too. He wanted to Siege the Uniontown System. I forgot why though.” Flowery says. “Yeah I’ve heard about the Uniontown system. Maybe after this whole Jersey System thing, we can go find the Highest Weed. Then you can finally smoke it after all this time.” Vinny tells Flowery. “New side-quest unlocked.” Flowery says.",
+     "runs": [
+      [
+       "",
+       "Flowery is just naturally good at Super Smash Bros. for the Wii U, and Hockey. Flowery looks out the window. “Hey guys, I think I found the Uniontown System.” Flowery says. Vinny and Aesop Rock look out the window. The Uniontown System is the star-system known for containing Planet Patrick and the Galactic Senate. “I’ve for real been there once.” Flowery says. “I used to smoke high amounts of weed there, the HIGHEST WEED. I lost the Highest Weed there before I could really have a good inhale, on Planet Patrick. I think I met some dude named Bon Jovi there, too. He wanted to Siege the Uniontown System. I forgot why though.” Flowery says. “Yeah I’ve heard about the Uniontown system. Maybe after this whole Jersey System thing, we can go find the Highest Weed. Then you can finally smoke it after all this time.” Vinny tells Flowery. “New side-quest unlocked.” Flowery says."
+      ]
+     ]
+    },
+    {
+     "k": "box",
+     "who": "flowery",
+     "runs": [
+      [
+       "",
+       "New side-quest unlocked."
+      ]
+     ],
+     "text": "New side-quest unlocked."
+    },
+    {
+     "k": "p",
+     "text": "They then just hangout for the rest of the trip. Doomscroll, gambling, watching football, gambling, do streetpass with their Nintendo 4DS’s, gambling, and strategize what they should do to defeat this mysterious emperor. The Nintendo 4DS is like the Nintendo 3DS but better. They play a lot of Super Smash Bros. for the Nintendo 4DS together too. They debate on who would be a better president, John Freedom or Flowery. Then they get drunk and pass out.",
+     "runs": [
+      [
+       "",
+       "They then just hangout for the rest of the trip. Doomscroll, gambling, watching football, gambling, do streetpass with their Nintendo 4DS’s, gambling, and strategize what they should do to defeat this mysterious emperor. The Nintendo 4DS is like the Nintendo 3DS but better. They play a lot of Super Smash Bros. for the Nintendo 4DS together too. They debate on who would be a better president, John Freedom or Flowery. Then they get drunk and pass out."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Vinny wakes up to see the Burger King inside the Double Whopper Chopper completely trashed. Probably because they got black out drunk. Vinny grabs The Shadow Cape off the floor and puts it on. The Double Whopper Chopper lands in a city called Trenton. The door opens and the group walks out onto the destroyed streets. “What the fuck happened here?” Flowery says.",
+     "runs": [
+      [
+       "",
+       "Vinny wakes up to see the Burger King inside the Double Whopper Chopper completely trashed. Probably because they got black out drunk. Vinny grabs The Shadow Cape off the floor and puts it on. The Double Whopper Chopper lands in a city called Trenton. The door opens and the group walks out onto the destroyed streets. “What the fuck happened here?” Flowery says."
+      ]
+     ]
+    },
+    {
+     "k": "box",
+     "who": "flowery",
+     "runs": [
+      [
+       "",
+       "What the fuck happened here?"
+      ]
+     ],
+     "text": "What the fuck happened here?"
+    },
+    {
+     "k": "p",
+     "text": "Suddenly, William Livingston runs out towards them. He is the founder of the Jersey System. He falls to his knees and begs. “Oh please, help the Jersey System! Not only are we taking L’s from our Hockey Team, but a new Emperor is trying to take over!” Livingston says. “It’s ok, I’ve dealt with this before.” Vinny says. “Of course you have, Vinny. The Great Double Whopper with Cheese god says that he cannot wait to meet you once you have formed the VIGOUROS V TO TAKE DOWN THE TO-” “Yeah whatever, pal.” Vinny, Aesop Rock and Flowery search for the tyrant. They search for about 16 minutes before hearing an explosion and some evil-ass laughing. They run down the street and look down the next block. Flowery runs further and checks down the other block. Flowery freezes in place. He cannot believe his eyes. “ma-ma-ma-ma-ma-ma-ma-ma-ma.” Flowery mutters.",
+     "runs": [
+      [
+       "",
+       "Suddenly, William Livingston runs out towards them. He is the founder of the Jersey System. He falls to his knees and begs. “Oh please, help the Jersey System! Not only are we taking L’s from our Hockey Team, but a new Emperor is trying to take over!” Livingston says. “It’s ok, I’ve dealt with this before.” Vinny says. “Of course you have, Vinny. "
+      ],
+      [
+       "gb",
+       "The Great Double Whopper with Cheese god "
+      ],
+      [
+       "",
+       "says that he cannot wait to meet you once you have formed the VIGOUROS V TO TAKE DOWN THE TO-” “Yeah whatever, pal.” Vinny, Aesop Rock and Flowery search for the tyrant. They search for about 16 minutes before hearing an explosion and some evil-ass laughing. They run down the street and look down the next block. Flowery runs further and checks down the other block. Flowery freezes in place. He cannot believe his eyes. “ma-ma-ma-ma-ma-ma-ma-ma-ma.” Flowery mutters."
+      ]
+     ]
+    },
+    {
+     "k": "box",
+     "who": "flowery",
+     "runs": [
+      [
+       "",
+       "ma-ma-ma-ma-ma-ma-ma-ma-ma."
+      ]
+     ],
+     "text": "ma-ma-ma-ma-ma-ma-ma-ma-ma."
+    },
+    {
+     "k": "p",
+     "text": "Vinny runs up to Flowery. “What? What is it?” Vinny asks.",
+     "runs": [
+      [
+       "",
+       "Vinny runs up to Flowery. “What? What is it?” Vinny asks."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“ma-ma-ma-ma-ma-ma-ma-ma-ma.” Flowery mutters again. Vinny looks at where Flowery is looking. Vinny freezes too. The man taking over the Jersey System floats above, laughing. They both start screaming the same thing in unison as Vinny points at him. “Ma-ma-ma-ma-ma-ma-ma-ma-ma!",
+     "runs": [
+      [
+       "",
+       "“ma-ma-ma-ma-ma-ma-ma-ma-ma.” Flowery mutters again. Vinny looks at where Flowery is looking. Vinny freezes too. The man taking over the Jersey System floats above, laughing. They both start screaming the same thing in unison as Vinny points at him. “Ma-ma-ma-ma-ma-ma-ma-ma-ma!"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "MA-MA-MA-MA-MA-MA-MA-MA-MA!!!-- MAN RAY!!!!!!!”",
+     "runs": [
+      [
+       "",
+       "MA-MA-MA-MA-MA-MA-MA-MA-MA!!!-- "
+      ],
+      [
+       "gk big",
+       "MAN RAY!!!!!!!”"
+      ]
+     ]
+    },
+    {
+     "k": "pic",
+     "file": "story-man-ray.jpg",
+     "alt": "Man Ray, arms raised, floating in a beam of green light.",
+     "w": 474,
+     "h": 359
+    }
+   ]
+  },
+  {
+   "slug": "chapter-5",
+   "heading": "Chapter 5: Before The Manreign (Flashback)",
+   "hruns": [
+    [
+     "gb",
+     "Chapter 5: Before The "
+    ],
+    [
+     "gr",
+     "Man"
+    ],
+    [
+     "gb",
+     "reign (Flashback)"
+    ]
+   ],
+   "blocks": [
+    {
+     "k": "p",
+     "text": "September 27th, 1992. The Jersey System. Man Ray is not doing very poggers right now. He is trapped inside of a frozen tartar sauce mold. William Livingston and Mr Beast trapped him there after he tried to take over the Uniontown System back in 1989. On the planet House, where Dr. House owns, Man Ray is trapped in his frozen tartar sauce prison in the basement of House’s house. Dr. House walks down into his basement with The Dirty Bubble, Barnacle Man, Bronny James, and Hank Schrader. “So, what brings you into my basement? House.” House asks. “We’re here to release him.” Barnacle Man says and points at Man Ray inside the frozen tartar sauce. “Ah, I see. Well I can’t let you do that. House.” House responds. Bronny James charges at House. “Did you hiccup 13 hours and 26 minutes ago, Lebron Jr.? And did you also have leg pain when you got out of your bed when you had to go take a piss at 1:16am?” House asks. “Yeah, why?” Bronny asks as he is still charging at House. “Then you might have Friedreich ataxia. It’s a rare disorder that progressively damages the nervous system, leading to severe balance problems and the inability to walk.” House says. Bronny James then falls over. His muscles become weak. “What did you just do to him?” Hank Schrader asks. “It causes unsteady gait, muscle weakness, and often results in reliance on a wheelchair within 10–20 years of symptom onset.” House says. Hank throws multiple small things at House. House manages to catch one before it hits his face. House looks down at the object. “Why did you throw rocks at me?” “Jesus, House. They’re minerals.” House gets distracted by that and the Dirty bubble knocks him over. Barnacle man runs over to the mold and pulls the “Unfreeze” lever. Suddenly the tartar sauce started to melt. “I’M FREE!!!!” Man Ray screams. “I have been trapped in this disgusting prison for far too long. What has changed? Does the TON 618 still rule the Kanye System?” Man Ray says. “Yeah.” Bronny James says, on the floor. “Well, we're gonna need a lot of power to take over the universe. Especially if we have to fight Chris. But first, we must take over the Jersey System, then the Uniontown System, then the Kanye System, and all of the other systems after that.” House grunts. “How are you supposed to do that?” House asks. “I will find the Ratio Stones.” Man Ray responds.",
+     "runs": [
+      [
+       "",
+       "September 27th, 1992. The Jersey System. Man Ray is not doing very poggers right now. He is trapped inside of a frozen tartar sauce mold. William Livingston and Mr Beast trapped him there after he tried to take over the Uniontown System back in 1989. On the planet House, where Dr. House owns, Man Ray is trapped in his frozen tartar sauce prison in the basement of House’s house. Dr. House walks down into his basement with The Dirty Bubble, Barnacle Man, Bronny James, and Hank Schrader. “So, what brings you into my basement? House.” House asks. “We’re here to release him.” Barnacle Man says and points at Man Ray inside the frozen tartar sauce. “Ah, I see. Well I can’t let you do that. House.” House responds. Bronny James charges at House. “Did you hiccup 13 hours and 26 minutes ago, Lebron Jr.? And did you also have leg pain when you got out of your bed when you had to go take a piss at 1:16am?” House asks. “Yeah, why?” Bronny asks as he is still charging at House. “Then you might have Friedreich ataxia. It’s a rare disorder that progressively damages the nervous system, leading to severe balance problems and the inability to walk.” House says. Bronny James then falls over. His muscles become weak. “What did you just do to him?” Hank Schrader asks. “It causes unsteady gait, muscle weakness, and often results in reliance on a wheelchair within 10–20 years of symptom onset.” House says. Hank throws multiple small things at House. House manages to catch one before it hits his face. House looks down at the object. “Why did you throw rocks at me?” “Jesus, House. They’re minerals.” House gets distracted by that and the Dirty bubble knocks him over. Barnacle man runs over to the mold and pulls the “Unfreeze” lever. Suddenly the tartar sauce started to melt. “I’M FREE!!!!” Man Ray screams. “I have been trapped in this disgusting prison for far too long. What has changed? Does the TON 618 still rule the Kanye System?” Man Ray says. “Yeah.” Bronny James says, on the floor. “Well, we're gonna need a lot of power to take over the universe. Especially if we have to fight Chris. But first, we must take over the Jersey System, then the Uniontown System, then the Kanye System, and all of the other systems after that.” House grunts. “How are you supposed to do that?” House asks. “I will find the Ratio Stones.” Man Ray responds."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "The Ratio stones are like the Infinity stones, only stronger because of their ratio. There are 6 stones in total.",
+     "runs": [
+      [
+       "",
+       "The Ratio stones are like the Infinity stones, only stronger because of their ratio. There are 6 stones in total."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "The L stone, a yellow stone that makes your opponents more likely to take an L. The Didn't Ask stone, a green stone that humiliates the opponent, destroying the opponent’s confidence on sight, and rewind time by 13 seconds.",
+     "runs": [
+      [
+       "",
+       "The L stone, a yellow stone that makes your opponents more likely to take an L. The Didn't Ask stone, a green stone that humiliates the opponent, destroying the opponent’s confidence on sight, and rewind time by 13 seconds."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "The Cringe stone, which gives great cringe power. (Found in the Cringe Universe) The Skill Issue Stone, which takes skills away from the opponent.",
+     "runs": [
+      [
+       "",
+       "The Cringe stone, which gives great cringe power. (Found in the Cringe Universe) The Skill Issue Stone, which takes skills away from the opponent."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "The Don’t Care stone, which makes the bearer of this stone heart as black as coal, making them not give a damn about anything. (Boosts confidence by a significant amount). It also can make you and your team teleport to any destination. (Because the stone doesn't care about physics.)",
+     "runs": [
+      [
+       "",
+       "The Don’t Care stone, which makes the bearer of this stone heart as black as coal, making them not give a damn about anything. (Boosts confidence by a significant amount). It also can make you and your team teleport to any destination. (Because the stone doesn't care about physics.)"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "And the CURSE OF THE NILE‼️‼️stone, which can curse the opponent with the Curse of the Nile maily, and many other curse if you are also bearing the Cringe stone.",
+     "runs": [
+      [
+       "",
+       "And the CURSE OF THE NILE‼️‼️stone, which can curse the opponent with the Curse of the Nile maily, and many other curse if you are also bearing the Cringe stone."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "With all of these stones, you can snap your fingers and get all of the Ratio in the Universe. Making you theoretically unstoppable.",
+     "runs": [
+      [
+       "",
+       "With all of these stones, you can snap your fingers and get all of the Ratio in the Universe. Making you theoretically unstoppable."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“Well, because I’m always right about my patients, your symptom is that you will eventually be stopped and not take over the Jersey System.” House says. “Oh, do not be so sure of that, Housethan.” Man Ray says. The E.V.I.L. (Every Villain is Lemons) Gang walks out of the house while imprisoning House in the frozen tartar sauce, which is under House’s house, which House’s house is destroyed, leaving House trapped under the rubble of House’s house.",
+     "runs": [
+      [
+       "",
+       "“Well, because I’m always right about my patients, your symptom is that you will eventually be stopped and not take over the Jersey System.” House says. “Oh, do not be so sure of that, Housethan.” Man Ray says. The E.V.I.L. (Every Villain is Lemons) Gang walks out of the house while imprisoning House in the frozen tartar sauce, which is under House’s house, which House’s house is destroyed, leaving House trapped under the rubble of House’s house."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“Boss, we found this while looking for your location.” Hank Schrader says, holding the Don’t Care stone. “The Don’t Care stone, where did you find this?” Man Ray asks. “Jesus, Man Ray, they're minerals. We found it in the Dunder Mifflin Galaxy.” Man Ray grabs the stone from Hank, and puts in his gauntlet. The power of not caring fills within Man Ray. “Next stop, the Cringe Universe.” Man Ray says as his gauntlet glows. The E.V.I.L. Gang gets transported into the Cringe Universe.",
+     "runs": [
+      [
+       "",
+       "“Boss, we found this while looking for your location.” Hank Schrader says, holding the Don’t Care stone. “The Don’t Care stone, where did you find this?” Man Ray asks. “Jesus, Man Ray, they're minerals. We found it in the Dunder Mifflin Galaxy.” Man Ray grabs the stone from Hank, and puts in his gauntlet. The power of not caring fills within Man Ray. “Next stop, the Cringe Universe.” Man Ray says as his gauntlet glows. The E.V.I.L. Gang gets transported into the Cringe Universe."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Man Ray and his team land into Nazi, Cringermany. Everywhere is Nazi something. It is the Cringe Universe. Nazis surround the E.V.I.L gang. They aim their weapons at them. “(What are you doing in the greatest universe?!)” A nazi screams in German. “(I’m looking for the Cringe Stone, I know that you fascists have it.)” Man Ray responds in German. “(You will never get the Cringe Stone. It has been held in our great universe for many years. It was not created for a semitic man!)” another nazi says, putting his hand on the trigger. “(Luckily for me, I am not Jewish.)” Man Ray says. He charges up the Don’t Care Stone, making him not give a fuck about whats about to happen. Man Ray’s confidence has been boosted significantly. The E.V.I.L. Gang charges at all of the Nazis surrounding them. The Nazis start firing, but it's no use. The power of Bronny James’ wheelchair runs over the 3rd Reich. Nazi samurais show up and start throwing ninja-swastikas. The E.V.I.L. Gang and the Axis battled for quite some time, until the E.V.I.L. Gang were too much for them. Every soldier in Nazi, Cringermany was either wounded, surrendered, or dead. Man Ray walks along the battlefield. He looks down at a Nazi Commander. He starts stepping on his wounded leg. The Nazi screams out in pain. L. “(Where is the Cringe Stone, German?)” Man Rays asks. “(It is in the tomb of our creator… the one who goes by Elon… Mush…)” The Nazi says, dying dramatically. Man Ray looks up and back at his minions. “The tomb of Elon Mush is somewhere in the Cringe Universe.” Man Ray says in English. “Find the tomb and bring me there.” The E.V.I.L. Gang split up and searched every corner of the Cringe Universe for the Tomb of Elon Mush.",
+     "runs": [
+      [
+       "",
+       "Man Ray and his team land into Nazi, Cringermany. Everywhere is Nazi something. It is the Cringe Universe. Nazis surround the E.V.I.L gang. They aim their weapons at them. “(What are you doing in the greatest universe?!)” A nazi screams in German. “(I’m looking for the Cringe Stone, I know that you fascists have it.)” Man Ray responds in German. “(You will never get the Cringe Stone. It has been held in our great universe for many years. It was not created for a semitic man!)” another nazi says, putting his hand on the trigger. “(Luckily for me, I am not Jewish.)” Man Ray says. He charges up the Don’t Care Stone, making him not give a fuck about whats about to happen. Man Ray’s confidence has been boosted significantly. The E.V.I.L. Gang charges at all of the Nazis surrounding them. The Nazis start firing, but it's no use. The power of Bronny James’ wheelchair runs over the 3rd Reich. Nazi samurais show up and start throwing ninja-swastikas. The E.V.I.L. Gang and the Axis battled for quite some time, until the E.V.I.L. Gang were too much for them. Every soldier in Nazi, Cringermany was either wounded, surrendered, or dead. Man Ray walks along the battlefield. He looks down at a Nazi Commander. He starts stepping on his wounded leg. The Nazi screams out in pain. L. “(Where is the Cringe Stone, German?)” Man Rays asks. “(It is in the tomb of our creator… the one who goes by Elon… Mush…)” The Nazi says, dying dramatically. Man Ray looks up and back at his minions. “The tomb of Elon Mush is somewhere in the Cringe Universe.” Man Ray says in English. “Find the tomb and bring me there.” The E.V.I.L. Gang split up and searched every corner of the Cringe Universe for the Tomb of Elon Mush."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Until, on November 4th, 1992. Bronny James was cruising around on his custom Lakers wheelchair, when he spotted a planet no one had marked before. Bronny flew down into the planet. He landed inside of a mushroom forest. A mushroom kingdom, if you’re feeling proper. Nobody had ever visited this planet in years. Bronny calls over the rest of the Gang and Man Ray teleports all of them to Bronny’s location. Man Ray beams the mushroom forest down with lasers, revealing an oak trapdoor leading into a bunker under the forest. They jump down into the bunker and search. Murals from the past of Elon Mush creating the Multiverse because he wanted to recreate Spider-Man Across the Spiderverse. The Gang travels deeper. Another mural shows up on the wall. It’s one of Elon Mush creating the Cringe Universe full of Nazis by accident. “These walls tell a magnificent story.” Man Ray says. Finally, the Gang stops at a door. On the door was one final mural with a message.“After which there was a great famine and elon mush died of nfl poisoning.” reads above the mural of Elon Mush dying of NFL poisoning. “Tragic.” Man Ray says. “A man of great power, reduced to bones because of the NFL.” Man Ray charges up his laser beams from his hands. “There will be no more NFL poisoning after I conquer this system and all others.” Man Ray destroys the door. On the other side was Elon Mush’s skeleton. He was holding the Cringe Stone in his hands. “Finally.” Man Ray reaches for the Cringe Stone.",
+     "runs": [
+      [
+       "",
+       "Until, on November 4th, 1992. Bronny James was cruising around on his custom Lakers wheelchair, when he spotted a planet no one had marked before. Bronny flew down into the planet. He landed inside of a mushroom forest. A mushroom kingdom, if you’re feeling proper. Nobody had ever visited this planet in years. Bronny calls over the rest of the Gang and Man Ray teleports all of them to Bronny’s location. Man Ray beams the mushroom forest down with lasers, revealing an oak trapdoor leading into a bunker under the forest. They jump down into the bunker and search. Murals from the past of Elon Mush creating the Multiverse because he wanted to recreate "
+      ],
+      [
+       "i",
+       "Spider-Man Across the Spiderverse. "
+      ],
+      [
+       "",
+       "The Gang travels deeper. Another mural shows up on the wall. It’s one of Elon Mush creating the Cringe Universe full of Nazis by accident. “These walls tell a magnificent story.” Man Ray says. Finally, the Gang stops at a door. On the door was one final mural with a message.“After which there was a great famine and elon mush died of nfl poisoning.” reads above the mural of Elon Mush dying of NFL poisoning. “Tragic.” Man Ray says. “A man of great power, reduced to bones because of the NFL.” Man Ray charges up his laser beams from his hands. “There will be no more NFL poisoning after I conquer this system and all others.” Man Ray destroys the door. On the other side was Elon Mush’s skeleton. He was holding the Cringe Stone in his hands. “Finally.” Man Ray reaches for the Cringe Stone."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“Not so fast, Raymond.”",
+     "runs": [
+      [
+       "",
+       "“Not so fast, Raymond.”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Man Ray turns around. Kobe Bryant stands at the end of the room, wielding the last 4 Ratio Stones. “Mr. Bryant. How is it going?” “What's GOING to happen is I’m gonna stop you from getting ratio and take over the Jersey System.” Man Ray’s gang jumps Kobe, but Kobe uses the power of Ratio to beat them in an instant. “Hand over both those stones, Raymond.” Man Ray puts the Cringe Stone inside his gauntlet. “Are you a different animal and the same beast?” Kobe asks. Man Ray just stands there smiling. Smiling like he just bet it all on black and won. Kobe charges at Man Ray and uses his Black Mamba 180 side flip kick to the balls. Man Ray takes the hit like how a stoppable force meets an immovable object. “How are you not affected by my ratio?! I have L + Didn’t ask + Skill Issue + CURSE OF THE NILE! I should have more ratio then you, Man Ray! This has got to be a foul!” Kobe yells. “Don’t Care + Cringe” Man Ray says as he uppercuts Kobe’s jaw. Kobe gets sent flying out of the bunker. Man Ray flies back towards him. “I have more ratio then you. How is this possible?!” Kobe yells. “I Don’t Care that you have more ratio. That’s what's making me more powerful, Kobe Bean.” Man Ray flies straight at Kobe. “Cringe.” Man Ray says as he takes the Ratio stone from Kobe and slams him down into the fungus. Man Ray equips the Ratio Stones to his gauntlet. He snaps his fingers with ratio.The Ratio flows through him. He now has more ratio then anyone in the Universe. As a last ditch effort, Kobe Bryant seals the Cringe Universe. Keeping anyone from entering or leaving the Cringe Universe for 3 entire years. Man Ray flies down to Kobe. “That was a mistake.” Man Ray says to Kobe. “I trust my boy Livingston. Soon he’ll find a hero, a legend… to stop you from taking over the universe.” “And who is this hero you speak of?”",
+     "runs": [
+      [
+       "",
+       "Man Ray turns around. Kobe Bryant stands at the end of the room, wielding the last 4 Ratio Stones. “Mr. Bryant. How is it going?” “What's GOING to happen is I’m gonna stop you from getting ratio and take over the Jersey System.” Man Ray’s gang jumps Kobe, but Kobe uses the power of Ratio to beat them in an instant. “Hand over both those stones, Raymond.” Man Ray puts the Cringe Stone inside his gauntlet. “Are you a different animal and the same beast?” Kobe asks. Man Ray just stands there smiling. Smiling like he just bet it all on black and won. Kobe charges at Man Ray and uses his Black Mamba 180 side flip kick to the balls. Man Ray takes the hit like how a stoppable force meets an immovable object. “How are you not affected by my ratio?! I have L + Didn’t ask + Skill Issue + CURSE OF THE NILE! I should have more ratio then you, Man Ray! This has got to be a foul!” Kobe yells. “Don’t Care + Cringe” Man Ray says as he uppercuts Kobe’s jaw. Kobe gets sent flying out of the bunker. Man Ray flies back towards him. “I have more ratio then you. How is this possible?!” Kobe yells. “I Don’t Care that you have more ratio. That’s what's making me more powerful, Kobe Bean.” Man Ray flies straight at Kobe. “Cringe.” Man Ray says as he takes the Ratio stone from Kobe and slams him down into the fungus. Man Ray equips the Ratio Stones to his gauntlet. He snaps his fingers with ratio.The Ratio flows through him. He now has more ratio then anyone in the Universe. As a last ditch effort, Kobe Bryant seals the Cringe Universe. Keeping anyone from entering or leaving the Cringe Universe for 3 entire years. Man Ray flies down to Kobe. “That was a mistake.” Man Ray says to Kobe. “I trust my boy Livingston. Soon he’ll find a hero, a legend… to stop you from taking over the universe.” “And who is this hero you speak of?”"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "chapter-6",
+   "heading": "Chapter 6: The Manreign",
+   "hruns": [
+    [
+     "gb",
+     "Chapter 6: The "
+    ],
+    [
+     "gr",
+     "Man"
+    ],
+    [
+     "gb",
+     "reign"
+    ]
+   ],
+   "blocks": [
+    {
+     "k": "p",
+     "text": "“VINNY!!! HOLY SHIT IT’S FUCKING MAN RAY!!” Aesop Rock yells in english, running around the corner.",
+     "runs": [
+      [
+       "",
+       "“VINNY!!! HOLY SHIT IT’S FUCKING MAN RAY!!” Aesop Rock yells in english, running around the corner."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Yeah we’re back, It’s November 4th, 1995. The Manreign has begun, bitches. Wasn't that flashback genuinely so cool? You get how Man Ray is here? Do you get how he was trapped in the Cringe Universe for 3 years straight, and now suddenly returns? You do? Nerddddd. Anyway.",
+     "runs": [
+      [
+       "",
+       "Yeah we’re back, It’s November 4th, 1995. The Manreign has begun, bitches. Wasn't that flashback genuinely so cool? You get how Man Ray is here? Do you get how he was trapped in the Cringe Universe for 3 years straight, and now suddenly returns? You do? Nerddddd. Anyway."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“I am finally free of that disgusting fascist prison of a universe! Soon the Jersey System will be under my rule!” Man Ray yells. Vinny flies at Man Ray. He catches Vinny and throws him back to the ground. “Ratio + L” Man Ray says. Flowery uses his Jarona on Man Ray. Man Ray gets shockwaved back into a building. The Dirty Bubble picks up Flowery and traps him inside of him. Aesop Rock starts saying random bullshit and attacking Barnacle Man and Bronny James. Aesop manages to hit Barnacle Man, but is swept by Bronny’s speed on his wheelchair. Man Ray flies out of the building. He uses ratio to connect all of the TV broadcasts and phones in the Jersey System to a camera placed on him.",
+     "runs": [
+      [
+       "",
+       "“I am finally free of that disgusting fascist prison of a universe! Soon the Jersey System will be under my rule!” Man Ray yells. Vinny flies at Man Ray. He catches Vinny and throws him back to the ground. “Ratio + L” Man Ray says. Flowery uses his "
+      ],
+      [
+       "bi",
+       "Jarona"
+      ],
+      [
+       "",
+       " on Man Ray. Man Ray gets shockwaved back into a building. The Dirty Bubble picks up Flowery and traps him inside of him. Aesop Rock starts saying random bullshit and attacking Barnacle Man and Bronny James. Aesop manages to hit Barnacle Man, but is swept by Bronny’s speed on his wheelchair. Man Ray flies out of the building. He uses ratio to connect all of the TV broadcasts and phones in the Jersey System to a camera placed on him."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“Hello people of The Jersey System. I am Man Ray. Your new emperor. If you join the Man Ray Empire, I will grant you ratio. I will care, will ask, give you Ws, cure you, and will not cringe at you all.” Man Ray says. He flies down to Vinny and picks him up by the hair. He shows Vinny to the camera. “This is Vinny. The Hero of the Violent and Vivid and whatever bullshit prophecy he is in to take down the TON 618. Yes, THIS VINNY. The supposed “legend” wears a Burger King uniform. He is not your savior from the TON 618, I AM. I am legally changing my name to Vinny after I take ove- I mean legally own the Universe, and take down the tyrant TON 618, so that I may be the TRUE VINNY of this VERY VIOLENT and VIVID Prophecy that will come to pass because of how VALUABLE and VIBRANT it is because of how much I, YES, I shall not be in VAIN! Let this fake Vinny be an example of whoever dares to try and stop me.” Man Ray throws Vinny downtown. The camera zooms into Vinny’s unconscious body. Man Ray laughs evilly. He ends the broadcast there. The E.V.I.L. Gang flies off from the city and into space, flying to the E.V.I.L. Base, even though they can literally fucking teleport.",
+     "runs": [
+      [
+       "",
+       "“Hello people of The Jersey System. I am Man Ray. Your new emperor. If you join the Man Ray Empire, I will grant you ratio. I will care, will ask, give you Ws, cure you, and will not cringe at you all.” Man Ray says. He flies down to Vinny and picks him up by the hair. He shows Vinny to the camera. “This is Vinny. The Hero of the Violent and Vivid and whatever bullshit prophecy he is in to take down the TON 618. Yes, THIS VINNY. The supposed “legend” wears a Burger King uniform. He is not your savior from the TON 618, I AM. I am legally changing my name to Vinny after I take ove- I mean legally own the Universe, and take down the tyrant TON 618, so that I may be the TRUE VINNY of this VERY VIOLENT and VIVID Prophecy that will come to pass because of how VALUABLE and VIBRANT it is because of how much I, YES, I shall not be in VAIN! Let this fake Vinny be an example of whoever dares to try and stop me.” Man Ray throws Vinny downtown. The camera zooms into Vinny’s unconscious body. Man Ray laughs evilly. He ends the broadcast there. The E.V.I.L. Gang flies off from the city and into space, flying to the E.V.I.L. Base, even though they can literally fucking teleport."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“Aw shit, that hurt.” Vinny says as he gets up. Aesop Rock runs over to Vinny. “You can get a robot limb for your blown off limb. The dictator is an egg in a stump, a gartic phone without an LAN cable. The majority should stick to the script.” Aesop says. Flowery flies to them. “He’s right. We need to make sure Man Ray doesn't take anymore of the Jersey System. We need a political debate.” Flowery says. “I think I can help with that.” A voice from around the corner said. The man walks out of the creepy as shit corner wearing a hood. “Who are you?” Vinny asks. The man takes off his hood. It’s Boe Jiden; Joe Biden’s secret clone except he has red eyes. “I can debate anything. I am a master at debating.” Boe Jiden says. “The Attack of The Clones. Horse wagon wielder.\" Aesop says. “You really think you can debate against Man Ray?” Vinny asks. Boe Jiden hits a sick-ass dance move. The three seemed impressed. “Damn dude do that shit again.” They say. Boe Jiden hits the same sick-ass dance move. “Oooooooh shit that was so cool.” Boe Jiden grabs the camera the Man Ray used earlier. He turns it on and the broadcast starts playing. “Man Ray. You are not so tuff nor not so cool. I wanna debate against you if you really want to take over the Jersey System. How about we host a Left Right Debate Night tonight, and we’ll see who can rule over the Jersey System better. Also, check this shit out.” Boe Jiden does the same sick-ass dance move. “Be there or be square.” Boe says and turns off the camera. “Does he even know where you guys are going to debate?” Vinny asks. “Of course he does. There is only one place where two men can debate.” “Where is that?”",
+     "runs": [
+      [
+       "",
+       "“Aw shit, that hurt.” Vinny says as he gets up. Aesop Rock runs over to Vinny. “You can get a robot limb for your blown off limb. The dictator is an egg in a stump, a gartic phone without an LAN cable. The majority should stick to the script.” Aesop says. Flowery flies to them. “He’s right. We need to make sure Man Ray doesn't take anymore of the Jersey System. We need a political debate.” Flowery says. “I think I can help with that.” A voice from around the corner said. The man walks out of the creepy as shit corner wearing a hood. “Who are you?” Vinny asks. The man takes off his hood. It’s Boe Jiden; Joe Biden’s secret clone except he has red eyes. “I can debate anything. I am a master at debating.” Boe Jiden says. “The Attack of The Clones. Horse wagon wielder.\" Aesop says. “You really think you can debate against Man Ray?” Vinny asks. Boe Jiden hits a sick-ass dance move. The three seemed impressed. “Damn dude do that shit again.” They say. Boe Jiden hits the same sick-ass dance move. “Oooooooh shit that was so cool.” Boe Jiden grabs the camera the Man Ray used earlier. He turns it on and the broadcast starts playing. “Man Ray. You are not so tuff nor not so cool. I wanna debate against you if you really want to take over the Jersey System. How about we host a Left Right Debate Night tonight, and we’ll see who can rule over the Jersey System better. Also, check this shit out.” Boe Jiden does the same sick-ass dance move. “Be there or be square.” Boe says and turns off the camera. “Does he even know where you guys are going to debate?” Vinny asks. “Of course he does. There is only one place where two men can debate.” “Where is that?”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“The Chapter 5 Season 1 Fortnite Map”, Jersey System November 7th, 1995",
+     "runs": [
+      [
+       "i",
+       "“The Chapter 5 Season 1 Fortnite Map”, Jersey System November 7th, 1995"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“WELCOME FOLKS TO LEFT RIGHT DEBATE NIGHT!!!” Mr. Ant Tenna yells to the audience.",
+     "runs": [
+      [
+       "",
+       "“WELCOME FOLKS TO "
+      ],
+      [
+       "imp big",
+       "LEFT RIGHT DEBATE NIGHT!!!” "
+      ],
+      [
+       "",
+       "Mr. Ant Tenna yells to the audience."
+      ]
+     ]
+    },
+    {
+     "k": "box",
+     "who": "tenna",
+     "runs": [
+      [
+       "",
+       "WELCOME FOLKS TO LEFT RIGHT DEBATE NIGHT!!!"
+      ]
+     ],
+     "text": "WELCOME FOLKS TO LEFT RIGHT DEBATE NIGHT!!!"
+    },
+    {
+     "k": "p",
+     "text": "The audience cheers. “WE HAVE A WONDERFUL DEBATE TONIGHT FOLKS! I’M YOUR HOST, MR. ANT TENNA, BUT YOU CAN JUST CALL ME TENNA! TONIGHT, WHOEVER WINS GETS TO RULE OVER THE JERSEY SYSTEM!!!",
+     "runs": [
+      [
+       "",
+       "The audience cheers. “WE HAVE A "
+      ],
+      [
+       "lob big",
+       "WONDERFUL "
+      ],
+      [
+       "",
+       "DEBATE TONIGHT FOLKS! I’M YOUR HOST, MR. ANT TENNA, BUT YOU CAN JUST CALL ME TENNA! TONIGHT, WHOEVER WINS GETS TO RULE OVER "
+      ],
+      [
+       "gi big",
+       "THE JERSEY SYSTEM!!!"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "The audience cheers louder. “SHALL WE GET STARTED?” Tenna asks. “YES!” The audience yells. “ALRIGHT, FOLKS! MIKE, THE LIGHTS ONTO OUR DEBATORS, PLEASE! BECAUSE ITS LEFT RIGHT DEBATE NIGHT!!!” The camera and lights pan to Man Ray and Boe Jiden, standing on a stage in the middle of the island with pedestals. “WELCOME DEBATORS! IT’S TIME TO DEBATE SO THE FLOOR IS YOURS!” Tenna says. “The floor is already mine, I own everything in the Jersey System.” Man Ray says. “Nuh uh, no you don’t. You haven't won this debate.” Boe says. “Who are you to tell me what is mine and what isn’t?” Man Ray asks. “I am Boe Jiden. The Jidenest Boe.” Boe Jiden says as he does a sick-ass dance move. The audience cheers. “I can do that too, you know.” Man Ray says while doing a sicker-ass dance move. The audience cheers even more. “Dang I didn't know you were chill like that.” Boe Jiden daps up Man Ray. A bell dings. “WOAH DID YOU HEAR THAT, FOLKS? IT’S TIME FOR FIVE FAVORITES!” Everyone cheers. “MR. RAY, YOU’RE UP FIRST!”",
+     "runs": [
+      [
+       "",
+       "The audience cheers louder. “SHALL WE GET STARTED?” Tenna asks. “YES!” The audience yells. “ALRIGHT, FOLKS! MIKE, THE LIGHTS ONTO OUR DEBATORS, PLEASE! BECAUSE ITS "
+      ],
+      [
+       "imp big",
+       "LEFT RIGHT DEBATE NIGHT!!!” "
+      ],
+      [
+       "",
+       "The camera and lights pan to Man Ray and Boe Jiden, standing on a stage in the middle of the island with pedestals. “WELCOME DEBATORS! IT’S TIME TO DEBATE SO THE FLOOR IS YOURS!” Tenna says. “The floor is already mine, I own everything in the Jersey System.” Man Ray says. “Nuh uh, no you don’t. You haven't won this debate.” Boe says. “Who are you to tell me what is mine and what isn’t?” Man Ray asks. “I am Boe Jiden. The Jidenest Boe.” Boe Jiden says as he does a sick-ass dance move. The audience cheers. “I can do that too, you know.” Man Ray says while doing a sicker-ass dance move. The audience cheers even more. “Dang I didn't know you were chill like that.” Boe Jiden daps up Man Ray. A bell dings. “WOAH DID YOU HEAR THAT, FOLKS? IT’S TIME FOR "
+      ],
+      [
+       "mw big",
+       "FIVE FAVORITES!” "
+      ],
+      [
+       "",
+       "Everyone cheers. “MR. RAY, YOU’RE UP FIRST!”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“WHAT IS YOUR FAVORITE NICKNAME FOR YOURSELF?”",
+     "runs": [
+      [
+       "",
+       "“WHAT IS YOUR FAVORITE NICKNAME FOR YOURSELF?”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“Manly Raymond.”",
+     "runs": [
+      [
+       "",
+       "“Manly Raymond.”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“FAVORITE BILL?”",
+     "runs": [
+      [
+       "",
+       "“FAVORITE BILL?”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“The 3 Dollar one.”",
+     "runs": [
+      [
+       "",
+       "“The 3 Dollar one.”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“WHAT IS YOUR FAVORITE MOVIE?”",
+     "runs": [
+      [
+       "",
+       "“WHAT IS YOUR FAVORITE MOVIE?”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“Back to the Future 2.”",
+     "runs": [
+      [
+       "",
+       "“Back to the Future 2.”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“WHAT ABOUT YOUR FAVORITE ANIMAL SOUND?”",
+     "runs": [
+      [
+       "",
+       "“WHAT ABOUT YOUR FAVORITE ANIMAL SOUND?”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“Blurp.”",
+     "runs": [
+      [
+       "",
+       "“Blurp.”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“FAVORITE SCENT TO SMELL ON A LOVER?”",
+     "runs": [
+      [
+       "",
+       "“FAVORITE SCENT TO SMELL ON A LOVER?”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“Basil.”",
+     "runs": [
+      [
+       "",
+       "“Basil.”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "A bell dings 3 times. “WONDEFUL! MR. BOE, YOU’RE UP!”",
+     "runs": [
+      [
+       "",
+       "A bell dings 3 times. “WONDEFUL! MR. BOE, YOU’RE UP!”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“WHAT IS YOUR FAVORITE NICKNAME FOR YOURSELF?”",
+     "runs": [
+      [
+       "",
+       "“WHAT IS YOUR FAVORITE NICKNAME FOR YOURSELF?”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“Mmmm, Boe Jiden.”",
+     "runs": [
+      [
+       "",
+       "“Mmmm, Boe Jiden.”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“YOUR FAVORITE SHAPE?”",
+     "runs": [
+      [
+       "",
+       "“YOUR FAVORITE SHAPE?”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“Boe Jiden.”",
+     "runs": [
+      [
+       "",
+       "“Boe Jiden.”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“YOUR FAVORITE BODY PART?”",
+     "runs": [
+      [
+       "",
+       "“YOUR FAVORITE BODY PART?”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“Pancreas.”",
+     "runs": [
+      [
+       "",
+       "“Pancreas.”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“WHAT IS YOUR FAVORITE MEAT?”",
+     "runs": [
+      [
+       "",
+       "“WHAT IS YOUR FAVORITE MEAT?”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“Pulled Pork.”",
+     "runs": [
+      [
+       "",
+       "“Pulled Pork.”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "“AND FINALLY, WHAT IS YOUR FAVORITE FORM OF ARTHRITIS?” “Osteoarthritis.”",
+     "runs": [
+      [
+       "",
+       "“AND FINALLY, WHAT IS YOUR FAVORITE FORM OF ARTHRITIS?” “Osteoarthritis.”"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "text": "A bell dings 3 times. The crowd roars. “ABSOLUTELY SPECTACULAR! THOSE WERE SOME AMAZING FAVORITES!” Tenna says. Tenna shuffles his cards. “SO, MR. RAY, WHAT DO YOU PLAN TO DO WHEN YOU TAKE CONTROL OVER THE JERSEY SYSTEM?” “I will bring order into my bidding. I will have all of the ratio as much as my people will, which is all of you. Including you, Anthony Tenna.” Man Ray says. “I HAVE RATIO? MIKE! GET THE GUNS!” Tenna says.",
+     "runs": [
+      [
+       "",
+       "A bell dings 3 times. The crowd roars. “ABSOLUTELY SPECTACULAR! THOSE WERE SOME AMAZING FAVORITES!” Tenna says. Tenna shuffles his cards. “SO, MR. RAY, WHAT DO YOU PLAN TO DO WHEN YOU TAKE CONTROL OVER THE JERSEY SYSTEM?” “I will bring order into my bidding. I will have all of the ratio as much as my people will, which is all of you. Including you, Anthony Tenna.” Man Ray says. “I HAVE RATIO? MIKE! GET THE GUNS!” Tenna says."
       ]
      ]
     }

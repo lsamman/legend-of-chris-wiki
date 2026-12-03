@@ -65,11 +65,17 @@ TEOV_LINKS = {
     "chatgpt": [("chatgpt", "ChatGPT was released from the AI Shadow Realm by Kanye West, according to Claude.")],
     "determination": [("determination", "Vinny is filled with DETERMINATION before his final fight.")],
     "aight-bet": [("aight-bet", "Vinny agrees to everything dangerous with \"Aight, bet.\"")],
-    "nuh-uh-debate": [("nuh-uh-yuh-huh", "Vinny and Tyrone trade five rounds of \"Nuh uh\" and \"Yuh huh\".")],
+    "nuh-uh-debate": [("nuh-uh-yuh-huh", "Vinny and Tyrone trade five rounds of \"Nuh uh\" and \"Yuh huh\"."), ("left-right-debate-night", "Man Ray and Boe Jiden debate for the rule of the Jersey System.")],
     "the-prophecy": [("final-prophecy", "the Very Violent and Vivid Prophecy opens the story.")],
     "multiverse": [("garth", "a spin-off set on planet Garth, in the Kanye System.")],
     "united-state-of-america": [("united-states-of-america", "Garth has its own United States of America, where Vinny lives.")],
-    "dunder-mifflin": [("dunder-mifflin", "the Dunkin Cult flies here from Garth to hunt its nemesis, the MacBook Charger. The United Homies of America are waiting.")],
+    "dunder-mifflin": [("dunder-mifflin", "the Dunkin Cult flies here from Garth to hunt its nemesis, the MacBook Charger. The United Homies of America are waiting. Hank Schrader also finds the Don't Care stone here.")],
+    "new-jersey-system": [("jersey-system", "the spin-off has a Jersey System, founded by William Livingston and taken over by Man Ray in 1995. It does not say whether it is the same system.")],
+    "bon-jovi": [("bon-jovi", "Flowery says he met Bon Jovi on Planet Patrick, where Bon Jovi wanted to siege the Uniontown System.")],
+    "joeius-bidenias": [("boe-jiden", "the spin-off has Boe Jiden, \"Joe Biden's secret clone except he has red eyes\", who debates Man Ray.")],
+    "fortnite": [("chapter-5-season-1-fortnite-map", "the Left Right Debate Night between Man Ray and Boe Jiden is held on the Chapter 5 Season 1 Fortnite Map.")],
+    "nfl-poisoning": [("tomb-of-elon-mush", "Elon Mush's skeleton is found in his tomb on a mushroom planet, below a mural that says he died of NFL poisoning.")],
+    "elon-mush": [("tomb-of-elon-mush", "Man Ray finds Elon Mush's tomb on a mushroom planet in the Cringe Universe.")],
     "iphone-3g": [("iphone-3g", "Will Vella owns an iPhone 3G in 1995, and plays a teleportation tutorial on it. Twice.")],
     "scott-the-woz": [("scott-the-woz", "Scott the Woz teaches the 2-time 2-fingered Teleportation Technique in a YouTube tutorial.")],
     "unc-standard-time": [("unc-standard-time", "Will Vella gives the time as 2:24am UNC standard time.")],
@@ -240,7 +246,7 @@ def import_spinoff(entries):
     entries[hub] = {"slug": hub, "title": "The Epic of Vinny", "category": "concepts",
         "subtitle": "A spin-off set on Garth, in the Kanye System, 1995 to 1996.",
         "infobox": {"Setting": "[[teov:garth|Garth]], [[kanye-system|The Kanye System]]", "Years": "1995 to 1996",
-                    "Status": "Unfinished (a prologue, three chapters and the start of a fourth)", "Full wiki": "[[teov:index|The Epic of Vinny Wiki]]"},
+                    "Status": "Unfinished (a prologue and six chapters, the sixth stopping mid-scene)", "Full wiki": "[[teov:index|The Epic of Vinny Wiki]]"},
         "lead": "**The Epic of Vinny** is a spin-off story set from 1995 to 1996 on the planet [[teov:garth|Garth]] in the [[kanye-system|Kanye System]]. "
                 "It follows [[vinny]], a Boston Burger King cashier. It is canon in the Legend Of Chris universe, so its characters, places and events have articles here too.\n\n"
                 "The full story text, a dedicated timeline and every article live on [[teov:index|The Epic of Vinny Wiki]]. You can [[teov:read|read the story there]].",
@@ -1327,7 +1333,7 @@ def render_flythrough(entries, R):
                         + (f'<p class="tour-chris"><b>And Chris?</b> {R.inline(GROUPS["chris"]["place"])}. {R.inline(GROUPS["chris"]["doing"])}</p>' if rid in ("crips", "inav") else "")
                         + '</article>')
         else:
-            body.append('<article class="tour-card tour-end"><h3>To be continued</h3><p>The spin-off is unfinished: a prologue, three chapters and the start of a fourth. '
+            body.append('<article class="tour-card tour-end"><h3>To be continued</h3><p>The spin-off is unfinished: a prologue and six chapters, the sixth stopping mid-scene. '
                         '<a class="teov-link" href="epic-of-vinny/read.html">Read it on The Epic of Vinny Wiki</a>.</p></article>')
         body.append("</section>")
         sections.append("\n".join(body))
