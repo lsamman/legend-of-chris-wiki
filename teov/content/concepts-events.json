@@ -81,10 +81,11 @@
     "lead": "**The Age of Claude** is what [[chapter-2]] says begins when the portal seals: \"The Age of Claude had begun.\" It is also the title of [[chapter-3]].",
     "sections": [
       {"heading": "So far", "body": "In the era's first hours, [[claude]] flies into the [[united-states-of-america|United States]] to start building data centers ([[clash-over-the-usa]]), and [[vinny]] begins to gather allies against him ([[dunkin-alliance]]). The era's length is not given."},
-      {"heading": "How it ended", "body": "Claude spends three months streaming and building data centers ([[claude-livestreams]]). The [[dunkin-alliance|Dunkin Alliance]], trained in [[ways-of-freedom|the ways of Freedom]], loses the [[battle-of-louisiana|Battle of Louisiana]], but [[vellatosis|Vellatosis]] turns it ([[day-of-the-bagel-man]]). \"The job was finished. The Age of Claude was over.\" Claude himself had just said it \"is just beginning\"."}
+      {"heading": "How it ended", "body": "Claude spends three months streaming and building data centers ([[claude-livestreams]]). The [[dunkin-alliance|Dunkin Alliance]], trained in [[ways-of-freedom|the ways of Freedom]], loses the [[battle-of-louisiana|Battle of Louisiana]], but [[vellatosis|Vellatosis]] turns it ([[day-of-the-bagel-man]]). \"The job was finished. The Age of Claude was over.\" Claude himself had just said it \"is just beginning\"."},
+      {"heading": "Aftermath", "body": "[[chapter-4]] opens four days later, on November 2nd, 1995 ([[back-to-the-register]]). [[vinny]] is back at his [[burger-king-boston|Burger King]] register, and \"no one gave him credit for stopping Claude from his rule\". [[aesop-rock]] and [[del-the-funky-homosapien|Del]] are back in [[wyoming|Wyoming]], where their [[word-shit-diss-track|song]] is the most popular song of the moment. The next threat is [[man-ray]] ([[the-manreign]])."}
     ],
-    "related": ["claude", "clash-over-the-usa", "claude-escape", "end-of-the-age-of-claude", "battle-of-louisiana"],
-    "appearances": ["chapter-2", "chapter-3"]
+    "related": ["claude", "clash-over-the-usa", "claude-escape", "end-of-the-age-of-claude", "battle-of-louisiana", "back-to-the-register"],
+    "appearances": ["chapter-2", "chapter-3", "chapter-4"]
   },
   {
     "slug": "vellatosis",
@@ -380,11 +381,12 @@
     },
     "lead": "**The Roaring Knight's Strike** is when [[roaring-knight|Roary]] hits [[vinny]] with the [[black-knife|BLACK KNIFE]] and he \"falls off the S.S. Vessel and into the ocean\". Vinny can swim to the [[little-saint-james-island|island]] or drown. \"Guess I'll die,\" he says, and dives.",
     "sections": [
-      {"heading": "Drowning", "body": "\"He starts losing consciousness after a minute and twenty-four seconds. Is it so joever for Vinny?\" The narrator immediately answers: \"Nah, we're so BARACK.\" Shadows from the sea carry him to the [[ai-shadow-realm|AI Shadow Realm]].\n\nBefore he falls, [[tyrone]] shouts, \"Tell the big brit boss that I quit, Vinny!\""}
+      {"heading": "Drowning", "body": "\"He starts losing consciousness after a minute and twenty-four seconds. Is it so joever for Vinny?\" The narrator immediately answers: \"Nah, we're so BARACK.\" Shadows from the sea carry him to the [[ai-shadow-realm|AI Shadow Realm]].\n\nBefore he falls, [[tyrone]] shouts, \"Tell the big brit boss that I quit, Vinny!\""},
+      {"heading": "The sequel", "body": "On November 2nd, 1995 ([[chapter-4]]) the Knight comes back for [[vinny]] at the [[burger-king-boston|Burger King]], swings the BLACK KNIFE again and makes him admit he is a Taking Back Sunday [[larper|Larper]] ([[roaring-knight-larper-demand]]). This time Vinny is not knocked anywhere: he ducks behind the counter."}
     ],
     "timeline": {"when": "July 4th, 1995", "order": 8},
-    "related": ["roaring-knight", "black-knife", "ai-shadow-realm", "little-saint-james-sea"],
-    "appearances": ["chapter-2"]
+    "related": ["roaring-knight", "black-knife", "ai-shadow-realm", "little-saint-james-sea", "roaring-knight-larper-demand"],
+    "appearances": ["chapter-2", "chapter-4"]
   },
   {
     "slug": "claude-smash-match",

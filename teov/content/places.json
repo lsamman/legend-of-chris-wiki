@@ -31,6 +31,10 @@
       {
         "heading": "Leaving Garth",
         "body": "In [[chapter-4]], [[vinny]], [[flowery]] and [[aesop-rock]] leave the planet from [[boston]] in the [[double-whopper-chopper|Double Whopper Chopper]] and head for [[jersey-system|the Jersey System]]."
+      },
+      {
+        "heading": "Garth's customs",
+        "body": "[[chapter-4]] says that \"Larper\" is \"the worst thing you can call someone on Garth\", and the people in the [[burger-king-boston|Burger King]] gasp when [[roaring-knight|the Roaring Knight]] uses it on [[vinny]] ([[larper]])."
       }
     ],
     "loc": [
@@ -65,7 +69,8 @@
     ],
     "appearances": [
       "chapter-2",
-      "chapter-3"
+      "chapter-3",
+      "chapter-4"
     ],
     "image": {
       "file": "garth-map.png",
@@ -95,6 +100,10 @@
       {
         "heading": "The prologue",
         "body": "The final fight of [[chapter-prologue]] takes place in the Kanye System \"next to the TON 618\" ([[final-battle-with-ton-618]])."
+      },
+      {
+        "heading": "Beyond the Kanye System",
+        "body": "In [[chapter-4]] [[vinny]] leaves the system's planet [[garth|Garth]] in the [[double-whopper-chopper|Double Whopper Chopper]] and travels to [[jersey-system|the Jersey System]], passing the [[uniontown-system|Uniontown System]] on the way. In [[chapter-5]], after his release in 1992, [[man-ray]] asks whether \"the TON 618\" still rules the Kanye System, and [[bronny-james]] answers \"Yeah.\" Man Ray's plan is to take the Jersey System, then the Uniontown System, then the Kanye System, \"and all of the other systems after that\". In [[chapter-6]] he says he will take down the tyrant [[ton-618]] himself ([[man-ray-broadcast]])."
       }
     ],
     "loc": [
@@ -110,11 +119,15 @@
     "related": [
       "garth",
       "ton-618",
-      "great-double-whopper-with-cheese-war"
+      "great-double-whopper-with-cheese-war",
+      "jersey-system",
+      "man-ray"
     ],
     "appearances": [
       "chapter-prologue",
-      "chapter-1"
+      "chapter-1",
+      "chapter-4",
+      "chapter-5"
     ]
   },
   {
