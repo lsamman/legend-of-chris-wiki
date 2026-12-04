@@ -87,9 +87,9 @@ for _slug, _links in TEOV_LINKS.items():
 # The Prophecy's phone, for the main page: (article, name, status, note, app icon). Status: have | doing | found | missing.
 PROPHECY = [
     ("verizon-contract", "The 3 Year Contract Plan from Verizon", "have", "Taken in the Casino Heist. Aboard the iNav.", None),
-    ("snapchat-ghost-protocol", "Snapchat: Ghost Protocol", "doing", "Night 1 of 5 at Freddy Fazbear's Pizza.", "app-snapchat.png"),
+    ("snapchat-ghost-protocol", "Snapchat: Ghost Protocol", "have", "Won after 5 nights at Freddy's, by a cable from the Shadow Realm.", "app-snapchat.png"),
     ("facebook-pre-cringe", "Facebook (Pre-Cringe)", "found", "In the Projects National Archives, on a 67GB microSD card.", "app-facebook.png"),
-    ("myspace", "MySpace v1.3.3", "missing", "Not located.", "app-myspace.png"),
+    ("myspace", "MySpace v1.3.3", "missing", "Lead: Flowery's attic, in the Darkworld.", "app-myspace.png"),
     ("twitter", "Twitter Bluebird Variant", "missing", "Not located.", "app-bluebird.png"),
     ("apple-podcasts", "Apple Podcasts 2", "missing", "Not located.", "app-podcasts.png"),
     ("settings", "Settings (Full access)", "missing", "Not located.", "app-settings.png"),
@@ -97,7 +97,7 @@ PROPHECY = [
 PROPHECY_STATUS = {"have": "In hand", "doing": "Being earned", "found": "Located", "missing": "Not found"}
 # The squad, for the main page: (article, tag)
 SQUAD = [("rfk", "New Crips"), ("plankton", "New Crips"), ("ioannus-paranukus", "New Crips"), ("kanye-west", "New Apple Employees"),
-         ("steve-jobs", "New Apple Employees"), ("chatgpt", "New Apple Employees"), ("osama-bin-bomin", "Boss"), ("chris", "Final boss")]
+         ("steve-jobs", "New Apple Employees"), ("chatgpt", "New Apple Employees"), ("hank-hill", "New Apple Employees"), ("fs-martin-genius", "New Apple Employees"), ("osama-bin-bomin", "Boss"), ("chris", "Final boss")]
 TIMELINE_FOR = {}   # article slug -> its first event on the Timeline
 for _ev in TIMELINE["events"]:
     if _ev.get("article"):
@@ -1120,7 +1120,7 @@ def render_timeline(entries, R):
 # the stacked chapter title, which becomes a single heading).
 BOOK_BODY_START = {
     "chapter-before-chapter-2": 11, "chapter-2": 305, "chapter-triangle": 415, "chapter-the-fourth": 523,
-    "dunder-mifflan-chapter": 645, "flashback-chapter": 759, "chapter-maybe-seventh": 909, "chapter-4-point-1": 1069, "chapter-new-jersey": 1443,
+    "dunder-mifflan-chapter": 645, "flashback-chapter": 759, "chapter-maybe-seventh": 909, "chapter-4-point-1": 1069, "chapter-new-jersey": 1443, "fornite-season-x": 1839,
 }
 BOOK_SUBTITLES = {"chapter-before-chapter-2": "Chris Origins"}
 VERIZON = "“The 3 year contract plan from Verizon"

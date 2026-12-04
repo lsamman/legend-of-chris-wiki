@@ -1,9 +1,9 @@
 {
   "_readme": "The Timeline's 'By group' view (timeline.html?order=groups). Rows are ordered so groups that combine sit next to each other. 'cells' are keyed by chapter slug (told order); a missing chapter means the group isn't in it. 'merged' groups replace their parts from 'from' onwards (shown as one card spanning the rows). 'events' are ids from content/timeline.json. 'moves' are members joining or leaving, with the book line. Text uses [[slug|label]] links. After a new chapter is published: add a cell per group, set 'asOf', and update each 'now'. Then run python3 build/build.py.",
   "asOf": {
-    "chapter": "chapter-new-jersey",
-    "line": 1512,
-    "note": "Chapter Number New Jersey now has a body. It ends as Night 1 begins in Freddy Fazbear's Pizza."
+    "chapter": "fornite-season-x",
+    "line": 1839,
+    "note": "Chapter Number New Jersey is complete: five nights at Freddy's, then the jump into the Darkworld. Fornite Season X has a title and no text yet."
   },
   "groups": [
     {
@@ -120,19 +120,22 @@
           ]
         },
         "chapter-new-jersey": {
-          "place": "Not shown",
-          "doing": "The chapter opens with Plankton waking to Ioannus's voice “as a distant voice in his ear”, then follows the iNav. Plankton and Ioann Paranukus are also named twice in the pizzeria scenes.",
+          "place": "Not shown, then inside Freddy Fazbear's Pizza (Nights 1 to 3)",
+          "doing": "The chapter opens with Plankton waking to Ioannus's voice “as a distant voice in his ear”. Then Plankton and Ioannus Paranukus are named in the pizzeria: in the plaque scene and through Nights 1 to 3 (Plankton inspects the fan and throws the flashlight; Ioannus shouts at every noise). Neither is named after Night 3, RFK, MF Vroom and Son are not named at all, and the book never says how they got there.",
           "events": [
-            "kanyes-dream"
+            "kanyes-dream",
+            "night-1-survived",
+            "night-2",
+            "night-3"
           ]
         }
       },
       "now": {
-        "place": "O'Block 2, in Son's 2005 Honda Accord, near the palace",
-        "doing": "Going for [[facebook-pre-cringe|Facebook (Pre-Cringe)]] in the palace at chicken hour, while TON 618 hunts them. Facebook is one piece of the Prophecy's phone. In the newest chapter Plankton only wakes, hearing Ioannus in his ear.",
+        "place": "Unclear. Last named in Freddy Fazbear's Pizza (Night 3); the plan was O'Block 2",
+        "doing": "Plankton and Ioannus were last named on Night 3 in the pizzeria with the New Apple Employees. Whether the New Crips have joined them is not said. The plan to get [[facebook-pre-cringe|Facebook (Pre-Cringe)]] from the palace at chicken hour, with TON 618 hunting them, has not been mentioned since.",
         "last": {
-          "line": 1446,
-          "event": "kanyes-dream"
+          "line": 1582,
+          "event": "night-3"
         }
       }
     },
@@ -291,7 +294,7 @@
         "propane"
       ],
       "from": "chapter-maybe-seventh",
-      "members": "[[kanye-west|Kanye]], [[chatgpt|ChatGPT]], [[steve-jobs|Steve Jobs]], [[hank-hill|Hank]] (and [[jesse-pinkman|Jesse]] and [[walter-white|Walter]] until Chapter 4+.1…)",
+      "members": "[[kanye-west|Kanye]], [[chatgpt|ChatGPT]], [[steve-jobs|Steve Jobs]], [[hank-hill|Hank]], [[fs-martin-genius|FS Martin Genius]] (from Night 5) (and [[jesse-pinkman|Jesse]] and [[walter-white|Walter]] until Chapter 4+.1…)",
       "cells": {
         "chapter-maybe-seventh": {
           "place": "The 6 7 Casino, then the TurboGrafx 16 Sector",
@@ -356,16 +359,16 @@
           ]
         },
         "chapter-new-jersey": {
-          "place": "The iNav, then Salty Springs and Freddy Fazbear's Pizza on Earth, New Jersey",
-          "doing": "Land in Salty Springs, beat Yeat and Quandale Dingle, find Mike Schmidt and the golden plaque, and start five nights at Freddy's for Snapchat: Ghost Protocol.",
+          "place": "The iNav, then Salty Springs and Freddy Fazbear's Pizza on Earth, New Jersey, then Apple Headquarters 2 and the Darkworld",
+          "doing": "Land in Salty Springs, beat Yeat and Quandale Dingle, find Mike Schmidt and the golden plaque, and survive five nights at Freddy's. Hank uses ProPain to vaporize Freddy, Doctor Strange gets rid of Golden Freddy, and Snapchat: Ghost Protocol downloads from the Shadow Realm. FS Martin Genius comes out with it. A 4chan post puts the MySpace server in the Darkworld, so Steve takes them through Apple Headquarters 2 and a dark fountain.",
           "parts": [
             {
               "group": "ye",
-              "text": "Kanye dreams of Travis Scott, Steve uses AIRPOWER, ChatGPT keeps the phone, and Kanye fights Yeat until God steps in."
+              "text": "Kanye dreams of Travis Scott, Steve uses AIRPOWER, ChatGPT keeps the phone, Kanye fights Yeat until God steps in, then the five nights: the covid mask, the robot rave, Doctor Strange, the download. Steve leads the way through Apple Headquarters 2."
             },
             {
               "group": "propane",
-              "text": "Hank Hill is not mentioned in this chapter."
+              "text": "Hank Hill is not mentioned until Night 4, when he uses ProPain and vaporizes Freddy. On Night 5 he is amazed that Doctor Strange knows about Ghost Protocol."
             }
           ],
           "events": [
@@ -374,16 +377,39 @@
             "salty-springs-ambush",
             "smiting-of-yeat",
             "golden-plaque",
-            "night-1"
+            "night-1",
+            "night-1-survived",
+            "night-2",
+            "night-3",
+            "night-4",
+            "robot-rave",
+            "vaporizing-of-freddy",
+            "night-5",
+            "pirate-token-hunt",
+            "mid-pizza-trial",
+            "snapchat-download",
+            "martin-returns",
+            "server-rack-search",
+            "apple-headquarters-2",
+            "layer-14",
+            "empty-room",
+            "entering-the-darkworld"
+          ],
+          "moves": [
+            {
+              "kind": "join",
+              "text": "[[fs-martin-genius|FS Martin Genius]] is pulled out of the Shadow Realm and rides the iNav",
+              "line": 1750
+            }
           ]
         }
       },
       "now": {
-        "place": "Inside Freddy Fazbear's Pizza, Salty Springs, Earth, New Jersey",
-        "doing": "Night 1 of five, for [[snapchat-ghost-protocol|Snapchat: Ghost Protocol]]. Steve, Kanye and ChatGPT have a flashlight and a covid mask. Hank has not been seen since the roadster.",
+        "place": "The Darkworld (just arrived, through a dark fountain)",
+        "doing": "Steve, Kanye, ChatGPT, Hank and FS Martin Genius have jumped into the Darkworld to look for the MySpace server rack in Flowery's attic. [[snapchat-ghost-protocol|Snapchat: Ghost Protocol]] is on the iPhone 3G, and they still have the Verizon contract.",
         "last": {
-          "line": 1512,
-          "event": "night-1"
+          "line": 1830,
+          "event": "entering-the-darkworld"
         }
       }
     }
@@ -396,5 +422,5 @@
       "event": "chris-traced"
     }
   },
-  "apart": "The New Crips and the New Apple Employees are both after Chris, but they haven't met. The Prophecy's phone needs the 3 year contract plan from Verizon (the New Apple Employees have it), Facebook (Pre-Cringe) (the New Crips are going for it) and Snapchat: Ghost Protocol (five nights at Freddy's away; the New Apple Employees are on Night 1). Walter and Jesse are cooking in Scott the Woz's basement. Chris “already has his foothold” in the New Jersey system."
+  "apart": "The New Crips and the New Apple Employees are both after Chris, but they haven't met on the page, although Plankton and Ioannus are named in the pizzeria with the New Apple Employees for Nights 1 to 3. The Prophecy's phone needs the 3 year contract plan from Verizon (the New Apple Employees have it), Snapchat: Ghost Protocol (they have it now, after five nights at Freddy's), Facebook (Pre-Cringe) (the New Crips are going for it), and MySpace (the New Apple Employees are following a lead into the Darkworld). Walter and Jesse are cooking in Scott the Woz's basement. Chris “already has his foothold” in the New Jersey system."
 }

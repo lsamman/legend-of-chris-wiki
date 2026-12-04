@@ -109,6 +109,10 @@
    {
     "heading": "Trivia",
     "body": "- Real-world: Mike Schmidt is the night guard of the first *Five Nights at Freddy's* game.\n- He leaves by flashing a peace sign and fading away. In the spin-off [[the-epic-of-vinny|The Epic of Vinny]], that is how [[two-time-teleportation|the 2-time 2-fingered Teleportation Technique]] works."
+   },
+   {
+    "heading": "Afterwards",
+    "body": "Mike does not reappear. His mask and flashlight are used on [[night-2|Night 2]] and [[night-3|Night 3]], and he is outdone on [[night-5|Night 5]] by [[doctor-strange|Doctor Strange]], who leaves in the same peace-sign way."
    }
   ],
   "appearances": [
@@ -119,7 +123,9 @@
    "night-1",
    "flashlight-and-covid-mask",
    "golden-plaque",
-   "snapchat-ghost-protocol"
+   "snapchat-ghost-protocol",
+   "doctor-strange",
+   "night-3"
   ],
   "quote": {
    "text": "It is I Mike, and it seems your here for Snapchat: Ghost Protocal",
@@ -199,13 +205,18 @@
    "Seen in": "The back rooms of [[freddy-fazbears-pizza|Freddy Fazbear's Pizza]] (not the backrooms)",
    "Seen by": "[[plankton|Plankton]]",
    "Company": "“Like dead kids”",
-   "First appearance": "[[chapter-new-jersey]]"
+   "First appearance": "[[chapter-new-jersey]]",
+   "Night 5": "Appears on the desk; chases the gang; sent searching for [[pirate-token|the pirate token]]"
   },
   "lead": "**Golden Freddy** is what [[plankton|Plankton]] thinks he sees while looking in the back rooms of [[freddy-fazbears-pizza|Freddy Fazbear's Pizza]]: “Guys theres like dead kids in here and.. Is that a Golden Freddy?”",
   "sections": [
    {
     "heading": "Reaction",
     "body": "[[chatgpt|ChatGPT]] “quickly stated ‘Man shut yo bitch ass up’ ([[ioannus-paranukus|Ioannus Paranukus]]'s signature catchphrase)”, and the gang moves on down the hallway. The book adds that these are back rooms, “not to be confused with the backrooms”."
+   },
+   {
+    "heading": "Night 5",
+    "body": "On [[night-5|Night 5]], “a golden freddy appeared on the desk, just sitting there”. [[steve-jobs|Steve]]: “Aight im tapping out.” The gang runs to the backroom. Golden Freddy chases them, runs at the door, and then claims from outside that [[mr-beast]] is there. [[doctor-strange|Doctor Strange]] lures him off with a mythical pirate token ([[pirate-token-hunt]]), and he runs around the hallways “inspecting every vent”."
    }
   ],
   "appearances": [
@@ -214,7 +225,11 @@
   "related": [
    "freddy-fazbears-pizza",
    "plankton",
-   "chatgpt"
+   "chatgpt",
+   "night-5",
+   "pirate-token-hunt",
+   "mr-beast",
+   "the-animatronics"
   ]
  },
  {
@@ -390,6 +405,10 @@
    {
     "heading": "What it means",
     "body": "It turns the search for [[snapchat-ghost-protocol|Snapchat]], one of [[sacred-apps|the sacred apps]] of [[the-prophecy|the Prophecy]], into a five-night job. [[mike-schmidt|Mike Schmidt]] has only managed four. [[night-1|Night 1]] begins as the chapter ends."
+   },
+   {
+    "heading": "Fulfilled",
+    "body": "After the gang completes [[night-5|Night 5]], the promise is kept, but not by the plaque: the app arrives through [[doctor-strange|Doctor Strange]]'s portal ([[snapchat-download]]). The plaque is not mentioned again."
    }
   ],
   "appearances": [
@@ -399,7 +418,9 @@
    "snapchat-ghost-protocol",
    "night-1",
    "mike-schmidt",
-   "freddy-fazbears-pizza"
+   "freddy-fazbears-pizza",
+   "snapchat-download",
+   "night-5"
   ],
   "quote": {
    "text": "Whoever spends 5 nights at freddies shall recieve Snapchat: Ghost Protocol",
@@ -427,6 +448,10 @@
    {
     "heading": "Trivia",
     "body": "- Real-world: a flashlight and a mask are the player's tools in *Five Nights at Freddy's 2*."
+   },
+   {
+    "heading": "Use",
+    "body": "- **Flashlight:** [[plankton|Plankton]] shines it down both hallways on [[night-1|Night 1]], and on [[night-2|Night 2]] throws it across the room when [[chica|Chica]]'s face appears.\n- **Mask:** on [[night-3|Night 3]] at 4 AM, a face appears in the dark and [[kanye-west|Kanye]] “immediately put on the COVID-19 mask”: “YO THIS THING ACTUALLY WORKS.” [[chatgpt|ChatGPT]]: “It appears that the animatronics are confused by the mask.”"
    }
   ],
   "appearances": [
@@ -434,7 +459,11 @@
   ],
   "related": [
    "mike-schmidt",
-   "night-1"
+   "night-1",
+   "night-2",
+   "night-3",
+   "chica",
+   "plankton"
   ]
  },
  {
@@ -582,20 +611,25 @@
   "slug": "night-1",
   "title": "Night 1",
   "category": "events",
-  "subtitle": "The doors closed around them and they entered.",
+  "subtitle": "Alright boys, we just need to survive until 6 AM.",
   "infobox": {
    "Where": "[[freddy-fazbears-pizza|Freddy Fazbear's Pizza]]",
    "Starts": "After 11pm, when [[mike-schmidt|Mike Schmidt]] fades away",
    "Goal": "Five nights, for [[snapchat-ghost-protocol|Snapchat: Ghost Protocol]]",
    "Equipment": "[[flashlight-and-covid-mask|A flashlight and a covid mask]]",
-   "Status": "Just begun: the MASTER FILE stops here",
-   "First appearance": "[[chapter-new-jersey]]"
+   "Status": "Survived",
+   "First appearance": "[[chapter-new-jersey]]",
+   "Next": "[[night-2|Night 2]]"
   },
-  "lead": "**Night 1** is the last thing in the MASTER FILE so far. [[mike-schmidt|Mike Schmidt]] fades away, “the doors closed around them and they entered.. Night 1.”",
+  "lead": "**Night 1** is the first of five nights in [[freddy-fazbears-pizza|Freddy Fazbear's Pizza]]. [[mike-schmidt|Mike Schmidt]] fades away, “the doors closed around them and they entered.. Night 1.” The gang survives it with doors, cameras and too much [[power-meter|power]] use, and celebrates “for approximately 3 seconds” before [[night-2|Night 2]].",
   "sections": [
    {
+    "heading": "The night",
+    "body": "- **12 AM:** “The doors slammed shut. ‘Damn.’ Said Kanye.” [[fazbear-office|The office]] is small, with two doors, a desk, a fan and a computer from the Roman Empire. [[steve-jobs|Steve]] finds Windows XP on it. On the camera: [[freddy-fazbear|Freddy]], [[bonnie|Bonnie]], [[chica|Chica]] and [[foxy|Foxy]] in their positions. Steve: “we just need to survive until 6 AM. Shouldn't be too hard.” Kanye: “Bet.”\n- **1 AM:** Bonnie is gone, then outside the left hallway. Steve slams the left door; a loud banging follows. “DAMN SON.”\n- **2 AM:** Chica disappears into the kitchen, “making what sounded like an entire Thanksgiving dinner”.\n- **3 AM:** Foxy moves in [[pirate-cove|Pirate Cove]]; the curtain opens. “That's not good.”\n- **4 AM:** The power is running low from Steve opening and closing doors and checking cameras. “I'm Steve Jobs. I don't conserve anything.”\n- **5 AM:** Foxy sprints down the hallway. Steve slams the left door and the building shakes.\n- **6 AM:** A bell. “NIGHT 1 COMPLETE.”"
+   },
+   {
     "heading": "What is at stake",
-    "body": "[[golden-plaque|The golden plaque]] promises [[snapchat-ghost-protocol|Snapchat: Ghost Protocol]] to whoever spends five nights. Mike has only managed four. [[chatgpt|ChatGPT]] has already advised [[kanye-west|Kanye]] “not to touch the animitronics as they do get spooky at night”."
+    "body": "[[golden-plaque|The golden plaque]] promises [[snapchat-ghost-protocol|Snapchat: Ghost Protocol]] to whoever spends five nights. Mike has only managed four. [[chatgpt|ChatGPT]] had advised [[kanye-west|Kanye]] “not to touch the animitronics as they do get spooky at night”. After Night 1, ChatGPT: “Only four more nights.”"
    },
    {
     "heading": "Who is inside",
@@ -609,7 +643,14 @@
    "golden-plaque",
    "mike-schmidt",
    "freddy-fazbears-pizza",
-   "snapchat-ghost-protocol"
+   "snapchat-ghost-protocol",
+   "night-2",
+   "night-3",
+   "night-4",
+   "night-5",
+   "the-animatronics",
+   "power-meter",
+   "fazbear-office"
   ]
  },
  {

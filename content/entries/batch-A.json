@@ -1216,13 +1216,18 @@
    {
     "heading": "Trivia",
     "body": "- MySpace was the leading real-world social network in the mid-2000s. In this canon it has become an ancient religion with relics, which several editors find historically accurate."
+   },
+   {
+    "heading": "The Darkworld lead",
+    "body": "In [[chapter-new-jersey]] [[steve-jobs|Steve]] remembers the server rack was on stage when he presented the [[iphone-3g|iPhone 3G]] and asks [[siri|Siri]] to find it. A 4chan post “from 32 years ago” says it was seen in the attic of [[flowery|Flowery's]] house in [[the-darkworld|the Darkworld]], by [[kris-and-susie|Kris and Susie]] ([[server-rack-search]]). The gang then goes in."
    }
   ],
   "appearances": [
    "chapter-before-chapter-2",
    "chapter-2",
    "flashback-chapter",
-   "chapter-4-point-1"
+   "chapter-4-point-1",
+   "chapter-new-jersey"
   ],
   "related": [
    "myspace-relic-keepers",
@@ -1230,7 +1235,10 @@
    "sacred-apps",
    "social-media-teachings",
    "iphone-3g",
-   "the-prophecy"
+   "the-prophecy",
+   "server-rack-search",
+   "the-darkworld",
+   "kris-and-susie"
   ]
  },
  {
@@ -1394,13 +1402,18 @@
    {
     "heading": "Trivia",
     "body": "- “Shadow Realm” is a phrase popularized by the *Yu-Gi-Oh!* anime, where losers of Shadow Games were banished.\n- Related names include [[club-shadowban|Club Shadowban]] and the [[shadow-filtered-theater|Shadow-Filtered Theater]] in Cupertino. Whether the filter keeps the Shadow Realm out or lets it in is unknown."
+   },
+   {
+    "heading": "The download and the escapes",
+    "body": "In [[chapter-new-jersey]] the Shadow Realm turns out to be a source of cables and returnees. A [[thirty-pin-dock-connector|30-pin dock connector]] with “its cord coming from a dark abyss” brings [[snapchat-ghost-protocol|Snapchat]] to the [[iphone-3g|iPhone 3G]] ([[snapchat-download]]), and [[fs-martin-genius|FS Martin Genius]] climbs out of it. [[drake-batman|Drake]] and [[lil-jokez|Lil Jokez]] reportedly left it earlier by [[two-time-teleportation|two-time teleportation]]. “Careful, its from the shadow relam.”"
    }
   ],
   "appearances": [
    "chapter-before-chapter-2",
    "dunder-mifflan-chapter",
    "flashback-chapter",
-   "chapter-maybe-seventh"
+   "chapter-maybe-seventh",
+   "chapter-new-jersey"
   ],
   "related": [
    "the-snap",
@@ -1410,7 +1423,10 @@
    "elon-mush",
    "cringe-universe",
    "5g",
-   "the-5g-problem"
+   "the-5g-problem",
+   "snapchat-download",
+   "thirty-pin-dock-connector",
+   "fs-martin-genius"
   ]
  },
  {
