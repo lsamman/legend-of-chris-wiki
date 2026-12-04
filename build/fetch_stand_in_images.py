@@ -95,6 +95,21 @@ PICKS = {
     # ---- chapters
     "chapter-before-chapter-2": ["Big Bang"], "chapter-2": ["Florida"], "chapter-triangle": ["Triangle"], "chapter-the-fourth": ["Ohio"], "dunder-mifflan-chapter": ["Paper"],
     "flashback-chapter": ["Apple I"], "chapter-maybe-seventh": ["Las Vegas Strip"], "chapter-4-point-1": ["TurboGrafx-16"], "chapter-new-jersey": ["Chuck E. Cheese", "Pizza"],
+    # ---- Nights 1-5 and Fornite Season X (chapter Number New Jersey, second half)
+    "freddy-fazbear": ["Brown bear", "Bear"], "bonnie": ["Rabbit"], "chica": ["Chicken"], "foxy": ["Red fox"], "the-animatronics": ["Animatronics", "Robot"],
+    "doctor-strange": ["Magic circle", "Cloak"], "linus-torvards": ["Linus Torvalds", REAL], "mr-beast": ["MrBeast", REAL], "dave-portnoy": ["Pizza Margherita", "Neapolitan pizza"],
+    "sam-altman": ["Sam Altman", REAL], "fetty-wap": ["Fetty Wap", REAL], "kris-and-susie": ["Friendship", C("two teenagers walking at night")], "glados": ["Industrial robot"],
+    "aperture-science": ["Test tube", "Laboratory glassware"], "freeman-universe": ["Crowbar"], "propain": ["Gas cylinder", "Propane"], "power-meter": ["Battery (electricity)", "Fuel gauge"],
+    "fnafapedia": ["Fandom (website)", "Wiki"], "snapchat-spotlight": ["Ghost", "Yellow", "Lighthouse"],
+    "pirate-token": ["Doubloon", "Pirate"], "thirty-pin-dock-connector": ["Dock connector", REAL], "iportal-gun": ["Water gun", "Ray gun"], "iknife": ["Pocketknife"],
+    "callilac": ["Cadillac Eldorado", "Cadillac Escalade", "Cadillac"], "three-pizza-pies": ["Pizza"],
+    "night-2": ["Midnight"], "night-3": ["Darkness"], "night-4": ["Full moon", "Moonlight"], "night-5": ["Dawn"], "the-robot-raves": ["Rave"], "vaporizing-of-freddy": ["Evaporation", "Steam"],
+    "pirate-token-hunt": ["Treasure map", "Buried treasure"], "mid-pizza-trial": ["Pizza", "New York-style pizza"], "snapchat-download": ["Smartphone", "Download"], "server-rack-search": ["19-inch rack"],
+    "entering-the-darkworld": ["Cenote", "Sinkhole"],
+    "fazbear-office": ["Surveillance", "Security alarm"], "pirate-cove": ["Cove"], "domain-expansion-backyard-barbecue": ["Barbecue", "Grilling"],
+    "apple-headquarters-2": ["Cheyenne Mountain Complex", "Bunker"], "layer-14": ["Laboratory"], "the-empty-room": ["Oval Office", REAL], "the-darkworld": [C("dark cave"), "Cave"],
+    "the-dark-fountain": ["Fountain"], "the-beast-system": ["Planetary system", "Solar System"],
+    "fornite-season-x": ["Video game", "Battle royale game"],
 }
 
 # second choices, tried when the first pick has no usable Commons photo (an SVG diagram, say, or a non-free lead image)

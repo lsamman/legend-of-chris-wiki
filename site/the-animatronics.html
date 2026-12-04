@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Animatronics | The Legend Of Chris Wiki</title>
+<meta name="description" content="The Animatronics are the robots of Freddy Fazbear&#x27;s Pizza. ChatGPT first advises Kanye “not to touch the animitronics as they do get spooky at night”.">
+<meta http-equiv="Cache-Control" content="no-cache">
+<script>
+(function () {
+  var SITE_VERSION = "9f7252f16a6d";
+  if (!window.fetch) return;
+  fetch("version.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !d.v || d.v === SITE_VERSION) return;
+      var key = "loc.reloaded." + d.v;
+      try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, "1"); } catch (e) {}
+      function go() {
+        var u = new URL(location.href);
+        u.searchParams.set("v", d.v);   // a new URL, so the browser fetches fresh HTML
+        location.replace(u.toString());
+      }
+      var clears = [];
+      if (window.caches && caches.keys) clears.push(caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }));
+      if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) clears.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { var w = r.active || r.waiting || r.installing; return w && /notify-sw\.js/.test(w.scriptURL) ? r.update() : r.unregister(); })); }));
+      Promise.all(clears).catch(function () {}).then(go, go);
+    })
+    .catch(function () {});
+})();
+</script>
+<link rel="icon" href="assets/chill-chris.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Legend Of Chris">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,700;1,400;1,700&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=9f7252f16a6d">
+<link rel="stylesheet" href="assets/phone.css?v=9f7252f16a6d">
+<script>try{var t=localStorage.getItem('loc-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the article</a>
+<header class="toolbar">
+  <div class="toolbar-inner">
+    <div class="traffic" aria-hidden="true"><span></span><span></span><span></span></div>
+    <a class="docname" href="index.html"><img src="assets/chill-chris.png" alt="" width="22" height="24"><span>The Legend Of Chris <b>MASTER FILE</b> <i>— Wiki</i></span></a>
+    <form class="search" action="all-pages.html" role="search" onsubmit="return false">
+      <input id="q" type="search" placeholder="Search the lore…" autocomplete="off" aria-label="Search the wiki">
+      <ul id="results" role="listbox" hidden></ul>
+    </form>
+    <a class="teov-btn" href="epic-of-vinny/index.html" title="The Epic of Vinny Wiki: a spin-off story"><img src="epic-of-vinny/assets/logo.gif" alt="" width="22" height="22"><span>The Epic of Vinny</span></a>
+    <button class="phone-btn" type="button" aria-label="Open the iPhone 3G" title="The iPhone 3G: MySpace and Twitter Bluebird"><svg viewBox="0 0 26 18" aria-hidden="true"><rect x="1" y="1" width="24" height="16" rx="4" fill="currentColor"/><rect x="5" y="3.5" width="14.5" height="11" rx=".8" fill="#5aa9f0"/><circle cx="22.2" cy="9" r="1.3" fill="#888"/><path d="M15 4l-2 3.5 2.5 2-3 4" stroke="#fff" stroke-width=".7" fill="none"/></svg></button>
+    <button class="theme-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+    <button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+</header>
+<div class="desk">
+  
+<nav class="sidebar" aria-label="Wiki navigation">
+  <div class="side-box">
+    <div class="side-head">Navigation</div>
+    <ul>
+      <li><a href="index.html">Main Page</a></li>
+      <li><a href="read.html">Read the MASTER FILE</a></li>
+      <li><a href="timeline.html">The Timeline</a></li>
+      <li><a href="maps.html">Maps</a></li>
+      <li><a href="flythrough.html">The Flythrough</a></li>
+      <li><a href="epic-of-vinny/index.html" class="teov-side">The Epic of Vinny ↗</a></li>
+      <li><a href="playlist.html">The Official Playlist</a></li>
+      <li><a href="smash/smash.html">Super Smash Ballers</a></li>
+      <li><a href="#iphone-3g">The iPhone 3G</a></li>
+      <li><a href="all-pages.html">All pages (A–Z)</a></li>
+      <li><a href="random.html" class="random-link">Random page</a></li>
+    </ul>
+  </div>
+  <div class="side-box">
+    <div class="side-head">Categories</div>
+    <ul><li><a href="category-chapters.html">Chapters</a></li><li><a href="category-characters.html">Characters</a></li><li><a href="category-locations.html">Locations</a></li><li><a href="category-factions.html" aria-current=page>Factions & Organizations</a></li><li><a href="category-items.html">Items & Technology</a></li><li><a href="category-events.html">Events</a></li><li><a href="category-concepts.html">Concepts & Lore</a></li></ul>
+  </div>
+  <div class="side-box">
+    <div class="side-head">The Canon</div>
+    <ol class="chap-list"><li><a href="chapter-before-chapter-2.html">Chris Origins</a></li><li><a href="chapter-2.html">Chapter 2</a></li><li><a href="chapter-triangle.html">Chapter Triangle</a></li><li><a href="chapter-the-fourth.html">Chapter the Fourth</a></li><li><a href="dunder-mifflan-chapter.html">Dunder Mifflan</a></li><li><a href="flashback-chapter.html">The Flashback Chapter</a></li><li><a href="chapter-maybe-seventh.html">Chapter the Maybe Seventh</a></li><li><a href="chapter-4-point-1.html">Chapter 4+.1+.1…</a></li><li><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></li><li><a href="fornite-season-x.html">Fornite Season X</a></li></ol>
+  </div>
+  <img class="side-mascot" src="assets/chill-chris.png" alt="" width="108" height="118">
+</nav>
+  <main id="main" class="sheet">
+    <h1 class="title">The Animatronics</h1>
+<p class="crumbs"><a class="badge" href="category-factions.html">Factions & Organizations</a> From The Legend Of Chris Wiki · <span class="subtitle">They do get spooky at night.</span></p>
+<aside class="infobox"><div class="ib-title">The Animatronics</div><figure class="ib-img"><a href="https://en.wikipedia.org/wiki/Robot" target="_blank" rel="noopener"><img src="assets/img/the-animatronics-1.jpg?h=afbf8bbc" alt="Robot. A stand-in picture: the canon has no picture of this." loading="lazy"></a><figcaption>Robot. A stand-in picture: the canon has no picture of this.<span class="credit">Photo: Gnsin · GFDL · <a href="https://commons.wikimedia.org/wiki/File:HONDA_ASIMO.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><table><tr><th>Members</th><td><a href="freddy-fazbear.html">Freddy</a>, <a href="bonnie.html">Bonnie</a>, <a href="chica.html">Chica</a>, <a href="foxy.html">Foxy</a>, <a href="golden-freddy.html">Golden Freddy</a></td></tr><tr><th>Base</th><td><a href="freddy-fazbears-pizza.html">Freddy Fazbear's Pizza</a></td></tr><tr><th>Active</th><td>12 AM to 6 AM</td></tr><tr><th>Weaknesses</th><td>A <a href="flashlight-and-covid-mask.html">covid mask</a>, doors, hot gas, Fetty Wap, a mythical pirate token</td></tr><tr><th>First appearance</th><td><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></td></tr></table><div class="ib-cat">Factions & Organizations</div></aside>
+<div class="lead"><p><strong>The Animatronics</strong> are the robots of <a href="freddy-fazbears-pizza.html">Freddy Fazbear's Pizza</a>. <a href="chatgpt.html">ChatGPT</a> first advises <a href="kanye-west.html">Kanye</a> “not to touch the animitronics as they do get spooky at night”.</p></div>
+<section><h2 id="patterns">Patterns</h2><p>Over five nights the gang learns that the animatronics approach by camera hops, can be shut out with doors at the cost of power (<a href="power-meter.html">The Power</a>), and can be confused by the covid mask (<a href="night-3.html">Night 3</a>), distracted by music (<a href="the-robot-raves.html">The Robot Raves</a>), or sent off on a quest (<a href="pirate-token-hunt.html">The Pirate Token Hunt</a>). <a href="freddy-fazbear.html">Freddy</a> is the only one the book shows being destroyed (<a href="vaporizing-of-freddy.html">The Vaporizing of Freddy</a>).</p></section>
+<section><h2 id="notes">Notes</h2><ul><li>Each animatronic has a different personality: Chica cooks and speaks, Bonnie dances, Foxy sprints and Freddy laughs.</li><li>The first two nights are a straight retelling of the <em>Five Nights at Freddy's</em> routine; the later ones are not.</li></ul></section>
+<section class="meta"><h2 id="appearances">Appearances</h2><ul class="apps"><li><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></li></ul></section>
+<section class="meta"><h2 id="see-also">See also</h2><div class="cards small"><a class="card" href="freddy-fazbear.html"><img class="card-img" src="assets/img/t/freddy-fazbear-1.jpg?h=8c029e36" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Freddy Fazbear</b><span class="card-sub">Har har har har har har.</span></span></a><a class="card" href="bonnie.html"><img class="card-img" src="assets/img/t/bonnie-1.jpg?h=f21bc238" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Bonnie</b><span class="card-sub">Bro doesn&#x27;t even wait anymore.</span></span></a><a class="card" href="chica.html"><img class="card-img" src="assets/img/t/chica-1.jpg?h=3ab9b961" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Chica</b><span class="card-sub">What you putting on Mr.West?</span></span></a><a class="card" href="foxy.html"><img class="card-img" src="assets/img/t/foxy-1.jpg?h=1f1520c0" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Foxy</b><span class="card-sub">Because if he gets out, we&#x27;re probably going to have a problem.</span></span></a><a class="card" href="golden-freddy.html"><img class="card-img" src="assets/img/t/golden-freddy-1.jpg?h=b4f8efd7" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Golden Freddy</b><span class="card-sub">Is that a Golden Freddy?</span></span></a><a class="card" href="freddy-fazbears-pizza.html"><img class="card-img" src="assets/img/t/freddy-fazbears-pizza-1.jpg?h=f527a3c3" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Freddy Fazbear&#x27;s Pizza</b><span class="card-sub">A magical place for kids and grown-ups alike.</span></span></a></div></section>
+<details class="meta backlinks"><summary>What links here (10)</summary><ul class="chips"><li><a href="bonnie.html">Bonnie</a></li><li><a href="chica.html">Chica</a></li><li><a href="foxy.html">Foxy</a></li><li><a href="freddy-fazbear.html">Freddy Fazbear</a></li><li><a href="freddy-fazbears-pizza.html">Freddy Fazbear&#x27;s Pizza</a></li><li><a href="golden-freddy.html">Golden Freddy</a></li><li><a href="night-1.html">Night 1</a></li><li><a href="night-3.html">Night 3</a></li><li><a href="fazbear-office.html">The Office</a></li><li><a href="the-robot-raves.html">The Robot Raves</a></li></ul></details>
+<div class="catbar">Category: <a href="category-factions.html">Factions & Organizations</a></div>
+    <footer class="sheet-foot">
+      <span>The Legend Of Chris Wiki — a fan wiki. Lore is canon. Spelling is canon. Nothing is canon.</span>
+      <span class="pgnum" aria-hidden="true">47</span>
+    </footer>
+  </main>
+</div>
+<script src="assets/search-index.js?v=9f7252f16a6d"></script>
+<script src="assets/wiki.js?v=9f7252f16a6d"></script>
+<script src="assets/phone.js?v=9f7252f16a6d"></script>
+</body>
+</html>

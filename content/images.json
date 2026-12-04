@@ -5184,5 +5184,551 @@
    "src": "boe-jiden-1.jpg",
    "caption": "Boe Jiden, in a grey suit and green tie."
   }
+ ],
+ "bonnie": [
+  {
+   "src": "bonnie-1.jpg",
+   "caption": "Rabbit. A stand-in picture: the canon has no picture of this.",
+   "artist": "JM Ligero Loarte",
+   "license": "GFDL",
+   "source": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_Rcdo.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Rabbit",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "chica": [
+  {
+   "src": "chica-1.jpg",
+   "caption": "Chicken. A stand-in picture: the canon has no picture of this.",
+   "artist": "Andrei Niemimäki from Turku, Finland",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Chicken",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "foxy": [
+  {
+   "src": "foxy-1.jpg",
+   "caption": "Red fox. A stand-in picture: the canon has no picture of this.",
+   "artist": "ClaudiaTen",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Red_fox",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "the-animatronics": [
+  {
+   "src": "the-animatronics-1.jpg",
+   "caption": "Robot. A stand-in picture: the canon has no picture of this.",
+   "artist": "Gnsin",
+   "license": "GFDL",
+   "source": "https://commons.wikimedia.org/wiki/File:HONDA_ASIMO.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Robot",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "doctor-strange": [
+  {
+   "src": "doctor-strange-1.jpg",
+   "caption": "Magic circle. A stand-in picture: the canon has no picture of this.",
+   "artist": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} John William Waterhouse (1849–1917)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Magic_Circle.JPG",
+   "wiki": "https://en.wikipedia.org/wiki/Magic_circle",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "linus-torvards": [
+  {
+   "src": "linus-torvards-1.jpg",
+   "caption": "Linus Torvalds",
+   "artist": "Krd (photo)Von Sprat (crop/extraction)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LinuxCon_Europe_Linus_Torvalds_03_%28cropped%29.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+   "site": "Wikimedia Commons"
+  }
+ ],
+ "mr-beast": [
+  {
+   "src": "mr-beast-1.jpg",
+   "caption": "MrBeast",
+   "artist": "Tyren Redd",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MrBeast_in_2026_%28cropped_4%29.png",
+   "wiki": "https://en.wikipedia.org/wiki/MrBeast",
+   "site": "Wikimedia Commons"
+  }
+ ],
+ "sam-altman": [
+  {
+   "src": "sam-altman-1.jpg",
+   "caption": "Sam Altman",
+   "artist": "首相官邸ホームページ / Office of the Prime Minister of Japan Official Website",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_%28February_3%2C_2025%29_%283x4_cropped_on_Altman%29.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Sam_Altman",
+   "site": "Wikimedia Commons"
+  }
+ ],
+ "fetty-wap": [
+  {
+   "src": "fetty-wap-1.png",
+   "caption": "Fetty Wap",
+   "artist": "MILLION DOLLAZ WORTH OF GAME",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fetty_Wap_2026.png",
+   "wiki": "https://en.wikipedia.org/wiki/Fetty_Wap",
+   "site": "Wikimedia Commons"
+  }
+ ],
+ "glados": [
+  {
+   "src": "glados-1.jpg",
+   "caption": "Industrial robot. A stand-in picture: the canon has no picture of this.",
+   "artist": "KUKA Roboter GmbH, Bachmann",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Automation_of_foundry_with_robot.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Industrial_robot",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "freeman-universe": [
+  {
+   "src": "freeman-universe-1.jpg",
+   "caption": "Crowbar. A stand-in picture: the canon has no picture of this.",
+   "artist": "Juha Kämäräinen",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Crowbar_without_haft.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Crowbar",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "power-meter": [
+  {
+   "src": "power-meter-1.jpg",
+   "caption": "Battery (electricity). A stand-in picture: the canon has no picture of this.",
+   "artist": "en:User:Brianiac",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Batteries.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Battery_%28electricity%29",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "fnafapedia": [
+  {
+   "src": "fnafapedia-1.jpg",
+   "caption": "Wiki. A stand-in picture: the canon has no picture of this.",
+   "artist": "(text: main parts written by Andrewa in November 2004, cf. history, adapted later by several other users)",
+   "license": "GFDL",
+   "source": "https://commons.wikimedia.org/wiki/File:Wikitext-wiki_markup-wikipedia.png",
+   "wiki": "https://en.wikipedia.org/wiki/Wiki",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "pirate-token": [
+  {
+   "src": "pirate-token-1.png",
+   "caption": "Pirate. A stand-in picture: the canon has no picture of this.",
+   "artist": "WarX, edited by Manuel Strehl",
+   "license": "GFDL",
+   "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Edward_England.svg",
+   "wiki": "https://en.wikipedia.org/wiki/Pirate",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "thirty-pin-dock-connector": [
+  {
+   "src": "thirty-pin-dock-connector-1.jpg",
+   "caption": "Dock connector",
+   "artist": "ThisIsNotABetter",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:HP_EliteBook_8460p_bottom.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Dock_connector",
+   "site": "Wikimedia Commons"
+  }
+ ],
+ "iknife": [
+  {
+   "src": "iknife-1.jpg",
+   "caption": "Pocketknife. A stand-in picture: the canon has no picture of this.",
+   "artist": "Jonas Bergsten",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Swiss_army_knife_open_20050612.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Pocketknife",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "three-pizza-pies": [
+  {
+   "src": "three-pizza-pies-1.jpg",
+   "caption": "Pizza. A stand-in picture: the canon has no picture of this.",
+   "artist": "igorovsyannykov",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Pizza",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "night-2": [
+  {
+   "src": "night-2-1.jpg",
+   "caption": "Midnight. A stand-in picture: the canon has no picture of this.",
+   "artist": "Florian Pépellin",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tour_de_l%27horloge_de_la_gare_de_Metz_%C3%A0_Minuit_%28juin_2019%29_%28cropped%29.JPG",
+   "wiki": "https://en.wikipedia.org/wiki/Midnight",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "night-3": [
+  {
+   "src": "night-3-1.jpg",
+   "caption": "Darkness. A stand-in picture: the canon has no picture of this.",
+   "artist": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Gustave Doré (1832–1883)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Creation_of_Light.png",
+   "wiki": "https://en.wikipedia.org/wiki/Darkness",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "night-5": [
+  {
+   "src": "night-5-1.jpg",
+   "caption": "Dawn. A stand-in picture: the canon has no picture of this.",
+   "artist": "Jessie Eastland",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Desert_Dawn.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Dawn",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "the-robot-raves": [
+  {
+   "src": "the-robot-raves-1.jpg",
+   "caption": "Rave. A stand-in picture: the canon has no picture of this.",
+   "artist": "Nsf12",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sven_Vath_playing_at_Amnesia.JPG",
+   "wiki": "https://en.wikipedia.org/wiki/Rave",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "mid-pizza-trial": [
+  {
+   "src": "mid-pizza-trial-1.jpg",
+   "caption": "Pizza. A stand-in picture: the canon has no picture of this.",
+   "artist": "igorovsyannykov",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Pizza",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "server-rack-search": [
+  {
+   "src": "server-rack-search-1.jpg",
+   "caption": "19-inch rack. A stand-in picture: the canon has no picture of this.",
+   "artist": "PeterPan23 at English Wikipedia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Liveaudioequip.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/19-inch_rack",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "entering-the-darkworld": [
+  {
+   "src": "entering-the-darkworld-1.jpg",
+   "caption": "Cenote. A stand-in picture: the canon has no picture of this.",
+   "artist": "Son of Groucho",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cenote_2.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Cenote",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "pirate-cove": [
+  {
+   "src": "pirate-cove-1.jpg",
+   "caption": "Cove. A stand-in picture: the canon has no picture of this.",
+   "artist": "Brocken Inaglory",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:McWay_cove_1.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Cove",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "domain-expansion-backyard-barbecue": [
+  {
+   "src": "domain-expansion-backyard-barbecue-1.jpg",
+   "caption": "Barbecue. A stand-in picture: the canon has no picture of this.",
+   "artist": "vxla from Chicago, US",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Barbecued_meats.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Barbecue",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "apple-headquarters-2": [
+  {
+   "src": "apple-headquarters-2-1.jpg",
+   "caption": "Cheyenne Mountain Complex. A stand-in picture: the canon has no picture of this.",
+   "artist": "U.S. Space Force photo by Airman 1st Class Justin Todd",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cheyenne_Mountain_Space_Force_Station_Base_Upgrade_Photos_%288248119%29.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Cheyenne_Mountain_Complex",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "layer-14": [
+  {
+   "src": "layer-14-1.jpg",
+   "caption": "Laboratory. A stand-in picture: the canon has no picture of this.",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:At_Manchester_2023_2023_006.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Laboratory",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "the-empty-room": [
+  {
+   "src": "the-empty-room-1.jpg",
+   "caption": "Oval Office",
+   "artist": "White House",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:View_of_Oval_Office_in_2017.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Oval_Office",
+   "site": "Wikimedia Commons"
+  }
+ ],
+ "the-darkworld": [
+  {
+   "src": "the-darkworld-1.jpg",
+   "caption": "The Dark Cave and the Light Cave in Carlingheugh Bay - geograph.org.uk - 6287401. A stand-in picture: the canon has no picture of this.",
+   "artist": "Andrew Diack",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Dark_Cave_and_the_Light_Cave_in_Carlingheugh_Bay_-_geograph.org.uk_-_6287401.jpg",
+   "wiki": "https://commons.wikimedia.org/wiki/File:The_Dark_Cave_and_the_Light_Cave_in_Carlingheugh_Bay_-_geograph.org.uk_-_6287401.jpg",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "the-dark-fountain": [
+  {
+   "src": "the-dark-fountain-1.jpg",
+   "caption": "Fountain. A stand-in picture: the canon has no picture of this.",
+   "artist": "Eme Chicano",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fountains_Collage.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Fountain",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "kris-and-susie": [
+  {
+   "src": "kris-and-susie-1.jpg",
+   "caption": "Friendship. A stand-in picture: the canon has no picture of this.",
+   "artist": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Romualdo Locatelli (1905–1943)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Best_friends_%281934%29%2C_by_Romualdo_Locatelli.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Friendship",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "propain": [
+  {
+   "src": "propain-1.jpg",
+   "caption": "Gas cylinder. A stand-in picture: the canon has no picture of this.",
+   "artist": "Triddle",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Compressed_gas_cylinders.mapp_and_oxygen.triddle.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Gas_cylinder",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "iportal-gun": [
+  {
+   "src": "iportal-gun-1.jpg",
+   "caption": "Water gun. A stand-in picture: the canon has no picture of this.",
+   "artist": "MIKI Yoshihito from Sapporo City, Hokkaido, Japan",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_girls_fight_with_water_cannons%21.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Water_gun",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "callilac": [
+  {
+   "src": "callilac-1.jpg",
+   "caption": "Cadillac Eldorado. A stand-in picture: the canon has no picture of this.",
+   "artist": "Greg Gjerdingen from Willmar, USA",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:67_Cadillac_Eldorado_%2814277560774%29_cropped.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Cadillac_Eldorado",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "night-4": [
+  {
+   "src": "night-4-1.jpg",
+   "caption": "Full moon. A stand-in picture: the canon has no picture of this.",
+   "artist": "Achituv",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:FullMoon2020.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Full_moon",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "vaporizing-of-freddy": [
+  {
+   "src": "vaporizing-of-freddy-1.jpg",
+   "caption": "Steam. A stand-in picture: the canon has no picture of this.",
+   "artist": "Brocken Inaglory",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Steam_phase_eruption_of_Castle_Geyser.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Steam",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "pirate-token-hunt": [
+  {
+   "src": "pirate-token-hunt-1.jpg",
+   "caption": "Treasure map. A stand-in picture: the canon has no picture of this.",
+   "artist": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Robert Louis Stevenson (1850–1894)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Treasure-Island-map.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Treasure_map",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "snapchat-download": [
+  {
+   "src": "snapchat-download-1.jpg",
+   "caption": "Smartphone. A stand-in picture: the canon has no picture of this.",
+   "artist": "Sage Ross",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone%2C_2015-04-16.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Smartphone",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "the-beast-system": [
+  {
+   "src": "the-beast-system-1.jpg",
+   "caption": "Planetary system. A stand-in picture: the canon has no picture of this.",
+   "artist": "NASA Later versions were uploaded by WilyD at en.wikipedia.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Artist_Concept_Planetary_System.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Planetary_system",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "fornite-season-x": [
+  {
+   "src": "fornite-season-x-1.jpg",
+   "caption": "Video game. A stand-in picture: the canon has no picture of this.",
+   "artist": "Shadowgate",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Universum_TV_Multispiel_2006.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Video_game",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "freddy-fazbear": [
+  {
+   "src": "freddy-fazbear-1.jpg",
+   "caption": "Brown bear. A stand-in picture: the canon has no picture of this.",
+   "artist": "Yathin S Krishnappa",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2010-kodiak-bear-1.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Brown_bear",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "dave-portnoy": [
+  {
+   "src": "dave-portnoy-1.jpg",
+   "caption": "Pizza Margherita. A stand-in picture: the canon has no picture of this.",
+   "artist": "Bex Walton from London, England",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_%2848701940197%29.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Pizza_Margherita",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "aperture-science": [
+  {
+   "src": "aperture-science-1.jpg",
+   "caption": "Test tube. A stand-in picture: the canon has no picture of this.",
+   "artist": "Amitchell125 at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Two_small_test_tubes_held_in_spring_clamps.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Test_tube",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "fazbear-office": [
+  {
+   "src": "fazbear-office-1.jpg",
+   "caption": "Surveillance. A stand-in picture: the canon has no picture of this.",
+   "artist": "Andrey Belenko",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Surveillance_camera_at_Tiananmen_Square%2C_2009.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Surveillance",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "snapchat-spotlight": [
+  {
+   "src": "snapchat-spotlight-1.jpg",
+   "caption": "Yellow. A stand-in picture: the canon has no picture of this.",
+   "artist": "Mark Robinson",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cornwall_Daffodils.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Yellow",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
  ]
 }

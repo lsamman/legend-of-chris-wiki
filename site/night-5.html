@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night 5 | The Legend Of Chris Wiki</title>
+<meta name="description" content="Night 5 is the last night, and the one where the rules change. Golden Freddy is sitting on the desk when it begins, and the gang spends the night in…">
+<meta http-equiv="Cache-Control" content="no-cache">
+<script>
+(function () {
+  var SITE_VERSION = "9f7252f16a6d";
+  if (!window.fetch) return;
+  fetch("version.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !d.v || d.v === SITE_VERSION) return;
+      var key = "loc.reloaded." + d.v;
+      try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, "1"); } catch (e) {}
+      function go() {
+        var u = new URL(location.href);
+        u.searchParams.set("v", d.v);   // a new URL, so the browser fetches fresh HTML
+        location.replace(u.toString());
+      }
+      var clears = [];
+      if (window.caches && caches.keys) clears.push(caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }));
+      if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) clears.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { var w = r.active || r.waiting || r.installing; return w && /notify-sw\.js/.test(w.scriptURL) ? r.update() : r.unregister(); })); }));
+      Promise.all(clears).catch(function () {}).then(go, go);
+    })
+    .catch(function () {});
+})();
+</script>
+<link rel="icon" href="assets/chill-chris.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Legend Of Chris">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,700;1,400;1,700&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=9f7252f16a6d">
+<link rel="stylesheet" href="assets/phone.css?v=9f7252f16a6d">
+<script>try{var t=localStorage.getItem('loc-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the article</a>
+<header class="toolbar">
+  <div class="toolbar-inner">
+    <div class="traffic" aria-hidden="true"><span></span><span></span><span></span></div>
+    <a class="docname" href="index.html"><img src="assets/chill-chris.png" alt="" width="22" height="24"><span>The Legend Of Chris <b>MASTER FILE</b> <i>— Wiki</i></span></a>
+    <form class="search" action="all-pages.html" role="search" onsubmit="return false">
+      <input id="q" type="search" placeholder="Search the lore…" autocomplete="off" aria-label="Search the wiki">
+      <ul id="results" role="listbox" hidden></ul>
+    </form>
+    <a class="teov-btn" href="epic-of-vinny/index.html" title="The Epic of Vinny Wiki: a spin-off story"><img src="epic-of-vinny/assets/logo.gif" alt="" width="22" height="22"><span>The Epic of Vinny</span></a>
+    <button class="phone-btn" type="button" aria-label="Open the iPhone 3G" title="The iPhone 3G: MySpace and Twitter Bluebird"><svg viewBox="0 0 26 18" aria-hidden="true"><rect x="1" y="1" width="24" height="16" rx="4" fill="currentColor"/><rect x="5" y="3.5" width="14.5" height="11" rx=".8" fill="#5aa9f0"/><circle cx="22.2" cy="9" r="1.3" fill="#888"/><path d="M15 4l-2 3.5 2.5 2-3 4" stroke="#fff" stroke-width=".7" fill="none"/></svg></button>
+    <button class="theme-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+    <button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+</header>
+<div class="desk">
+  
+<nav class="sidebar" aria-label="Wiki navigation">
+  <div class="side-box">
+    <div class="side-head">Navigation</div>
+    <ul>
+      <li><a href="index.html">Main Page</a></li>
+      <li><a href="read.html">Read the MASTER FILE</a></li>
+      <li><a href="timeline.html">The Timeline</a></li>
+      <li><a href="maps.html">Maps</a></li>
+      <li><a href="flythrough.html">The Flythrough</a></li>
+      <li><a href="epic-of-vinny/index.html" class="teov-side">The Epic of Vinny ↗</a></li>
+      <li><a href="playlist.html">The Official Playlist</a></li>
+      <li><a href="smash/smash.html">Super Smash Ballers</a></li>
+      <li><a href="#iphone-3g">The iPhone 3G</a></li>
+      <li><a href="all-pages.html">All pages (A–Z)</a></li>
+      <li><a href="random.html" class="random-link">Random page</a></li>
+    </ul>
+  </div>
+  <div class="side-box">
+    <div class="side-head">Categories</div>
+    <ul><li><a href="category-chapters.html">Chapters</a></li><li><a href="category-characters.html">Characters</a></li><li><a href="category-locations.html">Locations</a></li><li><a href="category-factions.html">Factions & Organizations</a></li><li><a href="category-items.html">Items & Technology</a></li><li><a href="category-events.html" aria-current=page>Events</a></li><li><a href="category-concepts.html">Concepts & Lore</a></li></ul>
+  </div>
+  <div class="side-box">
+    <div class="side-head">The Canon</div>
+    <ol class="chap-list"><li><a href="chapter-before-chapter-2.html">Chris Origins</a></li><li><a href="chapter-2.html">Chapter 2</a></li><li><a href="chapter-triangle.html">Chapter Triangle</a></li><li><a href="chapter-the-fourth.html">Chapter the Fourth</a></li><li><a href="dunder-mifflan-chapter.html">Dunder Mifflan</a></li><li><a href="flashback-chapter.html">The Flashback Chapter</a></li><li><a href="chapter-maybe-seventh.html">Chapter the Maybe Seventh</a></li><li><a href="chapter-4-point-1.html">Chapter 4+.1+.1…</a></li><li><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></li><li><a href="fornite-season-x.html">Fornite Season X</a></li></ol>
+  </div>
+  <img class="side-mascot" src="assets/chill-chris.png" alt="" width="108" height="118">
+</nav>
+  <main id="main" class="sheet">
+    <h1 class="title">Night 5</h1>
+<p class="crumbs"><a class="badge" href="category-events.html">Events</a> From The Legend Of Chris Wiki · <span class="subtitle">Aight im tapping out.</span></p>
+<aside class="infobox"><div class="ib-title">Night 5</div><figure class="ib-img"><a href="https://en.wikipedia.org/wiki/Dawn" target="_blank" rel="noopener"><img src="assets/img/night-5-1.jpg?h=a209bf11" alt="Dawn. A stand-in picture: the canon has no picture of this." loading="lazy"></a><figcaption>Dawn. A stand-in picture: the canon has no picture of this.<span class="credit">Photo: Jessie Eastland · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Desert_Dawn.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><table><tr><th>Where</th><td>The backroom, <a href="fazbear-office.html">the office</a>, the kitchen</td></tr><tr><th>Hours</th><td>12:00 AM to 6:00 AM</td></tr><tr><th>Threat</th><td><a href="golden-freddy.html">Golden Freddy</a></td></tr><tr><th>Helper</th><td><a href="doctor-strange.html">Doctor Strange</a></td></tr><tr><th>Result</th><td>Survived (the app is still missing)</td></tr><tr><th>Previous</th><td><a href="night-4.html">Night 4</a></td></tr><tr><th>Next</th><td><a href="snapchat-download.html">The Snapchat download</a></td></tr></table><div class="ib-cat">Events</div></aside>
+<div class="lead"><p><strong>Night 5</strong> is the last night, and the one where the rules change. <a href="golden-freddy.html">Golden Freddy</a> is sitting on the desk when it begins, and the gang spends the night in the backroom with a Drake song on.</p></div>
+<nav class="toc" aria-label="Contents"><div class="toc-head">Contents</div><ol><li><a href="#the-night">The night</a></li><li><a href="#the-final-challenge">The final challenge</a></li><li><a href="#aftermath">Aftermath</a></li></ol></nav>
+<section><h2 id="the-night">The night</h2><p>“im BACK IN THE FUCKING BUILDING AGAIN”. <a href="steve-jobs.html">Steve</a> sits tired: “Man what the hell could there be this time”. Then “a golden freddy appeared on the desk, just sitting there”. “Aight im tapping out.” The gang runs to the backroom.</p>
+<p>Kanye wants Fetty Wap, then remembers he played it already, and asks his phone assistant (<a href="linus-torvards.html">Linus Torvards</a>) for the new <a href="drake-batman.html">Drake Batman</a> song. The animatronics start dancing again (<a href="the-robot-raves.html">The Robot Raves</a>), but Golden Freddy is coming. “We cant leave, if we leave we dont get the software.” Steve peeks out, Golden Freddy runs at the door, and he shuts it, “knowing if he died his plug wouldnt be able to play GTA 6 without his support”.</p>
+<p>A robotic voice at the door: “Maaaaan open up I have mr.beast out here”. <a href="chatgpt.html">ChatGPT</a> is not fooled (<a href="mr-beast.html">Mr. Beast</a>). “We need a solution, and probably a strange one.” <a href="doctor-strange.html">Doctor Strange</a> opens a portal. See <a href="pirate-token-hunt.html">The Pirate Token Hunt</a>.</p></section>
+<section><h2 id="the-final-challenge">The final challenge</h2><p>Strange leads Hank and the others through the dining room to the kitchen, where <a href="three-pizza-pies.html">three pizzas</a> drop from a portal: <a href="mid-pizza-trial.html">which one did Dave Portnoy give between a 6.8 and 7.3?</a> The answer is all of them. Steve takes out the iPhone 3G: “Its still in offline mode, wheres the app”. The clock turns to 6:00am.</p></section>
+<section><h2 id="aftermath">Aftermath</h2><p>“NIGHT 5 COMPLETE.” The app arrives over a cable from the Shadow Realm (<a href="snapchat-download.html">The Snapchat Download</a>).</p></section>
+<p class="read-chapter">On the Timeline: <a href="timeline.html#ev-night-5">Night 5: Golden Freddy on the desk</a> →</p>
+<section class="meta"><h2 id="appearances">Appearances</h2><ul class="apps"><li><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></li></ul></section>
+<section class="meta"><h2 id="see-also">See also</h2><div class="cards small"><a class="card" href="night-4.html"><img class="card-img" src="assets/img/t/night-4-1.jpg?h=2b661eeb" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Night 4</b><span class="card-sub">Largely RNG, and Freddy gets a little quirky.</span></span></a><a class="card" href="snapchat-download.html"><img class="card-img" src="assets/img/t/snapchat-download-1.jpg?h=9642fe56" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>The Snapchat Download</b><span class="card-sub">67 percent done.</span></span></a><a class="card" href="golden-freddy.html"><img class="card-img" src="assets/img/t/golden-freddy-1.jpg?h=b4f8efd7" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Golden Freddy</b><span class="card-sub">Is that a Golden Freddy?</span></span></a><a class="card" href="doctor-strange.html"><img class="card-img" src="assets/img/t/doctor-strange-1.jpg?h=3d66b39a" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Doctor Strange</b><span class="card-sub">Hey guys it me doctor strange.</span></span></a><a class="card" href="pirate-token-hunt.html"><img class="card-img" src="assets/img/t/pirate-token-hunt-1.jpg?h=4dd67322" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>The Pirate Token Hunt</b><span class="card-sub">Children no-matter the galaxy have an uncontrollable urge.</span></span></a><a class="card" href="mid-pizza-trial.html"><img class="card-img" src="assets/img/t/mid-pizza-trial-1.jpg?h=67521284" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>The Mid Pizza Trial</b><span class="card-sub">Which one of these did Dave Portnoy give between a 6.8 and 7.3?</span></span></a><a class="card" href="mr-beast.html"><img class="card-img" src="assets/img/t/mr-beast-1.jpg?h=66df7e45" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Mr. Beast</b><span class="card-sub">Maaaaan open up I have mr.beast out here.</span></span></a><a class="card" href="the-robot-raves.html"><img class="card-img" src="assets/img/t/the-robot-raves-1.jpg?h=15b398e0" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>The Robot Raves</b><span class="card-sub">Chica was doing orange justice while Bonnie started crip walking.</span></span></a></div></section>
+<details class="meta backlinks"><summary>What links here (30)</summary><ul class="chips"><li><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></li><li><a href="chatgpt.html">ChatGPT</a></li><li><a href="doctor-strange.html">Doctor Strange</a></li><li><a href="drake-batman.html">Drake Batman</a></li><li><a href="fetty-wap.html">Fetty Wap</a></li><li><a href="freddy-fazbear.html">Freddy Fazbear</a></li><li><a href="freddy-fazbears-pizza.html">Freddy Fazbear&#x27;s Pizza</a></li><li><a href="fs-martin-genius.html">FS Martin Genius</a></li><li><a href="golden-freddy.html">Golden Freddy</a></li><li><a href="hank-hill.html">Hank Hill</a></li><li><a href="iphone-3g.html">iPhone 3G</a></li><li><a href="kanye-west.html">Kanye West</a></li><li><a href="lil-jokez.html">Lil Jokez (The Joker)</a></li><li><a href="linus-torvards.html">Linus Torvards</a></li><li><a href="mike-schmidt.html">Mike Schmidt</a></li><li><a href="mr-beast.html">Mr. Beast</a></li><li><a href="night-1.html">Night 1</a></li><li><a href="night-4.html">Night 4</a></li><li><a href="snapchat-ghost-protocol.html">Snapchat: Ghost Protocol Edition</a></li><li><a href="steve-jobs.html">Steve Jobs</a></li><li><a href="golden-plaque.html">The Golden Plaque</a></li><li><a href="inav.html">The Inav</a></li><li><a href="mid-pizza-trial.html">The Mid Pizza Trial</a></li><li><a href="new-apple-employees.html">The New Apple Employees</a></li><li><a href="fazbear-office.html">The Office</a></li><li><a href="pirate-token-hunt.html">The Pirate Token Hunt</a></li><li><a href="power-meter.html">The Power</a></li><li><a href="the-robot-raves.html">The Robot Raves</a></li><li><a href="snapchat-download.html">The Snapchat Download</a></li><li><a href="vaporizing-of-freddy.html">The Vaporizing of Freddy</a></li></ul></details>
+<div class="catbar">Category: <a href="category-events.html">Events</a></div>
+    <footer class="sheet-foot">
+      <span>The Legend Of Chris Wiki — a fan wiki. Lore is canon. Spelling is canon. Nothing is canon.</span>
+      <span class="pgnum" aria-hidden="true">23</span>
+    </footer>
+  </main>
+</div>
+<script src="assets/search-index.js?v=9f7252f16a6d"></script>
+<script src="assets/wiki.js?v=9f7252f16a6d"></script>
+<script src="assets/phone.js?v=9f7252f16a6d"></script>
+</body>
+</html>

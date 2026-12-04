@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr. Beast | The Legend Of Chris Wiki</title>
+<meta name="description" content="Mr. Beast is mentioned several times in the stretch after Night 4, and is never seen. He is first the bait of Golden Freddy: “Maaaaan open up I have…">
+<meta http-equiv="Cache-Control" content="no-cache">
+<script>
+(function () {
+  var SITE_VERSION = "9f7252f16a6d";
+  if (!window.fetch) return;
+  fetch("version.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !d.v || d.v === SITE_VERSION) return;
+      var key = "loc.reloaded." + d.v;
+      try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, "1"); } catch (e) {}
+      function go() {
+        var u = new URL(location.href);
+        u.searchParams.set("v", d.v);   // a new URL, so the browser fetches fresh HTML
+        location.replace(u.toString());
+      }
+      var clears = [];
+      if (window.caches && caches.keys) clears.push(caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }));
+      if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) clears.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { var w = r.active || r.waiting || r.installing; return w && /notify-sw\.js/.test(w.scriptURL) ? r.update() : r.unregister(); })); }));
+      Promise.all(clears).catch(function () {}).then(go, go);
+    })
+    .catch(function () {});
+})();
+</script>
+<link rel="icon" href="assets/chill-chris.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Legend Of Chris">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,700;1,400;1,700&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=9f7252f16a6d">
+<link rel="stylesheet" href="assets/phone.css?v=9f7252f16a6d">
+<script>try{var t=localStorage.getItem('loc-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the article</a>
+<header class="toolbar">
+  <div class="toolbar-inner">
+    <div class="traffic" aria-hidden="true"><span></span><span></span><span></span></div>
+    <a class="docname" href="index.html"><img src="assets/chill-chris.png" alt="" width="22" height="24"><span>The Legend Of Chris <b>MASTER FILE</b> <i>— Wiki</i></span></a>
+    <form class="search" action="all-pages.html" role="search" onsubmit="return false">
+      <input id="q" type="search" placeholder="Search the lore…" autocomplete="off" aria-label="Search the wiki">
+      <ul id="results" role="listbox" hidden></ul>
+    </form>
+    <a class="teov-btn" href="epic-of-vinny/index.html" title="The Epic of Vinny Wiki: a spin-off story"><img src="epic-of-vinny/assets/logo.gif" alt="" width="22" height="22"><span>The Epic of Vinny</span></a>
+    <button class="phone-btn" type="button" aria-label="Open the iPhone 3G" title="The iPhone 3G: MySpace and Twitter Bluebird"><svg viewBox="0 0 26 18" aria-hidden="true"><rect x="1" y="1" width="24" height="16" rx="4" fill="currentColor"/><rect x="5" y="3.5" width="14.5" height="11" rx=".8" fill="#5aa9f0"/><circle cx="22.2" cy="9" r="1.3" fill="#888"/><path d="M15 4l-2 3.5 2.5 2-3 4" stroke="#fff" stroke-width=".7" fill="none"/></svg></button>
+    <button class="theme-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+    <button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+</header>
+<div class="desk">
+  
+<nav class="sidebar" aria-label="Wiki navigation">
+  <div class="side-box">
+    <div class="side-head">Navigation</div>
+    <ul>
+      <li><a href="index.html">Main Page</a></li>
+      <li><a href="read.html">Read the MASTER FILE</a></li>
+      <li><a href="timeline.html">The Timeline</a></li>
+      <li><a href="maps.html">Maps</a></li>
+      <li><a href="flythrough.html">The Flythrough</a></li>
+      <li><a href="epic-of-vinny/index.html" class="teov-side">The Epic of Vinny ↗</a></li>
+      <li><a href="playlist.html">The Official Playlist</a></li>
+      <li><a href="smash/smash.html">Super Smash Ballers</a></li>
+      <li><a href="#iphone-3g">The iPhone 3G</a></li>
+      <li><a href="all-pages.html">All pages (A–Z)</a></li>
+      <li><a href="random.html" class="random-link">Random page</a></li>
+    </ul>
+  </div>
+  <div class="side-box">
+    <div class="side-head">Categories</div>
+    <ul><li><a href="category-chapters.html">Chapters</a></li><li><a href="category-characters.html" aria-current=page>Characters</a></li><li><a href="category-locations.html">Locations</a></li><li><a href="category-factions.html">Factions & Organizations</a></li><li><a href="category-items.html">Items & Technology</a></li><li><a href="category-events.html">Events</a></li><li><a href="category-concepts.html">Concepts & Lore</a></li></ul>
+  </div>
+  <div class="side-box">
+    <div class="side-head">The Canon</div>
+    <ol class="chap-list"><li><a href="chapter-before-chapter-2.html">Chris Origins</a></li><li><a href="chapter-2.html">Chapter 2</a></li><li><a href="chapter-triangle.html">Chapter Triangle</a></li><li><a href="chapter-the-fourth.html">Chapter the Fourth</a></li><li><a href="dunder-mifflan-chapter.html">Dunder Mifflan</a></li><li><a href="flashback-chapter.html">The Flashback Chapter</a></li><li><a href="chapter-maybe-seventh.html">Chapter the Maybe Seventh</a></li><li><a href="chapter-4-point-1.html">Chapter 4+.1+.1…</a></li><li><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></li><li><a href="fornite-season-x.html">Fornite Season X</a></li></ol>
+  </div>
+  <img class="side-mascot" src="assets/chill-chris.png" alt="" width="108" height="118">
+</nav>
+  <main id="main" class="sheet">
+    <h1 class="title">Mr. Beast</h1>
+<p class="crumbs"><a class="badge" href="category-characters.html">Characters</a> From The Legend Of Chris Wiki · <span class="subtitle">Maaaaan open up I have mr.beast out here.</span></p>
+<aside class="infobox"><div class="ib-title">Mr. Beast</div><figure class="ib-img"><a href="https://en.wikipedia.org/wiki/MrBeast" target="_blank" rel="noopener"><img src="assets/img/mr-beast-1.jpg?h=4ba12e6b" alt="MrBeast" loading="lazy"></a><figcaption>MrBeast<span class="credit">Photo: Tyren Redd · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:MrBeast_in_2026_%28cropped_4%29.png" target="_blank" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><table><tr><th>Real-world</th><td>YouTuber</td></tr><tr><th>Claimed at</th><td>The door of the backroom, <a href="night-5.html">Night 5</a></td></tr><tr><th>Claimed by</th><td><a href="golden-freddy.html">Golden Freddy</a></td></tr><tr><th>Trucks</th><td><a href="apple-headquarters-2.html">Apple Headquarters 2</a></td></tr><tr><th>First appearance</th><td><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></td></tr></table><div class="ib-cat">Characters</div></aside>
+<div class="lead"><p><strong>Mr. Beast</strong> is mentioned several times in the stretch after <a href="night-4.html">Night 4</a>, and is never seen. He is first the bait of <a href="golden-freddy.html">Golden Freddy</a>: “Maaaaan open up I have mr.beast out here”.</p></div>
+<section><h2 id="the-lie">The lie</h2><p><a href="chatgpt.html">ChatGPT</a> is sure it is a trap: “He just posted a video from nigeria giving PS5's to poor middle aged men”. Someone in the room still says, “Damn I wanted to win 1 million dollars”. Golden Freddy keeps claiming Mr. Beast is there “again and again”. <a href="doctor-strange.html">Strange</a> later says the <a href="pirate-token.html">pirate token</a> is hidden “next to mr.beast and a new ps5 with gta 6”.</p></section>
+<section><h2 id="the-trucks">The trucks</h2><p>At <a href="apple-headquarters-2.html">Apple Headquarters 2</a> the outside dining area has “mr.beast burger trucks imported from The Beast System” (<a href="the-beast-system.html">The Beast System</a>).</p></section>
+<section class="meta"><h2 id="appearances">Appearances</h2><ul class="apps"><li><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></li></ul></section>
+<section class="meta"><h2 id="see-also">See also</h2><div class="cards small"><a class="card" href="night-5.html"><img class="card-img" src="assets/img/t/night-5-1.jpg?h=48d4a4c7" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Night 5</b><span class="card-sub">Aight im tapping out.</span></span></a><a class="card" href="golden-freddy.html"><img class="card-img" src="assets/img/t/golden-freddy-1.jpg?h=b4f8efd7" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Golden Freddy</b><span class="card-sub">Is that a Golden Freddy?</span></span></a><a class="card" href="the-beast-system.html"><img class="card-img" src="assets/img/t/the-beast-system-1.jpg?h=0bc10d83" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>The Beast System</b><span class="card-sub">Where the burger trucks come from.</span></span></a><a class="card" href="apple-headquarters-2.html"><img class="card-img" src="assets/img/t/apple-headquarters-2-1.jpg?h=44c438d6" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Apple Headquarters 2</b><span class="card-sub">25 layers of underground secret Apple R&amp;D.</span></span></a></div></section>
+<details class="meta backlinks"><summary>What links here (5)</summary><ul class="chips"><li><a href="chatgpt.html">ChatGPT</a></li><li><a href="golden-freddy.html">Golden Freddy</a></li><li><a href="night-5.html">Night 5</a></li><li><a href="the-beast-system.html">The Beast System</a></li><li><a href="pirate-token-hunt.html">The Pirate Token Hunt</a></li></ul></details>
+<div class="catbar">Category: <a href="category-characters.html">Characters</a></div>
+    <footer class="sheet-foot">
+      <span>The Legend Of Chris Wiki — a fan wiki. Lore is canon. Spelling is canon. Nothing is canon.</span>
+      <span class="pgnum" aria-hidden="true">26</span>
+    </footer>
+  </main>
+</div>
+<script src="assets/search-index.js?v=9f7252f16a6d"></script>
+<script src="assets/wiki.js?v=9f7252f16a6d"></script>
+<script src="assets/phone.js?v=9f7252f16a6d"></script>
+</body>
+</html>

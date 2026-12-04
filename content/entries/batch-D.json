@@ -166,7 +166,7 @@
    "Equipment": "Cracked Bluetooth headset, cracked Motorola Razr",
    "Former job": "Snapchat beta tester ([[nether-dimension|the nether dimension]])",
    "Known for": "Making [[vine|Vine]] loop in reverse in [[timeline-r|Timeline R]]",
-   "Status": "Vaped into a drain",
+   "Status": "Returned from [[shadow-realm|the Shadow Realm]]; aboard [[inav|the iNav]]",
    "First appearance": "[[dunder-mifflan-chapter]]"
   },
   "quote": {
@@ -186,10 +186,15 @@
    {
     "heading": "Trivia",
     "body": "- The Motorola Razr was a hugely popular flip phone in the mid-2000s, which may make FS Martin Genius an associate of the [[flip-phone-covenant|Flip Phone Covenant]] (**fan theory**).\n- The \"Zuck\" in the gif is presumably [[mark-zuckerberg|Mark Zuckerberg]]. Chili's is a real restaurant chain.\n- Whether the USB stick he gave out actually helped is disputed: [[steve-jobs|Steve Jobs]] later suspects it is what sent the club to the [[shadow-realm|Shadow Realm]]."
+   },
+   {
+    "heading": "Return",
+    "body": "After [[night-5|Night 5]], Martin is pulled out of [[shadow-realm|the Shadow Realm]] through [[doctor-strange|Doctor Strange]]'s portal ([[snapchat-download]]). He had been there since he “vaped into a drain”: “they don't got florida women in the shadow realm man I had to get out of there, my uber buisness can't die with me you know?” He is first seen checking how many ride requests he missed.\n\nHe explains that [[drake-batman|Drake]] left the Shadow Realm with [[lil-jokez|Lil Jokez]] by [[two-time-teleportation|Two Time Two fingered Teleportation]], which Strange used to leave. The narrator calls him “a 59 year old raver”. He joins the crew on [[inav|the iNav]], where he plans to use it as an Uber and talks to his Cadillac ([[callilac]]). At [[apple-headquarters-2|Apple Headquarters 2]] he is shocked that [[kanye-west|Kanye]] “hung out with these kids” without telling him. He jumps into [[the-dark-fountain|the dark fountain]] with a beer."
    }
   ],
   "appearances": [
-   "dunder-mifflan-chapter"
+   "dunder-mifflan-chapter",
+   "chapter-new-jersey"
   ],
   "related": [
    "zuck-tears-usb",
@@ -197,7 +202,12 @@
    "chatgpt",
    "nether-dimension",
    "timeline-r",
-   "vine"
+   "vine",
+   "snapchat-download",
+   "callilac",
+   "apple-headquarters-2",
+   "two-time-teleportation",
+   "entering-the-darkworld"
   ]
  },
  {
@@ -277,17 +287,25 @@
    {
     "heading": "Behind the scenes",
     "body": "- Drake is a Canadian rapper. His real-world relationship with Kanye West has been famously rocky, which makes this team-up notable.\n- Ring is a brand of doorbell cameras. Using one to watch Kanye is not explained.\n- Axe is a body spray brand."
+   },
+   {
+    "heading": "The Shadow Realm",
+    "body": "On [[night-5|Night 5]] [[kanye-west|Kanye]] puts on “the new Drizzy song” (“Little Jokez tied up in the embassy, cant even mess with me”). [[fs-martin-genius|FS Martin Genius]] later says he saw “drake having done a sick ass tackle on Lil Jokez” in the [[shadow-realm|Shadow Realm]], with “your soundcloud aint nothin to me man”, and then Drake “shot up two fingers” and left with Jokez ([[two-time-teleportation|Two Time Two fingered Teleportation]])."
    }
   ],
   "appearances": [
-   "dunder-mifflan-chapter"
+   "dunder-mifflan-chapter",
+   "chapter-new-jersey"
   ],
   "related": [
    "lil-jokez",
    "kanye-west",
    "gotham-city",
    "meme-portal",
-   "rap-battle-club-shadowban"
+   "rap-battle-club-shadowban",
+   "linus-torvards",
+   "two-time-teleportation",
+   "shadow-realm"
   ]
  },
  {
@@ -301,7 +319,7 @@
    "Mixtape": "[[laugh-exe|*Laugh.exe*]]",
    "Diss targets": "[[propane|Propane]], [[chatgpt|ChatGPT]], capitalism's left ankle",
    "Nemesis": "[[drake-batman|Drake Batman]]",
-   "Status": "Tackled into the [[meme-portal|meme portal]]",
+   "Status": "Tackled into the [[meme-portal|meme portal]]; later in the [[shadow-realm|Shadow Realm]], then out of it with Drake",
    "First appearance": "[[dunder-mifflan-chapter]]"
   },
   "quote": {
@@ -321,10 +339,15 @@
    {
     "heading": "Trivia",
     "body": "- Heath Ledger played the Joker in *The Dark Knight* (2008), which was in production in 2007, explaining the date on the JPEG.\n- The \"Lil\" prefix is a common rapper naming convention (compare [[lil-uzi-vert|Lil Uzi Vert]] and [[litl-wayne|Litl Wayne]]).\n- Lil Jokez's dissing of propane is the only known point on which he agrees with [[hank-hill|Hank Hill]], who also found Kanye's propane \"watered down\"."
+   },
+   {
+    "heading": "New Jersey",
+    "body": "Jokez is the subject of the new [[drake-batman|Drake Batman]] song that plays on [[night-5|Night 5]]. [[fs-martin-genius|FS Martin Genius]] reports that Drake tackled him in the void and carried him out of the [[shadow-realm|Shadow Realm]] by [[two-time-teleportation|two-time teleportation]]."
    }
   ],
   "appearances": [
-   "dunder-mifflan-chapter"
+   "dunder-mifflan-chapter",
+   "chapter-new-jersey"
   ],
   "related": [
    "drake-batman",
@@ -638,7 +661,7 @@
    "Device": "[[iphone-3g|iPhone 3G]]",
    "Weapons": "[[igun|Igun]], [[ibeam|Ibeam]], [[facetime-laser|FaceTime laser]]",
    "Catchphrase": "\"[[one-more-thing|One more thing]]\"",
-   "Status": "Alive (formerly a hologram), en route to the New Jersey system",
+   "Status": "Alive, in [[the-darkworld|the Darkworld]] (end of [[chapter-new-jersey]])",
    "First appearance": "[[dunder-mifflan-chapter]]"
   },
   "quote": {
@@ -673,7 +696,7 @@
    },
    {
     "heading": "New Jersey",
-    "body": "In [[chapter-new-jersey]] Steve pilots the gang to [[earth-new-jersey|Earth, New Jersey]], where his DNA test once came back as “USA”. In [[salty-springs-ambush|the ambush]] he shouts “[[airpower|AIRPOWER!]]”, turns into a Mac charging brick and beams [[quandale-dingle|Quandale Dingle]] into a vessel, then hands the fight to Kanye. He warns that [[chris|Chris]] “already has his foothold in this system”."
+    "body": "In [[chapter-new-jersey]] Steve pilots the gang to [[earth-new-jersey|Earth, New Jersey]], where his DNA test once came back as “USA”. In [[salty-springs-ambush|the ambush]] he shouts “[[airpower|AIRPOWER!]]”, turns into a Mac charging brick and beams [[quandale-dingle|Quandale Dingle]] into a vessel, then hands the fight to Kanye. He warns that [[chris|Chris]] “already has his foothold in this system”.\n\nIn the pizzeria Steve runs the cameras and doors, finds the computer runs Windows XP, and spends the [[power-meter|power]] freely (“I'm Steve Jobs. I don't conserve anything.”). He sends [[hank-hill|Hank]] against Freddy on [[night-4|Night 4]], and after [[night-5|Night 5]] holds the [[iphone-3g|iPhone 3G]] to the cable in [[snapchat-download|the Snapchat download]]. He then asks Siri to find the [[myspace|MySpace]] server rack ([[server-rack-search]]), takes the gang to [[apple-headquarters-2|Apple Headquarters 2]], his “main place of operations”, and uses [[iknife|the iKnife]] to open [[the-dark-fountain|the dark fountain]]."
    },
    {
     "heading": "Trivia",
@@ -701,7 +724,11 @@
    "casino-heist",
    "verizon-contract",
    "scott-the-woz",
-   "new-apple-employees"
+   "new-apple-employees",
+   "apple-headquarters-2",
+   "snapchat-download",
+   "iknife",
+   "server-rack-search"
   ]
  },
  {
@@ -748,12 +775,17 @@
    {
     "heading": "Continuity errors",
     "body": "- In [[chapter-triangle|Chapter Triangle]], [[plankton|Plankton]] says the only person able to battle Chris is one who has downloaded the sacred apps onto a \"[[nokia-i-4500|nokia I-4500 flip phone]] with android wireless technology.\" The canon has therefore named two different chosen phones, one by Nokia and one by Apple.\n- Steve calls it \"the only phone capable\" of running the apps, yet in the same scene apps download themselves onto flip phones across the cosmos."
+   },
+   {
+    "heading": "New Jersey",
+    "body": "In [[chapter-new-jersey]] [[yeat|Yeat]] and [[quandale-dingle|Quandale Dingle]] demand the phone, and [[chatgpt|ChatGPT]] refuses to hand it over with its Verizon plan. At the end of [[night-5|Night 5]] it is “still in offline mode”. It is connected to a [[thirty-pin-dock-connector|30-pin dock connector]] from the Shadow Realm and gets [[snapchat-ghost-protocol|Snapchat: Ghost Protocol]] ([[snapchat-download]])."
    }
   ],
   "appearances": [
    "dunder-mifflan-chapter",
    "flashback-chapter",
-   "chapter-maybe-seventh"
+   "chapter-maybe-seventh",
+   "chapter-new-jersey"
   ],
   "related": [
    "steve-jobs",
@@ -763,7 +795,8 @@
    "gods-router",
    "5g",
    "flip-phone-covenant",
-   "the-prophecy"
+   "the-prophecy",
+   "snapchat-download"
   ]
  },
  {
@@ -800,12 +833,17 @@
    {
     "heading": "Trivia",
     "body": "- Siri is Apple's real voice assistant. It debuted in 2011 on the iPhone 4S and never ran on the real iPhone 3G, so SIRI 3G is a canon-exclusive build.\n- \"The world will never know\" is a line from an old Tootsie Pop commercial."
+   },
+   {
+    "heading": "New Jersey",
+    "body": "In [[chapter-new-jersey]] Siri opens the iNav door for [[fs-martin-genius|FS Martin Genius]] (“Hey siri dont gatekeep me”), finds a 4chan post about the [[myspace|MySpace]] server rack ([[server-rack-search]]), and navigates to [[apple-headquarters-2|Apple Headquarters 2]]. At [[layer-14|Layer 14]] Steve says Siri has been put into Apple's best robots, including [[glados|GLaDOS]]."
    }
   ],
   "appearances": [
    "flashback-chapter",
    "chapter-maybe-seventh",
-   "chapter-4-point-1"
+   "chapter-4-point-1",
+   "chapter-new-jersey"
   ],
   "related": [
    "iphone-3g",
@@ -813,7 +851,10 @@
    "inav",
    "flip-phone-covenant",
    "ibeam",
-   "iphone-keynote"
+   "iphone-keynote",
+   "server-rack-search",
+   "apple-headquarters-2",
+   "glados"
   ]
  },
  {
@@ -1047,7 +1088,7 @@
    },
    {
     "heading": "Known locations",
-    "body": "- Facebook (Pre-Cringe) is held in the [[projects-national-archives|Projects National Archives]] on a [[microsd-card|67gb micro sd card]].\n- The others are unaccounted for. Steve's plan to \"start with the social media apps\" after syncing with the [[flip-phone-covenant|Flip Phone Covenant]] suggests a hunt is coming."
+    "body": "- Facebook (Pre-Cringe) is held in the [[projects-national-archives|Projects National Archives]] on a [[microsd-card|67gb micro sd card]].\n- The others are unaccounted for. Steve's plan to \"start with the social media apps\" after syncing with the [[flip-phone-covenant|Flip Phone Covenant]] suggests a hunt is coming.\n\n**Update, [[chapter-new-jersey]]:** [[snapchat-ghost-protocol|Snapchat: Ghost Protocol]] is now on the phone ([[snapchat-download]]). A 4chan post sends the search for [[myspace|MySpace]] v1.3.3 to the attic of [[flowery|Flowery's]] house in [[the-darkworld|the Darkworld]] ([[server-rack-search]])."
    },
    {
     "heading": "Trivia",
@@ -1058,7 +1099,8 @@
    "chapter-before-chapter-2",
    "chapter-triangle",
    "flashback-chapter",
-   "chapter-4-point-1"
+   "chapter-4-point-1",
+   "chapter-new-jersey"
   ],
   "related": [
    "iphone-3g",
@@ -1068,7 +1110,9 @@
    "myspace",
    "apple-podcasts",
    "settings",
-   "verizon-contract"
+   "verizon-contract",
+   "snapchat-download",
+   "server-rack-search"
   ]
  },
  {
@@ -1082,7 +1126,8 @@
    "Part of": "[[sacred-apps|The Sacred Apps]]",
    "Location": "[[freddy-fazbears-pizza|Freddy Fazbear's Pizza]]",
    "First appearance": "[[flashback-chapter]]",
-   "How to get it": "Spend 5 nights at Freddy's, per [[golden-plaque|the golden plaque]]"
+   "How to get it": "Spend 5 nights at Freddy's, per [[golden-plaque|the golden plaque]]",
+   "Status": "Obtained, via [[snapchat-download|a download from the Shadow Realm]]"
   },
   "lead": "**Snapchat: Ghost Protocol Edition** is one of the [[sacred-apps|Sacred Apps]]. It is listed at the [[iphone-keynote|iPhone 3G Keynote]] as one of the apps only the [[iphone-3g|iPhone 3G]] can run, and again in [[the-prophecy|the Prophecy]].",
   "sections": [
@@ -1096,7 +1141,15 @@
    },
    {
     "heading": "The five nights",
-    "body": "In [[chapter-new-jersey]] the gang finds [[golden-plaque|a golden plaque]] in the pizzeria's office: “Whoever spends 5 nights at freddies shall recieve Snapchat: Ghost Protocol”. [[mike-schmidt|Mike Schmidt]] has only managed four nights. [[night-1|Night 1]] has begun."
+    "body": "In [[chapter-new-jersey]] the gang finds [[golden-plaque|a golden plaque]] in the pizzeria's office: “Whoever spends 5 nights at freddies shall recieve Snapchat: Ghost Protocol”. [[mike-schmidt|Mike Schmidt]] has only managed four nights. The gang survives [[night-1|Night 1]], [[night-2|2]], [[night-3|3]], [[night-4|4]] and [[night-5|5]], but when the sun comes up on Night 5 the phone is “still in offline mode”."
+   },
+   {
+    "heading": "Obtained",
+    "body": "After [[night-5|Night 5]] [[doctor-strange|Doctor Strange]] opens a portal to [[shadow-realm|the Shadow Realm]] and a [[thirty-pin-dock-connector|30-pin dock connector]] floats out. [[steve-jobs|Steve]] plugs the [[iphone-3g|iPhone 3G]] into it, and the app downloads in purple and black sparks ([[snapchat-download]]). Strange then says: “You have snapchat.” It is the first of the [[sacred-apps|sacred apps]] actually on the phone."
+   },
+   {
+    "heading": "Snapchat Spotlight",
+    "body": "During [[night-4|Night 4]] [[chatgpt|ChatGPT]] gives a long review of the app's video feed ([[snapchat-spotlight]]). It is rated below TikTok, Instagram Reels and YouTube Shorts."
    }
   ],
   "appearances": [
@@ -1112,7 +1165,11 @@
    "freddy-fazbears-pizza",
    "officer-steelwool",
    "golden-plaque",
-   "night-1"
+   "night-1",
+   "snapchat-download",
+   "doctor-strange",
+   "snapchat-spotlight",
+   "thirty-pin-dock-connector"
   ]
  },
  {
@@ -1211,12 +1268,17 @@
    {
     "heading": "Trivia",
     "body": "- Being bigger on the inside than on the outside, and the size of a phone booth, the Inav is widely compared to the TARDIS from *Doctor Who*.\n- \"Just works\" was a well-known Apple marketing slogan.\n- In real life, Jobs left Apple in 1985, the mid 80's. The canon blames the slump on the Inav.\n- 2008, the year development ended, is also the year the [[iphone-3g|iPhone 3G]] was released.\n- **Fan theory:** the iPad (2010) is a failed attempt at a second Inav."
+   },
+   {
+    "heading": "New Jersey",
+    "body": "The iNav lands in [[salty-springs|Salty Springs]] on its “ilegs”, with its bare feet gripping the concrete, and is where Steve smells the iBbq with his iNose. After [[night-5|Night 5]] [[fs-martin-genius|FS Martin Genius]] boards it (“Woah sick ride”). Its legs fold, the orb rises and goes through a portal to [[apple-headquarters-2|Apple Headquarters 2]], “cruising” rather than flying at “lightning mcqueen speed”. Its control room has a hologram map of [[multiverse|the multiverse]] ([[server-rack-search]])."
    }
   ],
   "appearances": [
    "flashback-chapter",
    "chapter-maybe-seventh",
-   "chapter-4-point-1"
+   "chapter-4-point-1",
+   "chapter-new-jersey"
   ],
   "related": [
    "steve-jobs",
@@ -1228,7 +1290,10 @@
    "zyn",
    "diet-dr-pepper",
    "ultra-hand",
-   "wii-cube"
+   "wii-cube",
+   "apple-headquarters-2",
+   "server-rack-search",
+   "callilac"
   ]
  },
  {

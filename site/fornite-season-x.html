@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fornite Season X | The Legend Of Chris Wiki</title>
+<meta name="description" content="Fornite Season X is the tenth chapter of The Legend of Chris. So far it is only a title, spelled “Fornite”. It follows chapter-new-jersey, which…">
+<meta http-equiv="Cache-Control" content="no-cache">
+<script>
+(function () {
+  var SITE_VERSION = "9f7252f16a6d";
+  if (!window.fetch) return;
+  fetch("version.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !d.v || d.v === SITE_VERSION) return;
+      var key = "loc.reloaded." + d.v;
+      try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, "1"); } catch (e) {}
+      function go() {
+        var u = new URL(location.href);
+        u.searchParams.set("v", d.v);   // a new URL, so the browser fetches fresh HTML
+        location.replace(u.toString());
+      }
+      var clears = [];
+      if (window.caches && caches.keys) clears.push(caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }));
+      if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) clears.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { var w = r.active || r.waiting || r.installing; return w && /notify-sw\.js/.test(w.scriptURL) ? r.update() : r.unregister(); })); }));
+      Promise.all(clears).catch(function () {}).then(go, go);
+    })
+    .catch(function () {});
+})();
+</script>
+<link rel="icon" href="assets/chill-chris.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Legend Of Chris">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,700;1,400;1,700&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=9f7252f16a6d">
+<link rel="stylesheet" href="assets/phone.css?v=9f7252f16a6d">
+<script>try{var t=localStorage.getItem('loc-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the article</a>
+<header class="toolbar">
+  <div class="toolbar-inner">
+    <div class="traffic" aria-hidden="true"><span></span><span></span><span></span></div>
+    <a class="docname" href="index.html"><img src="assets/chill-chris.png" alt="" width="22" height="24"><span>The Legend Of Chris <b>MASTER FILE</b> <i>— Wiki</i></span></a>
+    <form class="search" action="all-pages.html" role="search" onsubmit="return false">
+      <input id="q" type="search" placeholder="Search the lore…" autocomplete="off" aria-label="Search the wiki">
+      <ul id="results" role="listbox" hidden></ul>
+    </form>
+    <a class="teov-btn" href="epic-of-vinny/index.html" title="The Epic of Vinny Wiki: a spin-off story"><img src="epic-of-vinny/assets/logo.gif" alt="" width="22" height="22"><span>The Epic of Vinny</span></a>
+    <button class="phone-btn" type="button" aria-label="Open the iPhone 3G" title="The iPhone 3G: MySpace and Twitter Bluebird"><svg viewBox="0 0 26 18" aria-hidden="true"><rect x="1" y="1" width="24" height="16" rx="4" fill="currentColor"/><rect x="5" y="3.5" width="14.5" height="11" rx=".8" fill="#5aa9f0"/><circle cx="22.2" cy="9" r="1.3" fill="#888"/><path d="M15 4l-2 3.5 2.5 2-3 4" stroke="#fff" stroke-width=".7" fill="none"/></svg></button>
+    <button class="theme-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+    <button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+</header>
+<div class="desk">
+  
+<nav class="sidebar" aria-label="Wiki navigation">
+  <div class="side-box">
+    <div class="side-head">Navigation</div>
+    <ul>
+      <li><a href="index.html">Main Page</a></li>
+      <li><a href="read.html">Read the MASTER FILE</a></li>
+      <li><a href="timeline.html">The Timeline</a></li>
+      <li><a href="maps.html">Maps</a></li>
+      <li><a href="flythrough.html">The Flythrough</a></li>
+      <li><a href="epic-of-vinny/index.html" class="teov-side">The Epic of Vinny ↗</a></li>
+      <li><a href="playlist.html">The Official Playlist</a></li>
+      <li><a href="smash/smash.html">Super Smash Ballers</a></li>
+      <li><a href="#iphone-3g">The iPhone 3G</a></li>
+      <li><a href="all-pages.html">All pages (A–Z)</a></li>
+      <li><a href="random.html" class="random-link">Random page</a></li>
+    </ul>
+  </div>
+  <div class="side-box">
+    <div class="side-head">Categories</div>
+    <ul><li><a href="category-chapters.html">Chapters</a></li><li><a href="category-characters.html">Characters</a></li><li><a href="category-locations.html">Locations</a></li><li><a href="category-factions.html">Factions & Organizations</a></li><li><a href="category-items.html">Items & Technology</a></li><li><a href="category-events.html">Events</a></li><li><a href="category-concepts.html">Concepts & Lore</a></li></ul>
+  </div>
+  <div class="side-box">
+    <div class="side-head">The Canon</div>
+    <ol class="chap-list"><li><a href="chapter-before-chapter-2.html">Chris Origins</a></li><li><a href="chapter-2.html">Chapter 2</a></li><li><a href="chapter-triangle.html">Chapter Triangle</a></li><li><a href="chapter-the-fourth.html">Chapter the Fourth</a></li><li><a href="dunder-mifflan-chapter.html">Dunder Mifflan</a></li><li><a href="flashback-chapter.html">The Flashback Chapter</a></li><li><a href="chapter-maybe-seventh.html">Chapter the Maybe Seventh</a></li><li><a href="chapter-4-point-1.html">Chapter 4+.1+.1…</a></li><li><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></li><li><a href="fornite-season-x.html" aria-current=page>Fornite Season X</a></li></ol>
+  </div>
+  <img class="side-mascot" src="assets/chill-chris.png" alt="" width="108" height="118">
+</nav>
+  <main id="main" class="sheet">
+    <nav class="stepper" aria-label="Chapters"><a href="chapter-before-chapter-2.html" title="Chris Origins">1</a><a href="chapter-2.html" title="Chapter 2">2</a><a href="chapter-triangle.html" title="Chapter Triangle">3</a><a href="chapter-the-fourth.html" title="Chapter the Fourth">4</a><a href="dunder-mifflan-chapter.html" title="Dunder Mifflan">5</a><a href="flashback-chapter.html" title="The Flashback Chapter">6</a><a href="chapter-maybe-seventh.html" title="Chapter the Maybe Seventh">7</a><a href="chapter-4-point-1.html" title="Chapter 4+.1+.1…">8</a><a href="chapter-new-jersey.html" title="Chapter Number New Jersey">9</a><a href="fornite-season-x.html" title="Fornite Season X" aria-current=page>10</a></nav>
+<div class="chapter-title" aria-label="Fornite Season X"><span>Fornite</span> <span>Season</span> <span>X</span> </div>
+<h1 class="sr-title">Fornite Season X</h1>
+<p class="crumbs"><a class="badge" href="category-chapters.html">Chapters</a> From The Legend Of Chris Wiki · <span class="subtitle">The title is out. The chapter is not.</span></p>
+<aside class="infobox"><div class="ib-title">Fornite Season X</div><figure class="ib-img"><a href="https://en.wikipedia.org/wiki/Video_game" target="_blank" rel="noopener"><img src="assets/img/fornite-season-x-1.jpg?h=43e2cca1" alt="Video game. A stand-in picture: the canon has no picture of this." loading="lazy"></a><figcaption>Video game. A stand-in picture: the canon has no picture of this.<span class="credit">Photo: Shadowgate · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Universum_TV_Multispiel_2006.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><table><tr><th>Printed title</th><td>Fornite Season X</td></tr><tr><th>Chapter order</th><td>10th</td></tr><tr><th>Pages/lines</th><td>Lines 1838-1839</td></tr><tr><th>Previous</th><td><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></td></tr><tr><th>Next</th><td>None (so far)</td></tr><tr><th>Status</th><td>Title only</td></tr><tr><th>Real-world nod</th><td><a href="fortnite.html">Fortnite</a>'s Season X</td></tr></table><div class="ib-cat">Chapters</div></aside>
+<div class="lead"><p><strong>Fornite Season X</strong> is the tenth chapter of <em>The Legend of Chris</em>. So far it is only a title, spelled “Fornite”. It follows <a href="chapter-new-jersey.html">Chapter Number New Jersey</a>, which ends as the gang jumps into <a href="the-dark-fountain.html">a dark fountain</a> and arrives in <a href="the-darkworld.html">the darkworld</a>.</p></div>
+<nav class="toc" aria-label="Contents"><div class="toc-head">Contents</div><ol><li><a href="#the-title">The title</a></li><li><a href="#what-is-set-up">What is set up</a></li><li><a href="#fan-theories">Fan theories</a></li></ol></nav>
+<section><h2 id="the-title">The title</h2><p>The heading is “Fornite Season X”, with no body text. The spelling keeps the author's habit of leaving a letter out of Fortnite (“fornite”, “forntie”), and the Wiki follows the book. In the real game, Season X was the tenth season of Chapter 1.</p></section>
+<section><h2 id="what-is-set-up">What is set up</h2><ul><li>The gang is in <a href="the-darkworld.html">the darkworld</a> to look for the <a href="myspace.html">MySpace</a> server rack (<a href="server-rack-search.html">The Server Rack Search</a>). Of the <a href="the-prophecy.html">Prophecy</a>'s apps, <a href="snapchat-ghost-protocol.html">Snapchat</a> is in hand, Facebook is located, and MySpace, Twitter, Apple Podcasts and Settings are not.</li><li><a href="fortnite.html">Fortnite</a> has been all over this chapter: a “victory royal in Fortnite season 2”, <a href="pirate-token.html">a pirate token</a>, the Orange Justice.</li><li><a href="hank-hill.html">Hank</a>, <a href="fs-martin-genius.html">Martin</a>, <a href="kanye-west.html">Kanye</a>, <a href="steve-jobs.html">Steve</a> and <a href="chatgpt.html">ChatGPT</a> are aboard. <a href="plankton.html">Plankton</a> and <a href="ioannus-paranukus.html">Ioannus</a> are not mentioned in the final stretch.</li></ul></section>
+<section><h2 id="fan-theories">Fan theories</h2><p><em>Fan theory:</em> the gang's trip into the Darkworld turns out to be a Fortnite season. <em>Fan theory:</em> the title is a joke and the chapter is not about Fortnite. The book gives no evidence for either.</p></section>
+<p class="read-chapter"><a href="read.html#fornite-season-x">Read this chapter in the MASTER FILE →</a> · <a href="timeline.html?order=told#ch-fornite-season-x">See it on the Timeline →</a></p>
+<div class="chapnav"><a href="chapter-new-jersey.html">← Chapter Number New Jersey</a><span></span></div>
+<section class="meta"><h2 id="see-also">See also</h2><div class="cards small"><a class="card" href="chapter-new-jersey.html"><img class="card-img" src="assets/img/t/chapter-new-jersey-1.jpg?h=67521284" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Chapter Number New Jersey</b><span class="card-sub">An ambush, a smiting, five nights at Freddy&#x27;s, and a jump into the Darkworld.</span></span></a><a class="card" href="the-darkworld.html"><img class="card-img" src="assets/img/t/the-darkworld-1.jpg?h=b9b30d5b" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>The Darkworld</b><span class="card-sub">The dark world.</span></span></a><a class="card" href="fortnite.html"><img class="card-img" src="assets/img/t/fortnite-1.jpg?h=fa080e3a" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Fortnite</b><span class="card-sub">Fortnite shows up across the canon more than almost any other video game except Call of Duty.…</span></span></a><a class="card" href="the-prophecy.html"><img class="card-img" src="assets/img/t/the-prophecy-1.jpg?h=02622f58" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>The Prophecy</b><span class="card-sub">Six apps, one contract, one court, still you.</span></span></a><a class="card" href="myspace.html"><img class="card-img" src="assets/img/t/myspace-1.jpg?h=9980096e" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>MySpace</b><span class="card-sub">Ancient platform. Relic. Battlefield of beef.</span></span></a></div></section>
+<details class="meta backlinks"><summary>What links here (4)</summary><ul class="chips"><li><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></li><li><a href="entering-the-darkworld.html">Entering the Darkworld</a></li><li><a href="fortnite.html">Fortnite</a></li><li><a href="the-darkworld.html">The Darkworld</a></li></ul></details>
+<div class="catbar">Category: <a href="category-chapters.html">Chapters</a></div>
+    <footer class="sheet-foot">
+      <span>The Legend Of Chris Wiki — a fan wiki. Lore is canon. Spelling is canon. Nothing is canon.</span>
+      <span class="pgnum" aria-hidden="true">38</span>
+    </footer>
+  </main>
+</div>
+<script src="assets/search-index.js?v=9f7252f16a6d"></script>
+<script src="assets/wiki.js?v=9f7252f16a6d"></script>
+<script src="assets/phone.js?v=9f7252f16a6d"></script>
+</body>
+</html>
