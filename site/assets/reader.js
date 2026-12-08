@@ -1,6 +1,6 @@
 // The reading page: shows the built-in original text, then swaps in whatever the
 // author last published (and keeps it live if they publish again while you read).
-import { CONFIGURED, firebase, sanitize, chapters, when } from "./book.js?v=56f6247cbd75";
+import { CONFIGURED, firebase, sanitize, chapters, when } from "./book.js?v=c18242402844";
 
 const book = document.getElementById("book");
 const toc = document.getElementById("book-toc");

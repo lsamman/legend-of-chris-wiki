@@ -5728,14 +5728,8 @@
  ],
  "flowery": [
   {
-   "src": "flowery-1.jpg",
-   "caption": "Bellis perennis. A stand-in picture: the canon has no picture of this.",
-   "artist": "Stefan.lefnaer",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Bellis_perennis_sl1.jpg",
-   "wiki": "https://en.wikipedia.org/wiki/Bellis_perennis",
-   "site": "Wikimedia Commons",
-   "standin": true
+   "src": "flowery-1.png",
+   "caption": "Flowery, in his black cape."
   }
  ],
  "flowery-cafe": [
