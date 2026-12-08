@@ -1,12 +1,12 @@
 // "Notify me of new chapters" on the reading page. Readers who turn it on get a push
 // notification when the author publishes a new chapter (sent by .github/workflows/notify.yml).
-import { CONFIGURED, firebase, messaging } from "./book.js?v=0a3745763ad4";
-import { vapidKey } from "./firebase-config.js?v=0a3745763ad4";
+import { CONFIGURED, firebase, messaging } from "./book.js?v=adbd00e409cb";
+import { vapidKey } from "./firebase-config.js?v=adbd00e409cb";
 
 const btn = document.getElementById("notify-btn");
 const msg = document.getElementById("notify-msg");
 const KEY = "loc.notify.token";
-const WORKER = "notify-sw.js?v=0a3745763ad4";
+const WORKER = "notify-sw.js?v=adbd00e409cb";
 
 const stored = () => { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
 const remember = t => { try { t ? localStorage.setItem(KEY, t) : localStorage.removeItem(KEY); } catch (e) {} };
