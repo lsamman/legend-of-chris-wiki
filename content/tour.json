@@ -12,6 +12,8 @@
     "dunder-mifflin":               { "kind": "galaxy",   "parent": "multiverse" },
     "shadow-realm":                 { "kind": "universe", "parent": "multiverse" },
     "the-darkworld":                { "kind": "universe", "parent": "multiverse" },
+    "cyber-city":                   { "kind": "region",   "parent": "the-darkworld" },
+    "flowery-cafe":                 { "kind": "poi",      "parent": "cyber-city", "inside": true },
     "ai-shadow-realm":              { "kind": "universe", "parent": "multiverse" },
 
     "earth-new-jersey":             { "kind": "planet",   "parent": "new-jersey-system" },
@@ -71,7 +73,6 @@
     "stairway-to-heaven":           { "kind": "poi",      "parent": "the-67-casino", "inside": true },
     "the-vault":                    { "kind": "poi",      "parent": "the-67-casino", "inside": true },
 
-    "cyber-city":                   { "kind": "region",   "parent": "turbografx-16-sector" },
     "the-border":                   { "kind": "poi",      "parent": "turbografx-16-sector" },
 
     "claudes-castle":               { "kind": "poi",      "parent": "ai-shadow-realm", "inside": true },
@@ -187,6 +188,12 @@
     "layer-14":                  "layer-14",
     "empty-room":                "the-empty-room",
     "entering-the-darkworld":    "the-darkworld",
+    "fornite-season-x":          "cyber-city",
+    "jupiter-memorial":          "cyber-city",
+    "flowery-cafe":              "flowery-cafe",
+    "spamton-off-day":           "flowery-cafe",
+    "dracula-story":             "flowery-cafe",
+    "gooner-street":             "flowery-cafe",
 
     "teov-ton-conquest":         "kanye-system",
     "teov-ai-banished":          "little-saint-james-sea",
