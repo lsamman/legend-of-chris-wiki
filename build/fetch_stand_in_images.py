@@ -113,7 +113,6 @@ PICKS = {
     "flowery": ["Bellis perennis", "Flower"], "jupiter-2011-incident": ["Jupiter"],
     "arasaka-tower": ["Skyscraper", C("skyscraper night neon")], "bit-kromer": ["Cryptocurrency", "Coin", C("gold coins pile")], "iglasses": ["Smartglasses", "Glasses"],
     "darkners": ["Silhouette"], "arrival-in-cyber-city": ["Neon lighting", "Neon sign"], "flowerys-mayoralty": ["Ballot box", "Election", C("ballot box voting")], "me-or-the-cheese": ["Cheese"],
-    "this-shit-aint-nothing-to-me-man": ["Shrug"],
 }
 
 # second choices, tried when the first pick has no usable Commons photo (an SVG diagram, say, or a non-free lead image)
