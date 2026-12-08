@@ -1,6 +1,6 @@
 // Shared by the reading page (reader.js) and the writing room (editor.js):
 // Firebase loading, a small HTML sanitizer, and chapter headings + contents.
-import { firebaseConfig } from "./firebase-config.js?v=d505ae060cb5";
+import { firebaseConfig } from "./firebase-config.js?v=98b7fa257787";
 
 const SDK = "https://www.gstatic.com/firebasejs/12.19.0";
 
