@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Me or the Cheese | The Legend Of Chris Wiki</title>
+<meta name="description" content="Me or the Cheese is the end of the marriage of Flowery and Dracula Flow, as Dracula tells it to the gang in Flowery Cafe. He sits down next to FS…">
+<meta http-equiv="Cache-Control" content="no-cache">
+<script>
+(function () {
+  var SITE_VERSION = "259fd19d6c1c";
+  if (!window.fetch) return;
+  fetch("version.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !d.v || d.v === SITE_VERSION) return;
+      var key = "loc.reloaded." + d.v;
+      try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, "1"); } catch (e) {}
+      function go() {
+        var u = new URL(location.href);
+        u.searchParams.set("v", d.v);   // a new URL, so the browser fetches fresh HTML
+        location.replace(u.toString());
+      }
+      var clears = [];
+      if (window.caches && caches.keys) clears.push(caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }));
+      if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) clears.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { var w = r.active || r.waiting || r.installing; return w && /notify-sw\.js/.test(w.scriptURL) ? r.update() : r.unregister(); })); }));
+      Promise.all(clears).catch(function () {}).then(go, go);
+    })
+    .catch(function () {});
+})();
+</script>
+<link rel="icon" href="assets/chill-chris.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Legend Of Chris">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,700;1,400;1,700&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=259fd19d6c1c">
+<link rel="stylesheet" href="assets/phone.css?v=259fd19d6c1c">
+<script>try{var t=localStorage.getItem('loc-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the article</a>
+<header class="toolbar">
+  <div class="toolbar-inner">
+    <div class="traffic" aria-hidden="true"><span></span><span></span><span></span></div>
+    <a class="docname" href="index.html"><img src="assets/chill-chris.png" alt="" width="22" height="24"><span>The Legend Of Chris <b>MASTER FILE</b> <i>— Wiki</i></span></a>
+    <form class="search" action="all-pages.html" role="search" onsubmit="return false">
+      <input id="q" type="search" placeholder="Search the lore…" autocomplete="off" aria-label="Search the wiki">
+      <ul id="results" role="listbox" hidden></ul>
+    </form>
+    <a class="teov-btn" href="epic-of-vinny/index.html" title="The Epic of Vinny Wiki: a spin-off story"><img src="epic-of-vinny/assets/logo.gif" alt="" width="22" height="22"><span>The Epic of Vinny</span></a>
+    <button class="phone-btn" type="button" aria-label="Open the iPhone 3G" title="The iPhone 3G: MySpace and Twitter Bluebird"><svg viewBox="0 0 26 18" aria-hidden="true"><rect x="1" y="1" width="24" height="16" rx="4" fill="currentColor"/><rect x="5" y="3.5" width="14.5" height="11" rx=".8" fill="#5aa9f0"/><circle cx="22.2" cy="9" r="1.3" fill="#888"/><path d="M15 4l-2 3.5 2.5 2-3 4" stroke="#fff" stroke-width=".7" fill="none"/></svg></button>
+    <button class="theme-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+    <button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+</header>
+<div class="desk">
+  
+<nav class="sidebar" aria-label="Wiki navigation">
+  <div class="side-box">
+    <div class="side-head">Navigation</div>
+    <ul>
+      <li><a href="index.html">Main Page</a></li>
+      <li><a href="read.html">Read the MASTER FILE</a></li>
+      <li><a href="timeline.html">The Timeline</a></li>
+      <li><a href="maps.html">Maps</a></li>
+      <li><a href="flythrough.html">The Flythrough</a></li>
+      <li><a href="epic-of-vinny/index.html" class="teov-side">The Epic of Vinny ↗</a></li>
+      <li><a href="playlist.html">The Official Playlist</a></li>
+      <li><a href="smash/smash.html">Super Smash Ballers</a></li>
+      <li><a href="#iphone-3g">The iPhone 3G</a></li>
+      <li><a href="all-pages.html">All pages (A–Z)</a></li>
+      <li><a href="random.html" class="random-link">Random page</a></li>
+    </ul>
+  </div>
+  <div class="side-box">
+    <div class="side-head">Categories</div>
+    <ul><li><a href="category-chapters.html">Chapters</a></li><li><a href="category-characters.html">Characters</a></li><li><a href="category-locations.html">Locations</a></li><li><a href="category-factions.html">Factions & Organizations</a></li><li><a href="category-items.html">Items & Technology</a></li><li><a href="category-events.html" aria-current=page>Events</a></li><li><a href="category-concepts.html">Concepts & Lore</a></li></ul>
+  </div>
+  <div class="side-box">
+    <div class="side-head">The Canon</div>
+    <ol class="chap-list"><li><a href="chapter-before-chapter-2.html">Chris Origins</a></li><li><a href="chapter-2.html">Chapter 2</a></li><li><a href="chapter-triangle.html">Chapter Triangle</a></li><li><a href="chapter-the-fourth.html">Chapter the Fourth</a></li><li><a href="dunder-mifflan-chapter.html">Dunder Mifflan</a></li><li><a href="flashback-chapter.html">The Flashback Chapter</a></li><li><a href="chapter-maybe-seventh.html">Chapter the Maybe Seventh</a></li><li><a href="chapter-4-point-1.html">Chapter 4+.1+.1…</a></li><li><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></li><li><a href="fornite-season-x.html">Fornite Season X</a></li></ol>
+  </div>
+  <img class="side-mascot" src="assets/chill-chris.png" alt="" width="108" height="118">
+</nav>
+  <main id="main" class="sheet">
+    <h1 class="title">Me or the Cheese</h1>
+<p class="crumbs"><a class="badge" href="category-events.html">Events</a> From The Legend Of Chris Wiki · <span class="subtitle">I got so much cheese in my pocket, flowery thought I was a calzone.</span></p>
+<aside class="infobox"><div class="ib-title">Me or the Cheese</div><figure class="ib-img"><a href="https://en.wikipedia.org/wiki/Cheese" target="_blank" rel="noopener"><img src="assets/img/me-or-the-cheese-1.jpg?h=16674317" alt="Cheese. A stand-in picture: the canon has no picture of this." loading="lazy"></a><figcaption>Cheese. A stand-in picture: the canon has no picture of this.<span class="credit">Photo: Tim Reckmann · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><table><tr><th>When</th><td>About 69 weeks before <a href="fornite-season-x.html">Fornite Season X</a></td></tr><tr><th>Who</th><td><a href="dracula-flow.html">Dracula Flow</a>, <a href="flowery.html">Flowery</a></td></tr><tr><th>Ultimatum</th><td>“Me or the Cheese Dracula!”</td></tr><tr><th>Choice</th><td>The cheese</td></tr><tr><th>Aftermath</th><td>Dracula wakes up in Geneva (dark world variant)</td></tr><tr><th>Told by</th><td>Dracula Flow, at <a href="flowery-cafe.html">Flowery Cafe</a></td></tr></table><div class="ib-cat">Events</div></aside>
+<figure class="epigraph"><blockquote>“Then suddenly, I woke up in Geneva (dark world variant), I thought to myself Aw man, I did it again, didn't I.”</blockquote><figcaption>— Dracula Flow, <a href="fornite-season-x.html">Fornite Season X</a></figcaption></figure>
+<div class="lead"><p><strong>Me or the Cheese</strong> is the end of the marriage of <a href="flowery.html">Flowery</a> and <a href="dracula-flow.html">Dracula Flow</a>, as Dracula tells it to the gang in <a href="flowery-cafe.html">Flowery Cafe</a>. He sits down next to <a href="fs-martin-genius.html">FS Martin Genius</a>, says he does not care, and tells it anyway.</p></div>
+<nav class="toc" aria-label="Contents"><div class="toc-head">Contents</div><ol><li><a href="#build-up">Build-up</a></li><li><a href="#the-argument">The argument</a></li><li><a href="#aftermath">Aftermath</a></li><li><a href="#notes">Notes</a></li></ol></nav>
+<section><h2 id="build-up">Build-up</h2><p>Dracula begins with his credentials (“I was flipping bricks for Mansa Musa before y'all even became a type one civilization”) and moves on to a day that started with a stranger and his Amazon package and ended with a street fight against his “opps”. He tells it in violent and wildly exaggerated detail, which the Wiki will not repeat, including a claim that he ate one of them (“There are consequences to your crimes against Dracula!”).</p>
+<p>His defence: his Audemars Piguet is “worth the GDP of Yemen.. I couldn't let them touch me! If this watch breaks. The foreign exchange market will take a twenty-eight percent hit!” He says this to <a href="kanye-west.html">Kanye West</a>, with a tear in his eye.</p></section>
+<section><h2 id="the-argument">The argument</h2><p>Flowery “had been watching the entire thing on flock cameras”:</p>
+<blockquote>“Dracula they could've lived! They had Juh-Obamacare”</blockquote>
+<p>Dracula: “Honestly what the fuck is Obamacare?! Hey Obama I don't care about shit!” He took the money out of his pockets and screamed “AAHH I'm getting too much money! This shit ain't nothing to me man!”</p>
+<p>Flowery: “Dracula I can't tolerate your hood life obama ass crip walking lifestyle any longer! Me or the Cheese Dracula!”</p>
+<blockquote>“I thought for a second and then I was like, I got so much cheese in my pocket, flowery thought I was a fucking calzone!”</blockquote></section>
+<section><h2 id="aftermath">Aftermath</h2><p>“Then suddenly, I woke up in Geneva (dark world variant)”. “Well thats where everything stands right now, its been 69 weeks”. Dracula says he “ain't sayin shit” and that it's fine: “Zaza got me feeling like everything gonna be alright.”</p>
+<p><a href="spamton.html">Spamton</a>: “Y-Y-YEAH [that is pretty much it] TERRIBLE JUST [terrible]”. <a href="steve-jobs.html">Steve</a>: “Interesting”.</p></section>
+<section><h2 id="notes">Notes</h2><ul><li>“Cheese” is slang for money, which is the joke. Flowery meant the money.</li><li>Geneva (dark world variant) is the first dark-world variant of a real place in the canon. How Dracula got from Geneva back to <a href="cyber-city.html">Cyber City</a> is not said.</li><li><a href="barack-obama.html">Obama</a> does not appear; only his healthcare law does.</li><li>Spamton places the divorce in Flowery's first term as mayor (<a href="flowerys-mayoralty.html">Flowery's Mayoralty</a>).</li></ul></section>
+<p class="read-chapter">On the Timeline: <a href="timeline.html#ev-me-or-the-cheese">Me or the Cheese</a> →</p>
+<section class="meta"><h2 id="appearances">Appearances</h2><ul class="apps"><li><a href="fornite-season-x.html">Fornite Season X</a></li></ul></section>
+<section class="meta"><h2 id="see-also">See also</h2><div class="cards small"><a class="card" href="dracula-flow.html"><img class="card-img" src="assets/img/t/dracula-flow-1.jpg?h=0e5ea658" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Dracula Flow</b><span class="card-sub">Twelve million years old. Waiter. Does not give a shit (he says).</span></span></a><a class="card" href="flowery.html"><img class="card-img" src="assets/img/t/flowery-1.jpg?h=1900cddc" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Flowery</b><span class="card-sub">Mayor of Cyber City. Kirked from the grave. Owner of an attic.</span></span></a><a class="card" href="flowerys-mayoralty.html"><img class="card-img" src="assets/img/t/flowerys-mayoralty-1.jpg?h=b4c2fc7c" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Flowery&#x27;s Mayoralty</b><span class="card-sub">Split mid office. Bill Clinton stuff.</span></span></a><a class="card" href="this-shit-aint-nothing-to-me-man.html"><img class="card-img" src="assets/img/t/this-shit-aint-nothing-to-me-man-1.jpg?h=e4337367" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>This Shit Ain&#x27;t Nothing to Me Man</b><span class="card-sub">It is, though.</span></span></a><a class="card" href="flowery-cafe.html"><img class="card-img" src="assets/img/t/flowery-cafe-1.jpg?h=e687cf50" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Flowery Cafe</b><span class="card-sub">Hi and welcome to Flowery Cafe, This Shit aint nothing to me man.</span></span></a></div></section>
+<details class="meta backlinks"><summary>What links here (8)</summary><ul class="chips"><li><a href="barack-obama.html">Barack Obama</a></li><li><a href="dracula-flow.html">Dracula Flow</a></li><li><a href="flowery.html">Flowery</a></li><li><a href="flowery-cafe.html">Flowery Cafe</a></li><li><a href="flowerys-mayoralty.html">Flowery&#x27;s Mayoralty</a></li><li><a href="fornite-season-x.html">Fornite Season X</a></li><li><a href="kanye-west.html">Kanye West</a></li><li><a href="this-shit-aint-nothing-to-me-man.html">This Shit Ain&#x27;t Nothing to Me Man</a></li></ul></details>
+<div class="catbar">Category: <a href="category-events.html">Events</a></div>
+    <footer class="sheet-foot">
+      <span>The Legend Of Chris Wiki — a fan wiki. Lore is canon. Spelling is canon. Nothing is canon.</span>
+      <span class="pgnum" aria-hidden="true">7</span>
+    </footer>
+  </main>
+</div>
+<script src="assets/search-index.js?v=259fd19d6c1c"></script>
+<script src="assets/wiki.js?v=259fd19d6c1c"></script>
+<script src="assets/phone.js?v=259fd19d6c1c"></script>
+</body>
+</html>

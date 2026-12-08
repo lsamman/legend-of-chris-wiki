@@ -5730,5 +5730,149 @@
    "site": "Wikimedia Commons",
    "standin": true
   }
+ ],
+ "dracula-flow": [
+  {
+   "src": "dracula-flow-1.jpg",
+   "caption": "Dracula Flow, in sunglasses and fingerless gloves, on the phone."
+  }
+ ],
+ "flowery": [
+  {
+   "src": "flowery-1.jpg",
+   "caption": "Bellis perennis. A stand-in picture: the canon has no picture of this.",
+   "artist": "Stefan.lefnaer",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bellis_perennis_sl1.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Bellis_perennis",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "flowery-cafe": [
+  {
+   "src": "flowery-cafe-1.png",
+   "caption": "Inside Flowery Cafe (a screenshot from Deltarune)."
+  }
+ ],
+ "jupiter-2011-incident": [
+  {
+   "src": "jupiter-2011-incident-1.jpg",
+   "caption": "Jupiter. A stand-in picture: the canon has no picture of this.",
+   "artist": "NASA/STSCI (S.T.A.R.S)",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png",
+   "wiki": "https://en.wikipedia.org/wiki/Jupiter",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "444-gooner-street": [
+  {
+   "src": "444-gooner-street-1.jpg",
+   "caption": "Attic. A stand-in picture: the canon has no picture of this.",
+   "artist": "Ben Husmann from Chicago, USA",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Attic_bedroom.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Attic",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "iglasses": [
+  {
+   "src": "iglasses-1.jpg",
+   "caption": "Smartglasses. A stand-in picture: the canon has no picture of this.",
+   "artist": "Loïc Le Meur",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Google_Glass_wearer.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Smartglasses",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "darkners": [
+  {
+   "src": "darkners-1.jpg",
+   "caption": "Silhouette. A stand-in picture: the canon has no picture of this.",
+   "artist": "Unknown",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:WALDST3.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Silhouette",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "arrival-in-cyber-city": [
+  {
+   "src": "arrival-in-cyber-city-1.jpg",
+   "caption": "Neon lighting. A stand-in picture: the canon has no picture of this.",
+   "artist": "Amin",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Neon_lights_art_installation.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Neon_lighting",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "me-or-the-cheese": [
+  {
+   "src": "me-or-the-cheese-1.jpg",
+   "caption": "Cheese. A stand-in picture: the canon has no picture of this.",
+   "artist": "Tim Reckmann",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Cheese",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "this-shit-aint-nothing-to-me-man": [
+  {
+   "src": "this-shit-aint-nothing-to-me-man-1.jpg",
+   "caption": "Shrug. A stand-in picture: the canon has no picture of this.",
+   "artist": "User:Dazzledog",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Shrug.jpg",
+   "wiki": "https://en.wikipedia.org/wiki/Shrug",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "arasaka-tower": [
+  {
+   "src": "arasaka-tower-1.jpg",
+   "caption": "Neon Skyscrapers at Night. A stand-in picture: the canon has no picture of this.",
+   "artist": "Shotstash",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Neon_Skyscrapers_at_Night.jpg",
+   "wiki": "https://commons.wikimedia.org/wiki/File:Neon_Skyscrapers_at_Night.jpg",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "bit-kromer": [
+  {
+   "src": "bit-kromer-1.jpg",
+   "caption": "Coin. A stand-in picture: the canon has no picture of this.",
+   "artist": "Michael Sander",
+   "license": "GFDL",
+   "source": "https://commons.wikimedia.org/wiki/File:Kiloware.JPG",
+   "wiki": "https://en.wikipedia.org/wiki/Coin",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
+ ],
+ "flowerys-mayoralty": [
+  {
+   "src": "flowerys-mayoralty-1.jpg",
+   "caption": "Election. A stand-in picture: the canon has no picture of this.",
+   "artist": "Rama",
+   "license": "CeCILL",
+   "source": "https://commons.wikimedia.org/wiki/File:Election_MG_3455.JPG",
+   "wiki": "https://en.wikipedia.org/wiki/Election",
+   "site": "Wikimedia Commons",
+   "standin": true
+  }
  ]
 }

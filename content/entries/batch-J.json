@@ -397,7 +397,7 @@
    },
    {
     "heading": "Next",
-    "body": "Steve orders Siri to navigate to [[apple-headquarters-2|Apple Headquarters 2]], Cupertino, layer 7, to prepare for the trip into the Darkworld."
+    "body": "Steve orders Siri to navigate to [[apple-headquarters-2|Apple Headquarters 2]], Cupertino, layer 7, to prepare for the trip into the Darkworld. In [[fornite-season-x]], Siri gets a second search (“locate Flowery Asgore Deltarune”), but the address comes first from [[dracula-flow|Dracula Flow]]: [[444-gooner-street|444 Gooner Street]], in Little Castle Town."
    },
    {
     "heading": "Notes",
@@ -414,7 +414,9 @@
    "the-darkworld",
    "kris-and-susie",
    "apple-headquarters-2",
-   "the-prophecy"
+   "the-prophecy",
+   "444-gooner-street",
+   "flowery"
   ]
  },
  {
@@ -437,7 +439,7 @@
    },
    {
     "heading": "After",
-    "body": "The text breaks off there. The next thing in the MASTER FILE is the heading of [[fornite-season-x]]."
+    "body": "The chapter ends there. [[fornite-season-x]] picks up in mid-fall: “they fell for what felt like 17 seconds, their clothes changed, and suddenly they landed in a pillar of light”, outside [[cyber-city|Cyber City]]. See [[arrival-in-cyber-city]]."
    }
   ],
   "appearances": [
@@ -449,7 +451,8 @@
    "iknife",
    "the-empty-room",
    "fornite-season-x",
-   "server-rack-search"
+   "server-rack-search",
+   "arrival-in-cyber-city"
   ]
  },
  {
@@ -1427,26 +1430,36 @@
   "infobox": {
    "Origin": "*Deltarune*",
    "Reached by": "[[the-dark-fountain|The dark fountain]]",
-   "Contains": "[[flowery|Flowery's]] house (and its attic)",
+   "Contains": "[[cyber-city|Cyber City]]; Little Castle Town ([[444-gooner-street|444 Gooner Street]], [[flowery|Flowery]]'s house); Geneva (dark world variant)",
    "Seen from": "[[entering-the-darkworld|The end of the chapter]]",
-   "First appearance": "[[chapter-new-jersey]]"
+   "First appearance": "[[chapter-new-jersey]]",
+   "People": "[[darkners|Darkners]]",
+   "Opposite": "The light world"
   },
   "lead": "**The Darkworld** is the final destination of [[chapter-new-jersey]]. [[steve-jobs|Steve]] says it “doesn't seem to follow” the rules of [[the-empty-room|the empty room]], and the 4chan post places [[myspace|MySpace]]'s server in the attic of [[flowery|Flowery's]] house there.",
   "sections": [
    {
+    "heading": "What is in it",
+    "body": "The fall through [[the-dark-fountain|the dark fountain]] takes “what felt like 17 seconds”. The gang's clothes change on the way, and they land in a pillar of light ([[arrival-in-cyber-city]]).\n\n- **[[cyber-city|Cyber City]]**, a neon city that Steve says Apple used for its phone reveals. Mayor: [[flowery|Flowery]].\n- **Little Castle Town**, where [[444-gooner-street|444 Gooner Street]], “the mayors house”, is.\n- **Geneva (dark world variant)**, where [[dracula-flow|Dracula Flow]] woke up after his breakup.\n\nIts people are [[darkners|Darkners]]. The world outside is “the light world”, where, according to the memorial to [[jupiter-2011-incident|the Jupiter 2011 Incident]], the feds cover things up."
+   },
+   {
     "heading": "Notes",
-    "body": "- “The darkworld” is spelled as one word, as in [[darkworld-state-university]].\n- The gang arrives on the last line of the chapter. What is in it is left for [[fornite-season-x]]."
+    "body": "- “The darkworld” is spelled as one word, as in [[darkworld-state-university]]. In [[fornite-season-x]] Spamton writes “THE DARK WORLD” as two.\n- [[chapter-new-jersey]] ends with the gang's arrival. [[fornite-season-x]] shows what is inside."
    }
   ],
   "appearances": [
-   "chapter-new-jersey"
+   "chapter-new-jersey",
+   "fornite-season-x"
   ],
   "related": [
    "the-dark-fountain",
    "entering-the-darkworld",
    "kris-and-susie",
    "server-rack-search",
-   "myspace"
+   "myspace",
+   "cyber-city",
+   "darkners",
+   "flowery"
   ]
  },
  {
@@ -1465,15 +1478,22 @@
    {
     "heading": "Use",
     "body": "The gang jumps in and is in [[the-darkworld|the darkworld]]. Like [[meme-portal|the Meme Portal]] at Club Shadowban, it is a way in with no stated way out."
+   },
+   {
+    "heading": "Where it leads",
+    "body": "In [[fornite-season-x]] the fall takes “what felt like 17 seconds”. On the way the gang's clothes change, and they land in a pillar of light in front of [[cyber-city|Cyber City]], which is where Steve hoped they would end up ([[arrival-in-cyber-city]])."
    }
   ],
   "appearances": [
-   "chapter-new-jersey"
+   "chapter-new-jersey",
+   "fornite-season-x"
   ],
   "related": [
    "the-darkworld",
    "iknife",
-   "entering-the-darkworld"
+   "entering-the-darkworld",
+   "arrival-in-cyber-city",
+   "cyber-city"
   ]
  },
  {
@@ -1536,29 +1556,44 @@
   "slug": "fornite-season-x",
   "title": "Fornite Season X",
   "category": "chapters",
-  "subtitle": "The title is out. The chapter is not.",
+  "subtitle": "Cyber City, a café, a waiter named Dracula, and an address.",
   "infobox": {
    "Printed title": "Fornite Season X",
    "Chapter order": "10th",
-   "Pages/lines": "Lines 1838-1839",
+   "Pages/lines": "Lines 1838-1960 (so far)",
+   "Status": "In progress (text published 8 December 2026)",
+   "Storylines": "The hunt for [[myspace|MySpace v1.3.3]]",
+   "Setting": "[[the-darkworld|The Darkworld]]: [[cyber-city|Cyber City]] and [[flowery-cafe|Flowery Cafe]]",
    "Previous": "[[chapter-new-jersey]]",
    "Next": "None (so far)",
-   "Status": "Title only",
+   "Debuts": "[[dracula-flow|Dracula Flow]], [[darkners|Darkners]], [[bit-kromer|Bit-Kromer]], [[iglasses|the iGlasses]]; [[flowery|Flowery]] and [[roaring-knight|the Roaring Knight]] by name",
    "Real-world nod": "[[fortnite|Fortnite]]'s Season X"
   },
-  "lead": "**Fornite Season X** is the tenth chapter of *The Legend of Chris*. So far it is only a title, spelled “Fornite”. It follows [[chapter-new-jersey]], which ends as the gang jumps into [[the-dark-fountain|a dark fountain]] and arrives in [[the-darkworld|the darkworld]].",
+  "lead": "**Fornite Season X** is the tenth chapter of *The Legend of Chris*. It picks up where [[chapter-new-jersey]] left off, in mid-fall through [[the-dark-fountain|the dark fountain]], and lands [[steve-jobs|Steve Jobs]], [[kanye-west|Kanye West]], [[chatgpt|ChatGPT]] and [[fs-martin-genius|FS Martin Genius]] in [[cyber-city|Cyber City]], in [[the-darkworld|the Darkworld]]. They are there for the [[myspace|MySpace v1.3.3]] server rack, which a 4chan post placed in the attic of [[flowery|Flowery]]'s house.\n\nThe published part of the chapter takes place almost entirely in one booth of [[flowery-cafe|Flowery Cafe]]. By the end of it the gang has Flowery's address, a guide in [[spamton|Spamton]], and more information about Flowery's divorce than anyone asked for.",
   "sections": [
    {
     "heading": "The title",
-    "body": "The heading is “Fornite Season X”, with no body text. The spelling keeps the author's habit of leaving a letter out of Fortnite (“fornite”, “forntie”), and the Wiki follows the book. In the real game, Season X was the tenth season of Chapter 1."
+    "body": "The heading is “Fornite Season X”. The spelling keeps the author's habit of leaving a letter out of Fortnite (“fornite”, “forntie”), and the Wiki follows the book. In the real game, Season X was the tenth season of Chapter 1.\n\nThe title is more pointed than it looked: in the chapter's first scene Steve says “Fornite ended”. See [[fortnite]]."
    },
    {
-    "heading": "What is set up",
-    "body": "- The gang is in [[the-darkworld|the darkworld]] to look for the [[myspace|MySpace]] server rack ([[server-rack-search]]). Of the [[the-prophecy|Prophecy]]'s apps, [[snapchat-ghost-protocol|Snapchat]] is in hand, Facebook is located, and MySpace, Twitter, Apple Podcasts and Settings are not.\n- [[fortnite|Fortnite]] has been all over this chapter: a “victory royal in Fortnite season 2”, [[pirate-token|a pirate token]], the Orange Justice.\n- [[hank-hill|Hank]], [[fs-martin-genius|Martin]], [[kanye-west|Kanye]], [[steve-jobs|Steve]] and [[chatgpt|ChatGPT]] are aboard. [[plankton|Plankton]] and [[ioannus-paranukus|Ioannus]] are not mentioned in the final stretch."
+    "heading": "Synopsis",
+    "body": "### Cyber City\nThe gang falls “for what felt like 17 seconds”, their clothes change, and they land in a pillar of light outside a neon city. Steve: “Perfect, exactly where I hoped we'd end up, Cyber City.” Ads for [[bit-kromer|Bit-Kromer]] and GTA 6 fill the skyline. Steve says Apple “usually” revealed new phones here, but he has not been back in years, “Since Fornite ended”. They walk through puddles of [[mountain-dew|Mountain Dew Baja Blast]] to the city center, where a statue is a memorial to [[jupiter-2011-incident|the Jupiter 2011 Incident]], built by [[darkners|Darkners]] after “the feds covered it up in the light world”. Steve taps his [[iglasses|iGlasses]] and asks [[siri|Siri]] to locate “Flowery Asgore Deltarune” ([[arrival-in-cyber-city]]).\n\n### Flowery Cafe\nWhile Siri searches, the gang goes to [[flowery-cafe|Flowery Cafe]]. The waiter greets them with “[[this-shit-aint-nothing-to-me-man|This Shit aint nothing to me man]]”. Kanye orders an OrangeJuice, Steve a GreenTea, Martin a Flavigne and ChatGPT a Karma Burger. Steve notices a tattoo of seven petals and asks about Flowery. The waiter is [[dracula-flow|Dracula Flow Deltarune]], who doesn't “mess with those Flower Scumbags” and is, it turns out, Flowery's ex.\n\n### Spamton\nSteve notes that Flowery “seems to have made a statement for himself since I was gone”. “YOU CAN [say] THAT AGAIN”: it is [[spamton|Spamton]] (“SPAWMTON?!” says Kanye), who spends his off days in Cyber City. At Martin's request he explains [[flowerys-mayoralty|Flowery's Mayoralty]]: brought back “FROM THE [grave]” by [[roaring-knight|the Roaring Knight]], elected by a landslide on zero taxes for Bit-Kromer sales, divorced in office, re-elected “[ b a r e l y]”, now living in a [cyber mansion] on top of [[arasaka-tower|Arasaka Tower]]. Steve: “split mid office”, “Bill clinton stuff”.\n\n### Dracula's story\nDracula brings the drinks and a crack pipe each, which he takes back when Steve says he is part of the DARE. He sits down next to Martin and tells how his marriage ended ([[me-or-the-cheese|Me or the Cheese]]): a violent day, an expensive watch, Flowery watching on Flock cameras, the ultimatum “Me or the Cheese Dracula!”, and waking up in Geneva (dark world variant). It has been 69 weeks.\n\n### The address\nSteve asks for help finding Flowery's house. Dracula looks it up: [[444-gooner-street|444 Gooner Street]], in Little Castle Town, “thats the mayors house”, and says Spamton will have to guide them. He gives a farewell speech that includes a gumbo recipe and ends “You can accomplish anything you want in this life, This Shit Ain't nothing to me Man!”, and goes back to the kitchen. The published text stops there."
+   },
+   {
+    "heading": "Who is there",
+    "body": "- [[steve-jobs|Steve Jobs]] does most of the talking for the gang.\n- [[kanye-west|Kanye West]] recognises Spamton and gets a tearful look from Dracula.\n- [[fs-martin-genius|FS Martin Genius]] asks what has the city divided, and ends up sharing the booth with Dracula.\n- [[chatgpt|ChatGPT]] orders a Karma Burger.\n- [[hank-hill|Hank Hill]] jumped into the dark fountain with the others at the end of [[chapter-new-jersey]] but is not mentioned in this chapter so far.\n- [[plankton|Plankton]], [[ioannus-paranukus|Ioannus]] and the rest of the [[new-crips|New Crips]] do not appear."
+   },
+   {
+    "heading": "What it reveals",
+    "body": "- **Fortnite has ended.** Steve's hologram at the end of [[iphone-keynote|the iPhone 3G Keynote]] said “Return when Fortnite ends”, and he has returned.\n- **Apple revealed phones in Cyber City.** Steve says this is where “we'd reveal new phones”. The Darkworld was part of Apple's business long before [[apple-headquarters-2|Apple Headquarters 2]] got there by knife.\n- **Who Flowery is**: the mayor of Cyber City, divorced, re-elected, once dead. Until now he was a name in a 4chan post.\n- **Where Spamton went** after selling Steve [[kromer|Kromer]] at the end of [[chapter-4-point-1]]: Cyber City, which he had invited [[mf-vroom|MF Vroom]] to visit in the same chapter.\n- **The light world** exists, and the feds work there.\n- **The Prophecy**: the [[myspace|MySpace]] lead now has a street address."
+   },
+   {
+    "heading": "Continuity errors",
+    "body": "- The café is “Flower Cafe” in the narration and “Flowery Cafe” in the greeting.\n- Spamton puts Flowery in a [cyber mansion] on [[arasaka-tower|Arasaka Tower]]; Dracula puts the mayor's house at [[444-gooner-street|444 Gooner Street]], in another town.\n- Kanye spells Spamton “SPAWMTON”."
    },
    {
     "heading": "Fan theories",
-    "body": "*Fan theory:* the gang's trip into the Darkworld turns out to be a Fortnite season. *Fan theory:* the title is a joke and the chapter is not about Fortnite. The book gives no evidence for either."
+    "body": "*Fan theory:* the “MYSTERIOUS FIGURE IN [cybr city!!111]” who injected Spamton with “[flowers bloom in your heart]” in [[chapter-4-point-1]] was Flowery. The flowers and the city fit; Spamton, who has now talked about Flowery at length, does not mention it.\n\n*Fan theory:* the Jupiter 2011 memorial is a statue of Steve Jobs. See [[jupiter-2011-incident]]. The book gives no evidence for either theory."
    }
   ],
   "appearances": [
@@ -1566,10 +1601,17 @@
   ],
   "related": [
    "chapter-new-jersey",
-   "the-darkworld",
-   "fortnite",
-   "the-prophecy",
-   "myspace"
-  ]
+   "cyber-city",
+   "flowery-cafe",
+   "dracula-flow",
+   "flowery",
+   "spamton",
+   "myspace",
+   "fortnite"
+  ],
+  "quote": {
+   "text": "Perfect, exactly where I hoped we'd end up, Cyber City.",
+   "by": "Steve Jobs, [[fornite-season-x]]"
+  }
  }
 ]

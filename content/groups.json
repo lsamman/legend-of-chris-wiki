@@ -2,8 +2,8 @@
   "_readme": "The Timeline's 'By group' view (timeline.html?order=groups). Rows are ordered so groups that combine sit next to each other. 'cells' are keyed by chapter slug (told order); a missing chapter means the group isn't in it. 'merged' groups replace their parts from 'from' onwards (shown as one card spanning the rows). 'events' are ids from content/timeline.json. 'moves' are members joining or leaving, with the book line. Text uses [[slug|label]] links. After a new chapter is published: add a cell per group, set 'asOf', and update each 'now'. Then run python3 build/build.py.",
   "asOf": {
     "chapter": "fornite-season-x",
-    "line": 1839,
-    "note": "Chapter Number New Jersey is complete: five nights at Freddy's, then the jump into the Darkworld. Fornite Season X has a title and no text yet."
+    "line": 1960,
+    "note": "Fornite Season X is in progress: the gang has reached Cyber City in the Darkworld, met Dracula Flow and Spamton at Flowery Cafe, and has Flowery's address."
   },
   "groups": [
     {
@@ -402,14 +402,36 @@
               "line": 1750
             }
           ]
+        },
+        "fornite-season-x": {
+          "place": "Cyber City, in the Darkworld: the city center, then Flowery Cafe",
+          "doing": "Land outside Cyber City, where Steve says Apple used to reveal its phones. While Siri looks for Flowery, they take a booth at Flowery Cafe, where the waiter, Dracula Flow, turns out to be Flowery's ex and Spamton is having his day off. They hear how Flowery became mayor and how his marriage ended, and get his address: 444 Gooner Street, Little Castle Town, with Spamton as guide.",
+          "parts": [
+            {
+              "group": "ye",
+              "text": "Steve leads and asks the questions; Kanye spots Spamton; ChatGPT orders a Karma Burger. FS Martin Genius asks what has the city divided and shares the booth with Dracula."
+            },
+            {
+              "group": "propane",
+              "text": "Hank Hill is not mentioned so far."
+            }
+          ],
+          "events": [
+            "fornite-season-x",
+            "jupiter-memorial",
+            "flowery-cafe",
+            "spamton-off-day",
+            "dracula-story",
+            "gooner-street"
+          ]
         }
       },
       "now": {
-        "place": "The Darkworld (just arrived, through a dark fountain)",
-        "doing": "Steve, Kanye, ChatGPT, Hank and FS Martin Genius have jumped into the Darkworld to look for the MySpace server rack in Flowery's attic. [[snapchat-ghost-protocol|Snapchat: Ghost Protocol]] is on the iPhone 3G, and they still have the Verizon contract.",
+        "place": "[[flowery-cafe|Flowery Cafe]], [[cyber-city|Cyber City]], in the Darkworld",
+        "doing": "Steve, Kanye, ChatGPT and FS Martin Genius (Hank is not mentioned) have Flowery's address, [[444-gooner-street|444 Gooner Street]] in Little Castle Town, where the [[myspace|MySpace]] server rack is said to be in the attic. [[spamton|Spamton]] is to guide them. They still have the Verizon contract and Snapchat: Ghost Protocol.",
         "last": {
-          "line": 1830,
-          "event": "entering-the-darkworld"
+          "line": 1949,
+          "event": "gooner-street"
         }
       }
     }
@@ -422,5 +444,5 @@
       "event": "chris-traced"
     }
   },
-  "apart": "The New Crips and the New Apple Employees are both after Chris, but they haven't met on the page, although Plankton and Ioannus are named in the pizzeria with the New Apple Employees for Nights 1 to 3. The Prophecy's phone needs the 3 year contract plan from Verizon (the New Apple Employees have it), Snapchat: Ghost Protocol (they have it now, after five nights at Freddy's), Facebook (Pre-Cringe) (the New Crips are going for it), and MySpace (the New Apple Employees are following a lead into the Darkworld). Walter and Jesse are cooking in Scott the Woz's basement. Chris “already has his foothold” in the New Jersey system."
+  "apart": "The New Crips and the New Apple Employees are both after Chris, but they haven't met on the page, although Plankton and Ioannus are named in the pizzeria with the New Apple Employees for Nights 1 to 3. The Prophecy's phone needs the 3 year contract plan from Verizon (the New Apple Employees have it), Snapchat: Ghost Protocol (they have it now, after five nights at Freddy's), Facebook (Pre-Cringe) (the New Crips are going for it), and MySpace (the New Apple Employees are in Cyber City, in the Darkworld, with an address for the attic it is said to be in). Walter and Jesse are cooking in Scott the Woz's basement. Chris “already has his foothold” in the New Jersey system."
 }
