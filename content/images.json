@@ -648,13 +648,8 @@
  ],
  "cyber-city": [
   {
-   "src": "cyber-city-1.jpg",
-   "caption": "Cyber City",
-   "artist": "deltarune Fandom wiki contributors",
-   "license": "Fandom wiki image; rights belong to its owners",
-   "source": "https://deltarune.fandom.com/wiki/Cyber_City",
-   "wiki": "https://deltarune.fandom.com/wiki/Cyber_City",
-   "site": "Deltarune Fandom wiki"
+   "src": "cyber-city-1.png",
+   "caption": "Cyber City (a screenshot from Deltarune)."
   }
  ],
  "darkworld-state-university": [
@@ -5529,14 +5524,8 @@
  ],
  "the-darkworld": [
   {
-   "src": "the-darkworld-1.jpg",
-   "caption": "The Dark Cave and the Light Cave in Carlingheugh Bay - geograph.org.uk - 6287401. A stand-in picture: the canon has no picture of this.",
-   "artist": "Andrew Diack",
-   "license": "CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:The_Dark_Cave_and_the_Light_Cave_in_Carlingheugh_Bay_-_geograph.org.uk_-_6287401.jpg",
-   "wiki": "https://commons.wikimedia.org/wiki/File:The_Dark_Cave_and_the_Light_Cave_in_Carlingheugh_Bay_-_geograph.org.uk_-_6287401.jpg",
-   "site": "Wikimedia Commons",
-   "standin": true
+   "src": "the-darkworld-1.png",
+   "caption": "The Darkworld (a screenshot from Deltarune)."
   }
  ],
  "the-dark-fountain": [
@@ -5770,13 +5759,7 @@
  "444-gooner-street": [
   {
    "src": "444-gooner-street-1.jpg",
-   "caption": "Attic. A stand-in picture: the canon has no picture of this.",
-   "artist": "Ben Husmann from Chicago, USA",
-   "license": "CC BY 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Attic_bedroom.jpg",
-   "wiki": "https://en.wikipedia.org/wiki/Attic",
-   "site": "Wikimedia Commons",
-   "standin": true
+   "caption": "444 Gooner Street, Little Castle Town."
   }
  ],
  "iglasses": [

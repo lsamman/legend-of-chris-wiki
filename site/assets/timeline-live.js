@@ -1,6 +1,6 @@
 // The Timeline's "By group" view only knows the chapters content/groups.json covers. This watches the
 // published book and, if it has more chapters than that, says the tracker is behind.
-import { CONFIGURED, firebase, sanitize, chapters } from "./book.js?v=259fd19d6c1c";
+import { CONFIGURED, firebase, sanitize, chapters } from "./book.js?v=d505ae060cb5";
 
 const note = document.getElementById("tg-asof");
 const banner = document.getElementById("tg-banner");

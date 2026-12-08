@@ -107,11 +107,11 @@ PICKS = {
     "pirate-token-hunt": ["Treasure map", "Buried treasure"], "mid-pizza-trial": ["Pizza", "New York-style pizza"], "snapchat-download": ["Smartphone", "Download"], "server-rack-search": ["19-inch rack"],
     "entering-the-darkworld": ["Cenote", "Sinkhole"],
     "fazbear-office": ["Surveillance", "Security alarm"], "pirate-cove": ["Cove"], "domain-expansion-backyard-barbecue": ["Barbecue", "Grilling"],
-    "apple-headquarters-2": ["Cheyenne Mountain Complex", "Bunker"], "layer-14": ["Laboratory"], "the-empty-room": ["Oval Office", REAL], "the-darkworld": [C("dark cave"), "Cave"],
+    "apple-headquarters-2": ["Cheyenne Mountain Complex", "Bunker"], "layer-14": ["Laboratory"], "the-empty-room": ["Oval Office", REAL],
     "the-dark-fountain": ["Fountain"], "the-beast-system": ["Planetary system", "Solar System"],
     "fornite-season-x": ["Video game", "Battle royale game"],
     "flowery": ["Bellis perennis", "Flower"], "jupiter-2011-incident": ["Jupiter"],
-    "arasaka-tower": ["Skyscraper", C("skyscraper night neon")], "444-gooner-street": ["Attic", "House"], "bit-kromer": ["Cryptocurrency", "Coin", C("gold coins pile")], "iglasses": ["Smartglasses", "Glasses"],
+    "arasaka-tower": ["Skyscraper", C("skyscraper night neon")], "bit-kromer": ["Cryptocurrency", "Coin", C("gold coins pile")], "iglasses": ["Smartglasses", "Glasses"],
     "darkners": ["Silhouette"], "arrival-in-cyber-city": ["Neon lighting", "Neon sign"], "flowerys-mayoralty": ["Ballot box", "Election", C("ballot box voting")], "me-or-the-cheese": ["Cheese"],
     "this-shit-aint-nothing-to-me-man": ["Shrug"],
 }
