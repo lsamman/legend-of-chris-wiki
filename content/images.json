@@ -5728,14 +5728,8 @@
  ],
  "flowery": [
   {
-   "src": "flowery-1.jpg",
-   "caption": "Bellis perennis. A stand-in picture: the canon has no picture of this.",
-   "artist": "Stefan.lefnaer",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Bellis_perennis_sl1.jpg",
-   "wiki": "https://en.wikipedia.org/wiki/Bellis_perennis",
-   "site": "Wikimedia Commons",
-   "standin": true
+   "src": "flowery-1.png",
+   "caption": "Flowery, in his black cape."
   }
  ],
  "flowery-cafe": [
@@ -5812,14 +5806,8 @@
  ],
  "this-shit-aint-nothing-to-me-man": [
   {
-   "src": "this-shit-aint-nothing-to-me-man-1.jpg",
-   "caption": "Shrug. A stand-in picture: the canon has no picture of this.",
-   "artist": "User:Dazzledog",
-   "license": "Public domain",
-   "source": "https://commons.wikimedia.org/wiki/File:Shrug.jpg",
-   "wiki": "https://en.wikipedia.org/wiki/Shrug",
-   "site": "Wikimedia Commons",
-   "standin": true
+   "src": "this-shit-aint-nothing-to-me-man-1.png",
+   "caption": "“This sh*t ain't nothing to me man”, under Dracula Flow's hair and sunglasses."
   }
  ],
  "arasaka-tower": [

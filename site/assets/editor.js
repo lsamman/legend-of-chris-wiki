@@ -1,7 +1,7 @@
 // The writing room: sign in, write in a Pages-style editor, autosave a private
 // draft, and publish it to the reading page (read.html).
-import { CONFIGURED, firebase, chapters, when } from "./book.js?v=621628b8913b";
-import { EXPORTS, printAsPdf, importFile, IMPORT_ACCEPT } from "./docx.js?v=621628b8913b";
+import { CONFIGURED, firebase, chapters, when } from "./book.js?v=c18242402844";
+import { EXPORTS, printAsPdf, importFile, IMPORT_ACCEPT } from "./docx.js?v=c18242402844";
 
 const $ = id => document.getElementById(id);
 const SESSION = Math.random().toString(36).slice(2);   // tells this tab's saves apart from other devices'
