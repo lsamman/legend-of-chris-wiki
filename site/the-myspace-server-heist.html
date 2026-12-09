@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The MySpace Server Heist | The Legend Of Chris Wiki</title>
+<meta name="description" content="The MySpace Server Heist is the gang&#x27;s raid on Flowery&#x27;s castle in fornite-season-x. They climb in through a top-floor window, meet Flowery, ask…">
+<meta http-equiv="Cache-Control" content="no-cache">
+<script>
+(function () {
+  var SITE_VERSION = "71a22b06d7ee";
+  if (!window.fetch) return;
+  fetch("version.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !d.v || d.v === SITE_VERSION) return;
+      var key = "loc.reloaded." + d.v;
+      try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, "1"); } catch (e) {}
+      function go() {
+        var u = new URL(location.href);
+        u.searchParams.set("v", d.v);   // a new URL, so the browser fetches fresh HTML
+        location.replace(u.toString());
+      }
+      var clears = [];
+      if (window.caches && caches.keys) clears.push(caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }));
+      if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) clears.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { var w = r.active || r.waiting || r.installing; return w && /notify-sw\.js/.test(w.scriptURL) ? r.update() : r.unregister(); })); }));
+      Promise.all(clears).catch(function () {}).then(go, go);
+    })
+    .catch(function () {});
+})();
+</script>
+<link rel="icon" href="assets/chill-chris.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Legend Of Chris">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,700;1,400;1,700&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=71a22b06d7ee">
+<link rel="stylesheet" href="assets/phone.css?v=71a22b06d7ee">
+<script>try{var t=localStorage.getItem('loc-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the article</a>
+<header class="toolbar">
+  <div class="toolbar-inner">
+    <div class="traffic" aria-hidden="true"><span></span><span></span><span></span></div>
+    <a class="docname" href="index.html"><img src="assets/chill-chris.png" alt="" width="22" height="24"><span>The Legend Of Chris <b>MASTER FILE</b> <i>— Wiki</i></span></a>
+    <form class="search" action="all-pages.html" role="search" onsubmit="return false">
+      <input id="q" type="search" placeholder="Search the lore…" autocomplete="off" aria-label="Search the wiki">
+      <ul id="results" role="listbox" hidden></ul>
+    </form>
+    <a class="teov-btn" href="epic-of-vinny/index.html" title="The Epic of Vinny Wiki: a spin-off story"><img src="epic-of-vinny/assets/logo.gif" alt="" width="22" height="22"><span>The Epic of Vinny</span></a>
+    <button class="phone-btn" type="button" aria-label="Open the iPhone 3G" title="The iPhone 3G: MySpace and Twitter Bluebird"><svg viewBox="0 0 26 18" aria-hidden="true"><rect x="1" y="1" width="24" height="16" rx="4" fill="currentColor"/><rect x="5" y="3.5" width="14.5" height="11" rx=".8" fill="#5aa9f0"/><circle cx="22.2" cy="9" r="1.3" fill="#888"/><path d="M15 4l-2 3.5 2.5 2-3 4" stroke="#fff" stroke-width=".7" fill="none"/></svg></button>
+    <button class="theme-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+    <button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+</header>
+<div class="desk">
+  
+<nav class="sidebar" aria-label="Wiki navigation">
+  <div class="side-box">
+    <div class="side-head">Navigation</div>
+    <ul>
+      <li><a href="index.html">Main Page</a></li>
+      <li><a href="read.html">Read the MASTER FILE</a></li>
+      <li><a href="timeline.html">The Timeline</a></li>
+      <li><a href="maps.html">Maps</a></li>
+      <li><a href="flythrough.html">The Flythrough</a></li>
+      <li><a href="epic-of-vinny/index.html" class="teov-side">The Epic of Vinny ↗</a></li>
+      <li><a href="playlist.html">The Official Playlist</a></li>
+      <li><a href="smash/smash.html">Super Smash Ballers</a></li>
+      <li><a href="#iphone-3g">The iPhone 3G</a></li>
+      <li><a href="all-pages.html">All pages (A–Z)</a></li>
+      <li><a href="random.html" class="random-link">Random page</a></li>
+    </ul>
+  </div>
+  <div class="side-box">
+    <div class="side-head">Categories</div>
+    <ul><li><a href="category-chapters.html">Chapters</a></li><li><a href="category-characters.html">Characters</a></li><li><a href="category-locations.html">Locations</a></li><li><a href="category-factions.html">Factions & Organizations</a></li><li><a href="category-items.html">Items & Technology</a></li><li><a href="category-events.html" aria-current=page>Events</a></li><li><a href="category-concepts.html">Concepts & Lore</a></li></ul>
+  </div>
+  <div class="side-box">
+    <div class="side-head">The Canon</div>
+    <ol class="chap-list"><li><a href="chapter-before-chapter-2.html">Chris Origins</a></li><li><a href="chapter-2.html">Chapter 2</a></li><li><a href="chapter-triangle.html">Chapter Triangle</a></li><li><a href="chapter-the-fourth.html">Chapter the Fourth</a></li><li><a href="dunder-mifflan-chapter.html">Dunder Mifflan</a></li><li><a href="flashback-chapter.html">The Flashback Chapter</a></li><li><a href="chapter-maybe-seventh.html">Chapter the Maybe Seventh</a></li><li><a href="chapter-4-point-1.html">Chapter 4+.1+.1…</a></li><li><a href="chapter-new-jersey.html">Chapter Number New Jersey</a></li><li><a href="fornite-season-x.html">Fornite Season X</a></li></ol>
+  </div>
+  <img class="side-mascot" src="assets/chill-chris.png" alt="" width="108" height="118">
+</nav>
+  <main id="main" class="sheet">
+    <h1 class="title">The MySpace Server Heist</h1>
+<p class="crumbs"><a class="badge" href="category-events.html">Events</a> From The Legend Of Chris Wiki · <span class="subtitle">I guess flowery we're just gonna need to Juh-Take it.</span></p>
+<aside class="infobox"><div class="ib-title">The MySpace Server Heist</div><figure class="ib-img"><a href="https://en.wikipedia.org/wiki/Castle" target="_blank" rel="noopener"><img src="assets/img/the-myspace-server-heist-1.jpg?h=9c5842ee" alt="Castle. A stand-in picture: the canon has no picture of this." loading="lazy"></a><figcaption>Castle. A stand-in picture: the canon has no picture of this.<span class="credit">Photo: Ángel Sanz de Andrés · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_Oto%C3%B1o_Alc%C3%A1zar_de_Segovia.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><table><tr><th>Where</th><td><a href="444-gooner-street.html">Flowery's castle</a>, Little Castle Town, <a href="the-darkworld.html">the Darkworld</a></td></tr><tr><th>Who</th><td><a href="steve-jobs.html">Steve Jobs</a>, <a href="kanye-west.html">Kanye West</a>, <a href="chatgpt.html">ChatGPT</a>, <a href="hank-hill.html">Hank Hill</a>, <a href="fs-martin-genius.html">FS Martin Genius</a></td></tr><tr><th>Against</th><td><a href="flowery.html">Flowery</a>; then <a href="charlie-kirks.html">the Charlie Kirks</a></td></tr><tr><th>Prize</th><td><a href="myspace-server.html">The MySpace Server</a></td></tr><tr><th>Result</th><td>Server taken; the gang escapes to <a href="layer-7.html">Layer 7</a> of <a href="apple-headquarters-2.html">Apple Headquarters 2</a></td></tr><tr><th>Previous</th><td><a href="field-of-hopes-and-dreams.html">The Field of Hopes and Dreams</a></td></tr></table><div class="ib-cat">Events</div></aside>
+<figure class="epigraph"><blockquote>“I guess flowery we're just gonna need to Juh-Take it”</blockquote><figcaption>— Steve Jobs, <a href="fornite-season-x.html">Fornite Season X</a></figcaption></figure>
+<div class="lead"><p><strong>The MySpace Server Heist</strong> is the gang's raid on <a href="flowery.html">Flowery</a>'s castle in <a href="fornite-season-x.html">Fornite Season X</a>. They climb in through a top-floor window, meet Flowery, ask nicely, are refused, and take the <a href="myspace-server.html">MySpace Server</a> anyway: <a href="fs-martin-genius.html">FS Martin Genius</a> teleports it out of the window, <a href="kanye-west.html">Kanye</a> jumps after it, and <a href="steve-jobs.html">Steve</a> holds off Flowery until everyone can jump.</p></div>
+<nav class="toc" aria-label="Contents"><div class="toc-head">Contents</div><ol><li><a href="#getting-in">Getting in</a></li><li><a href="#flowery">Flowery</a></li><li><a href="#taking-it">Taking it</a></li><li><a href="#the-fight-and-the-escape">The fight and the escape</a></li><li><a href="#notes">Notes</a></li></ol></nav>
+<section><h2 id="getting-in">Getting in</h2><p>At the base of the tower Kanye warns: “If we go in the main door we'll alert the kirks”. He “sat down kris kross Lancer Sauce and thought”. <a href="chatgpt.html">GPT</a> points “with its clanker ahh fingers”: “A conveniently placed ladder, it goes directly to the top floor!” “without stupid beta hesitation the crew got on the ladder and started climbing”. Kanye: “Maan this castle looks like something out of beat saber!”</p>
+<p>Inside, Steve whips out the iPhone: “lets get looking for the server, once found I think I can extract a backup of MySpace v1.3.3 out of it”.</p></section>
+<section><h2 id="flowery">Flowery</h2><p>Bright white lights come on, hidden speakers play “Your Dads Best Friend from the Deltarune Chapter 5 soundtrack”, and Flowery slides backwards out of a door, coat slung behind his back: “Jarnona!” He greets the room (see <a href="flowery.html">Flowery</a> for the whole speech) and asks why they are in his “humble abode”.</p>
+<blockquote>“We're here because we need to save the multi-verse, and something in your attic can help”</blockquote>
+<blockquote>“Oh! you mean! my private MySpace Server! I know all about the Sacred Apps! and.. Your not getting one! Go home! Get a chance!”</blockquote>
+<p>“You don't understand Flowery-” “How do you know my name” “Your the fucking mayor.” “.....    Oh!, Yes I am”</p>
+<p>Steve argues that a copy of MySpace could restore balling. Flowery: “You drive a hard bargin, but chris has already delieved us Hockey! and I made a vow to chris when he gave me control of Cyber City I can't help you!” Steve tries once more (“Imagine if that puck could move in all four dimentions!”), and Flowery: “But I juh-Can't!”</p></section>
+<section><h2 id="taking-it">Taking it</h2><p>Kanye to Martin: “3rd Room, Should be as big as Payton mannings forehead”. “Aight homie”. “Steve didn't know what they were talking about but he didn't need to”: “I guess flowery we're just gonna need to Juh-Take it”. “Now”, yells Kanye.</p>
+<p>Martin puts two fingers to his forehead: “Hear me now liberals. When the forces of evil just won't give up, I call on the power of magical girl Trump!, Deportation, Teleportation” (<a href="magical-girl-trump.html">Magical Girl Trump</a>). The MySpace Server falls past the window. Steve, shielding them from “the barage of flower petals”: “Could you have sent it to a better spot!” Martin: “Its been awhile since I've been in a red state relax!”</p>
+<p>Kanye jumps out of the window after it, puts his shades on, locates it in free fall and calls “come BACK TO ME”. The rack gravitates into his hand: “They just don't fall out the sky, you know?” He tucks it under his arm, turns his legs to the ground, and his Big boots light up to slow him down. He lands standing “in a crater of red”: “I just fell out the sky you know”.</p></section>
+<section><h2 id="the-fight-and-the-escape">The fight and the escape</h2><p>Up in the tower, Steve fights Flowery. “Last Jarona!”: Flowery sends “snoop dog shaped flower petals” at him (<a href="jarona.html">Jarona</a>). “Gpt!, Is kanye down?!” “Affimative Mr.Jawbs”. Hank, standing in the window frame: “Alright Boy lets get out of here”. Steve leaps out of the window pushing Hank out with him; Martin and GPT follow. Flowery: “Ill get you lightnerrrrssss!!”</p>
+<p>Steve lands everyone with <a href="iland-system.html">the iLand system</a>. “Alright, before the kirks come after us because the kirky alarm totally went off, lets go”. He opens a portal in the side of the castle with <a href="iportal-gun.html">the iPortal Gun</a> “as the political opinions of many Charlie Kirks started to become heard in the distance”, and the gang goes through to <a href="layer-7.html">Layer 7</a> of <a href="apple-headquarters-2.html">Apple Headquarters 2</a>.</p></section>
+<section><h2 id="notes">Notes</h2><ul><li>The 4chan post from <a href="server-rack-search.html">the Server Rack Search</a> was right: the server was Flowery's, in his castle. He calls it his “private MySpace Server”. Whether the third room is the attic is not said.</li><li>Flowery knows all about the <a href="sacred-apps.html">Sacred Apps</a>, and serves <a href="chris.html">Chris</a>. See <a href="flowery.html">Flowery</a>.</li></ul></section>
+<p class="read-chapter">On the Timeline: <a href="timeline.html#ev-flowery-appears">Flowery</a> →</p>
+<section class="meta"><h2 id="appearances">Appearances</h2><ul class="apps"><li><a href="fornite-season-x.html">Fornite Season X</a></li></ul></section>
+<section class="meta"><h2 id="see-also">See also</h2><div class="cards small"><a class="card" href="myspace-server.html"><img class="card-img" src="assets/img/t/myspace-server-1.jpg?h=15a526e0" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>The MySpace Server</b><span class="card-sub">Flowery&#x27;s private MySpace Server. Should be as big as Payton Manning&#x27;s forehead.</span></span></a><a class="card" href="flowery.html"><img class="card-img" src="assets/img/t/flowery-1.jpg?h=89f9a6b7" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Flowery</b><span class="card-sub">Mayor of Cyber City. Servant of Chris. Merry Jaronmas!</span></span></a><a class="card" href="magical-girl-trump.html"><img class="card-img" src="assets/img/t/magical-girl-trump-1.jpg?h=31ee7b7c" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Magical Girl Trump</b><span class="card-sub">Deportation, Teleportation.</span></span></a><a class="card" href="jarona.html"><img class="card-img" src="assets/img/t/jarona-1.jpg?h=98c6a67d" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Jarona</b><span class="card-sub">Merry Jaronmas!</span></span></a><a class="card" href="iland-system.html"><img class="card-img" src="assets/img/t/iland-system-1.jpg?h=b7c16fab" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>The iLand System</b><span class="card-sub">Landed everyone.</span></span></a><a class="card" href="layer-7.html"><img class="card-img" src="assets/img/t/layer-7-1.jpg?h=57ee7fee" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Layer 7</b><span class="card-sub">The landing pad. The Mr. Beast burger trucks.</span></span></a><a class="card" href="charlie-kirks.html"><img class="card-img" src="assets/img/t/charlie-kirks-1.jpg?h=67179503" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>Charlie Kirks</b><span class="card-sub">There could be kirks anywhere.</span></span></a><a class="card" href="444-gooner-street.html"><img class="card-img" src="assets/img/t/444-gooner-street-1.jpg?h=5d9965a0" alt="" loading="lazy" width="72" height="72"><span class="card-body"><b>444 Gooner Street</b><span class="card-sub">Flowery&#x27;s castle. Kirky alarm included.</span></span></a></div></section>
+<details class="meta backlinks"><summary>What links here (21)</summary><ul class="chips"><li><a href="444-gooner-street.html">444 Gooner Street</a></li><li><a href="arasaka-tower.html">Arasaka Tower</a></li><li><a href="chatgpt.html">ChatGPT</a></li><li><a href="flowery.html">Flowery</a></li><li><a href="fornite-season-x.html">Fornite Season X</a></li><li><a href="fs-martin-genius.html">FS Martin Genius</a></li><li><a href="jarona.html">Jarona</a></li><li><a href="k-round.html">K. Round</a></li><li><a href="kanye-west.html">Kanye West</a></li><li><a href="layer-7.html">Layer 7</a></li><li><a href="magical-girl-trump.html">Magical Girl Trump</a></li><li><a href="myspace.html">MySpace</a></li><li><a href="steve-jobs.html">Steve Jobs</a></li><li><a href="field-of-hopes-and-dreams.html">The Field of Hopes and Dreams</a></li><li><a href="iglasses.html">The iGlasses</a></li><li><a href="iland-system.html">The iLand System</a></li><li><a href="myspace-server.html">The MySpace Server</a></li><li><a href="new-apple-employees.html">The New Apple Employees</a></li><li><a href="the-prophecy.html">The Prophecy</a></li><li><a href="sacred-apps.html">The Sacred Apps</a></li><li><a href="server-rack-search.html">The Server Rack Search</a></li></ul></details>
+<div class="catbar">Category: <a href="category-events.html">Events</a></div>
+    <footer class="sheet-foot">
+      <span>The Legend Of Chris Wiki — a fan wiki. Lore is canon. Spelling is canon. Nothing is canon.</span>
+      <span class="pgnum" aria-hidden="true">9</span>
+    </footer>
+  </main>
+</div>
+<script src="assets/search-index.js?v=71a22b06d7ee"></script>
+<script src="assets/wiki.js?v=71a22b06d7ee"></script>
+<script src="assets/phone.js?v=71a22b06d7ee"></script>
+</body>
+</html>

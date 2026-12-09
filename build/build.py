@@ -89,7 +89,7 @@ PROPHECY = [
     ("verizon-contract", "The 3 Year Contract Plan from Verizon", "have", "Taken in the Casino Heist. Aboard the iNav.", None),
     ("snapchat-ghost-protocol", "Snapchat: Ghost Protocol", "have", "Won after 5 nights at Freddy's, by a cable from the Shadow Realm.", "app-snapchat.png"),
     ("facebook-pre-cringe", "Facebook (Pre-Cringe)", "found", "In the Projects National Archives, on a 67GB microSD card.", "app-facebook.png"),
-    ("myspace", "MySpace v1.3.3", "missing", "Lead: Flowery's attic, 444 Gooner Street, Little Castle Town, in the Darkworld.", "app-myspace.png"),
+    ("myspace", "MySpace v1.3.3", "doing", "Server stolen from Flowery's castle; Steve still has to extract a backup.", "app-myspace.png"),
     ("twitter", "Twitter Bluebird Variant", "missing", "Not located.", "app-bluebird.png"),
     ("apple-podcasts", "Apple Podcasts 2", "missing", "Not located.", "app-podcasts.png"),
     ("settings", "Settings (Full access)", "missing", "Not located.", "app-settings.png"),
