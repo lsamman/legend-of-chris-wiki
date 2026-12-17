@@ -2,8 +2,8 @@
   "_readme": "The Timeline's 'By group' view (timeline.html?order=groups). Rows are ordered so groups that combine sit next to each other. 'cells' are keyed by chapter slug (told order); a missing chapter means the group isn't in it. 'merged' groups replace their parts from 'from' onwards (shown as one card spanning the rows). 'events' are ids from content/timeline.json. 'moves' are members joining or leaving, with the book line. Text uses [[slug|label]] links. After a new chapter is published: add a cell per group, set 'asOf', and update each 'now'. Then run python3 build/build.py.",
   "asOf": {
     "chapter": "fornite-season-x",
-    "line": 1960,
-    "note": "Fornite Season X is in progress: the gang has reached Cyber City in the Darkworld, met Dracula Flow and Spamton at Flowery Cafe, and has Flowery's address."
+    "line": 2067,
+    "note": "Fornite Season X is in progress: the gang has stolen the MySpace Server from Flowery's castle and is back on Layer 7 of Apple Headquarters 2, ordering lunch."
   },
   "groups": [
     {
@@ -404,16 +404,16 @@
           ]
         },
         "fornite-season-x": {
-          "place": "Cyber City, in the Darkworld: the city center, then Flowery Cafe",
-          "doing": "Land outside Cyber City, where Steve says Apple used to reveal its phones. While Siri looks for Flowery, they take a booth at Flowery Cafe, where the waiter, Dracula Flow, turns out to be Flowery's ex and Spamton is having his day off. They hear how Flowery became mayor and how his marriage ended, and get his address: 444 Gooner Street, Little Castle Town, with Spamton as guide.",
+          "place": "Cyber City in the Darkworld (Flowery Cafe, the backstreets, the Field of Hopes and Dreams, Flowery's castle), then Layer 7 of Apple Headquarters 2",
+          "doing": "Land outside Cyber City. At Flowery Cafe the waiter, Dracula Flow, turns out to be Flowery's ex and gives them his address; Spamton guides them there. They beat a K. Round, climb into Flowery's castle, and find he serves Chris and won't give up the MySpace Server. Martin teleports it out of the window, Kanye catches it, Steve fights Flowery, and they escape by portal to Apple Headquarters 2, where they order burgers.",
           "parts": [
             {
               "group": "ye",
-              "text": "Steve leads and asks the questions; Kanye spots Spamton; ChatGPT orders a Karma Burger. FS Martin Genius asks what has the city divided and shares the booth with Dracula."
+              "text": "Steve leads, fights Flowery and gets everyone home; Kanye catches the server in free fall; ChatGPT reads the battle menu and finds the ladder. FS Martin Genius teleports the server with Magical Girl Trump."
             },
             {
               "group": "propane",
-              "text": "Hank Hill is not mentioned so far."
+              "text": "Hank Hill is not mentioned in the café, then leaves with the gang, beats the K. Round with a beer bottle, and calls the retreat from the castle window."
             }
           ],
           "events": [
@@ -422,16 +422,25 @@
             "flowery-cafe",
             "spamton-off-day",
             "dracula-story",
-            "gooner-street"
+            "gooner-street",
+            "spamton-guides",
+            "field-of-hopes-and-dreams",
+            "k-round-battle",
+            "castle-ladder",
+            "flowery-appears",
+            "server-teleported",
+            "kanye-catches-server",
+            "castle-escape",
+            "back-to-layer-7"
           ]
         }
       },
       "now": {
-        "place": "[[flowery-cafe|Flowery Cafe]], [[cyber-city|Cyber City]], in the Darkworld",
-        "doing": "Steve, Kanye, ChatGPT and FS Martin Genius (Hank is not mentioned) have Flowery's address, [[444-gooner-street|444 Gooner Street]] in Little Castle Town, where the [[myspace|MySpace]] server rack is said to be in the attic. [[spamton|Spamton]] is to guide them. They still have the Verizon contract and Snapchat: Ghost Protocol.",
+        "place": "[[layer-7|Layer 7]], [[apple-headquarters-2|Apple Headquarters 2]], at a Mr. Beast burger truck",
+        "doing": "Steve, Kanye, ChatGPT, Hank and FS Martin Genius have stolen [[myspace-server|the MySpace Server]] from [[flowery|Flowery]], who serves Chris and has sworn revenge on the “lightners”. Steve still has to extract a backup of MySpace v1.3.3. They have the Verizon contract and Snapchat: Ghost Protocol.",
         "last": {
-          "line": 1949,
-          "event": "gooner-street"
+          "line": 2057,
+          "event": "back-to-layer-7"
         }
       }
     }
@@ -444,5 +453,5 @@
       "event": "chris-traced"
     }
   },
-  "apart": "The New Crips and the New Apple Employees are both after Chris, but they haven't met on the page, although Plankton and Ioannus are named in the pizzeria with the New Apple Employees for Nights 1 to 3. The Prophecy's phone needs the 3 year contract plan from Verizon (the New Apple Employees have it), Snapchat: Ghost Protocol (they have it now, after five nights at Freddy's), Facebook (Pre-Cringe) (the New Crips are going for it), and MySpace (the New Apple Employees are in Cyber City, in the Darkworld, with an address for the attic it is said to be in). Walter and Jesse are cooking in Scott the Woz's basement. Chris “already has his foothold” in the New Jersey system."
+  "apart": "The New Crips and the New Apple Employees are both after Chris, but they haven't met on the page, although Plankton and Ioannus are named in the pizzeria with the New Apple Employees for Nights 1 to 3. The Prophecy's phone needs the 3 year contract plan from Verizon (the New Apple Employees have it), Snapchat: Ghost Protocol (they have it now, after five nights at Freddy's), Facebook (Pre-Cringe) (the New Crips are going for it), and MySpace (the New Apple Employees have stolen its server from Flowery, mayor of Cyber City and an ally of Chris, and still have to extract a backup). Walter and Jesse are cooking in Scott the Woz's basement. Chris “already has his foothold” in the New Jersey system."
 }

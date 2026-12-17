@@ -113,6 +113,10 @@ PICKS = {
     "jupiter-2011-incident": ["Jupiter"],
     "arasaka-tower": ["Skyscraper", C("skyscraper night neon")], "bit-kromer": ["Cryptocurrency", "Coin", C("gold coins pile")], "iglasses": ["Smartglasses", "Glasses"],
     "darkners": ["Silhouette"], "arrival-in-cyber-city": ["Neon lighting", "Neon sign"], "flowerys-mayoralty": ["Ballot box", "Election", C("ballot box voting")], "me-or-the-cheese": ["Cheese"],
+    "the-myspace-server-heist": [C("castle tower window night"), "Castle"], "myspace-server": ["19-inch rack", "Server (computing)"],
+    "field-of-hopes-and-dreams": ["Red maple", C("red autumn trees meadow")], "cyber-city-backstreets": ["Alley", C("neon alley night")],
+    "k-round": ["Draughts", "Checkers"], "magical-girl-trump": ["Magical girl"], "jarona": [C("flower petals falling"), "Flower"], "flowery-dollars": ["Banknote"],
+    "iland-system": [C("parachute landing"), "Parachuting"], "layer-7": [C("food truck"), "Hamburger"], "cd-bagel": ["Bagel"], "lightners": [C("sunlight through window"), "Sunlight"],
 }
 
 # second choices, tried when the first pick has no usable Commons photo (an SVG diagram, say, or a non-free lead image)
