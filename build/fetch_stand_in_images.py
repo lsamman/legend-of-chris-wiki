@@ -109,7 +109,6 @@ PICKS = {
     "fazbear-office": ["Surveillance", "Security alarm"], "pirate-cove": ["Cove"], "domain-expansion-backyard-barbecue": ["Barbecue", "Grilling"],
     "apple-headquarters-2": ["Cheyenne Mountain Complex", "Bunker"], "layer-14": ["Laboratory"], "the-empty-room": ["Oval Office", REAL],
     "the-dark-fountain": ["Fountain"], "the-beast-system": ["Planetary system", "Solar System"],
-    "fornite-season-x": ["Video game", "Battle royale game"],
     "jupiter-2011-incident": ["Jupiter"],
     "arasaka-tower": ["Skyscraper", C("skyscraper night neon")], "bit-kromer": ["Cryptocurrency", "Coin", C("gold coins pile")], "iglasses": ["Smartglasses", "Glasses"],
     "darkners": ["Silhouette"], "arrival-in-cyber-city": ["Neon lighting", "Neon sign"], "flowerys-mayoralty": ["Ballot box", "Election", C("ballot box voting")], "me-or-the-cheese": ["Cheese"],
