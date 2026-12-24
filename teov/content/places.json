@@ -35,6 +35,10 @@
       {
         "heading": "Garth's customs",
         "body": "[[chapter-4]] says that \"Larper\" is \"the worst thing you can call someone on Garth\", and the people in the [[burger-king-boston|Burger King]] gasp when [[roaring-knight|the Roaring Knight]] uses it on [[vinny]] ([[larper]])."
+      },
+      {
+        "heading": "Chapter 6 and 7",
+        "body": "After the Debate Night Fight, [[vinny]], [[flowery]] and [[aesop-rock]] fly back to Garth in the Double Whopper Chopper. At the end of [[chapter-6]] a planet is seen heading for [[earth]]. It is Garth. In [[chapter-7]] [[man-ray]] explains that Garth is the final variant of Earth ([[incursion]]), [[mf-doom]] says he moved it into the New Jersey System, and Man Ray sends it back to the [[kanye-system|Kanye System]] \"where it originally was\" ([[mfdoomsday]]). The text also puts [[new-york-city-garth|New York City]] on Garth."
       }
     ],
     "loc": [
@@ -65,12 +69,19 @@
       "louisiana",
       "austin-texas",
       "double-whopper-chopper",
-      "jersey-system"
+      "jersey-system",
+      "earth",
+      "incursion",
+      "mfdoomsday",
+      "new-york-city-garth",
+      "chapter-7"
     ],
     "appearances": [
       "chapter-2",
       "chapter-3",
-      "chapter-4"
+      "chapter-4",
+      "chapter-6",
+      "chapter-7"
     ],
     "image": {
       "file": "garth-map.png",
@@ -565,13 +576,14 @@
     "infobox": {
       "Type": "Star system",
       "Founder": "[[william-livingston]]",
-      "Ruler": "[[man-ray]] (self-declared, from November 1995)",
+      "Ruler": "[[man-ray]] (from November 7th, 1995; he joins the Vigorous IV on November 28th)",
       "Capital (named)": "[[trenton|Trenton]]",
       "Contains": "[[planet-house|Planet House]]; [[chapter-5-season-1-fortnite-map|The Chapter 5 Season 1 Fortnite Map]]",
       "Neighbor": "[[uniontown-system|The Uniontown System]]",
-      "First appearance": "[[chapter-4]]"
+      "First appearance": "[[chapter-4]]",
+      "Also known as": "The New Jersey System (renamed on November 28th, 1995)"
     },
-    "lead": "**The Jersey System** is a star system founded by [[william-livingston]]. It is the destination of [[vinny]]'s trip in [[chapter-4]], the first target of [[man-ray]]'s plan to conquer \"all of the other systems\", and the stake of [[left-right-debate-night|Left Right Debate Night]].",
+    "lead": "**The Jersey System** is a star system founded by [[william-livingston]]. It is the destination of [[vinny]]'s trip in [[chapter-4]], the first target of [[man-ray]]'s plan to conquer \"all of the other systems\", and the stake of [[left-right-debate-night|Left Right Debate Night]]. After the hockey game on November 28th, 1995, it is renamed **The New Jersey System**.",
     "sections": [
       {
         "heading": "In the story",
@@ -584,12 +596,20 @@
       {
         "heading": "Not the same as Earth?",
         "body": "The Legend Of Chris has a New Jersey System that holds Earth. The spin-off says only \"the Jersey System\" and never mentions Earth, so this wiki does not say they are the same."
+      },
+      {
+        "heading": "After the Debate Night Fight",
+        "body": "[[man-ray]] teleports the crowd to the capital and rules the system, which is trashed: \"some planets are burning\" and posters of Shaq tell people to join the [[man-ray-empire|Man Ray Empire]]. The radio says that \"everything is controlled by Man Ray\". It holds the [[evil-base]] and [[prudential-center|Planet Newark]] ([[jersey-rebellion|the Jersey Rebellion]])."
+      },
+      {
+        "heading": "The New Jersey System",
+        "body": "After the [[the-hockey-game|hockey game]], [[william-livingston]] asks what to call \"this new Jersey System\" and [[vinny]] says \"How about the New Jersey System?\" Livingston announces that \"The Jersey System will now be known as The New Jersey System\" ([[renaming-of-the-new-jersey-system]]). In [[chapter-7]] [[mf-doom]] says that he teleported Garth \"into the New Jersey System\"."
       }
     ],
     "loc": [
       {
         "slug": "new-jersey-system",
-        "note": "In The Legend Of Chris, \"The New Jersey System\" is where Steve Jobs's crew is going; Earth, New Jersey is in it. The spin-off does not say whether it is the same system."
+        "note": "In The Legend Of Chris, \"The New Jersey System\" is where Steve Jobs's crew is going. After November 28th, 1995 the spin-off's Jersey System has the same name. The text does not say whether it is the same system."
       },
       {
         "slug": "earth-new-jersey",
@@ -602,12 +622,17 @@
       "man-ray",
       "planet-house",
       "uniontown-system",
-      "left-right-debate-night"
+      "left-right-debate-night",
+      "evil-base",
+      "prudential-center",
+      "renaming-of-the-new-jersey-system",
+      "earth"
     ],
     "appearances": [
       "chapter-4",
       "chapter-5",
-      "chapter-6"
+      "chapter-6",
+      "chapter-7"
     ]
   },
   {
@@ -855,6 +880,10 @@
       {
         "heading": "In the story",
         "body": "The audience, [[mr-ant-tenna]] and the lights are on the map; the debaters stand on \"a stage in the middle of the island with pedestals\". The story does not say why the Jersey System has a copy of it."
+      },
+      {
+        "heading": "The Debate Night Fight",
+        "body": "[[man-ray]] blows up the Debate center, and the rubble hits the map. [[boe-jiden]] kicks him to Fencing Fields, and \"many other POI's\" are destroyed by the clash of the beams ([[debate-night-fight]])."
       }
     ],
     "loc": [
@@ -868,7 +897,8 @@
       "mr-ant-tenna",
       "boe-jiden",
       "man-ray",
-      "jersey-system"
+      "jersey-system",
+      "debate-night-fight"
     ],
     "appearances": [
       "chapter-6"

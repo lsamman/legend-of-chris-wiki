@@ -25,7 +25,7 @@ LOC_MAP_IMAGES = os.path.join(ROOT, "content", "maps")
 SITE_NAME = "The Epic of Vinny Wiki"
 RESERVED = {"index", "all-pages", "timeline", "random", "read"}
 CATEGORIES = [
-    ("chapters", "Chapters", "The story so far: a prologue and six chapters, the last unfinished."),
+    ("chapters", "Chapters", "The story so far: a prologue and seven chapters, the last unfinished."),
     ("characters", "Characters", "A Burger King cashier, a pirate captain, an AI king, a Bagel Man and the United Homies of America."),
     ("locations", "Locations", "Garth, the backrooms, a castle of AI, a Dunkin in Wyoming, Buc-ee's HQ and a Louisiana made of data centers."),
     ("factions", "Factions", "Crews, alliances, cults, homies and the banished AI."),
@@ -39,9 +39,13 @@ ROUTE = [("burger-king-boston", "Burger King, Boston", "chapter-1"), ("backrooms
          ("little-saint-james-sea", "Little Saint James Sea", "chapter-2"), ("ai-shadow-realm", "AI Shadow Realm", "chapter-2"), ("wyoming", "A mountain in Wyoming", "chapter-3"),
          ("dunkin-wyoming", "The Dunkin", "chapter-3"), ("austin-texas", "Austin, Texas", "chapter-3"), ("freedom-road-trip", "Route 66", "chapter-3"),
          ("louisiana", "Louisiana", "chapter-3"), ("burger-king-boston", "Back at the register", "chapter-4"),
-         ("double-whopper-chopper", "The Double Whopper Chopper", "chapter-4"), ("trenton", "Trenton, the Jersey System", "chapter-4")]
-PARTY = [("vinny", "Hero"), ("flowery", "Party member"), ("aesop-rock", "Party member"), ("william-livingston", "Quest giver"), ("boe-jiden", "Debater"),
-         ("man-ray", "Current boss"), ("claude", "Past boss"), ("ton-618", "Final boss")]
+         ("double-whopper-chopper", "The Double Whopper Chopper", "chapter-4"), ("trenton", "Trenton, the Jersey System", "chapter-4"),
+         ("chapter-5-season-1-fortnite-map", "The Chapter 5 Season 1 Fortnite Map", "chapter-6"), ("drunken-clam-bar", "The Drunken Clam Bar", "chapter-6"),
+         ("vvss-5000", "The VVSS-5000", "chapter-6"), ("planet-mall", "Planet Mall", "chapter-6"), ("evil-base", "The E.V.I.L. Base", "chapter-6"),
+         ("prudential-center", "The Prudential Center, Planet Newark", "chapter-6"), ("new-york-city-garth", "New York City, Garth", "chapter-7"),
+         ("israel", "Israel", "chapter-7")]
+PARTY = [("vinny", "Hero"), ("flowery", "Party member"), ("aesop-rock", "Party member"), ("man-ray", "Party member"), ("verity", "Joining"),
+         ("mf-doom", "Current boss"), ("claude", "Past boss"), ("ton-618", "Final boss")]
 CAT_NAME = {c[0]: c[1] for c in CATEGORIES}
 _img = os.path.join(ROOT, "content", "images.json")     # the pictures the Legend Of Chris wiki shows for the same articles
 PICTURES = json.load(open(_img, encoding="utf-8")) if os.path.exists(_img) else {}
@@ -361,9 +365,9 @@ def render_index(entries, R, story, ver):
   <p class="hero-btns"><a class="btn primary" href="read.html">Read the story</a> <a class="btn" href="chapter-1.html">Chapter 1</a> <a class="btn" href="timeline.html">Timeline</a> <a class="btn gold" href="../index.html">← Legend Of Chris Wiki</a></p>
 </section>
 <section class="save" aria-label="Where the story stands">
-  <div class="save-row"><b>VINNY</b><span>LV {len(chap_slugs) - 1}</span><span>November 7th, 1995</span></div>
-  <div class="save-place">Trenton, the Jersey System · {html.escape(latest["title"])}</div>
-  <p class="save-flavor">* The Manreign has begun. Left Right Debate Night is on, and someone just asked for the guns. You are filled with DETERMINATION.</p>
+  <div class="save-row"><b>VINNY</b><span>LV {len(chap_slugs) - 1}</span><span>November 28th, 1995</span></div>
+  <div class="save-place">Israel, Garth · {html.escape(latest["title"])}</div>
+  <p class="save-flavor">* Garth is back in the Kanye System. MF DOOM got away, and the Vigorous IV have found a fifth member in Israel. You are filled with DETERMINATION.</p>
   <div class="save-btns"><a href="read.html#{latest["slug"]}"><span aria-hidden="true">♥</span> Continue</a><a href="read.html"><span aria-hidden="true">♥</span> Start from the prologue</a></div>
 </section>
 <p class="drop">Welcome to <b>{SITE_NAME}</b>, the free encyclopedia about <i>The Epic of Vinny</i>: the story of Vinny B. James, a Boston Burger King cashier who walks into a freezer on the Fourth of July and, four months later, has ended the Age of Claude. <b>The story is still being written.</b></p>
@@ -374,7 +378,7 @@ def render_index(entries, R, story, ver):
   <div class="stat wide"><b>98.578462849224%</b><span>of the time, someone in the Kanye System orders a Double Whopper with Cheese</span></div>
 </div>
 <h2 class="home-h">The weird route</h2>
-<p class="muted home-note">Where Vinny has been, in order. July 4th to November 4th, 1995. The Jersey System is off the map of Garth, so it is a stop here only.</p>
+<p class="muted home-note">Where Vinny has been, in order. July 4th to November 28th, 1995. The Jersey System, Planet Mall and Israel are off the map of Garth, so they are stops here only.</p>
 <ol class="route">{route}</ol>
 <h2 class="home-h">The party</h2>
 <div class="cards">{party}</div>
@@ -440,7 +444,7 @@ def story_runs(runs):
     return "".join(f'<span class="s-{k}">{html.escape(t)}</span>' if k else html.escape(t) for k, t in runs)
 
 
-FACES = {"gaster": (5, 62), "flowery": (7, 62), "tenna": (1, 44)}   # portraits per speaker in assets/, and their height at 44 px wide
+FACES = {"gaster": (6, 62), "flowery": (9, 62), "tenna": (2, 44)}   # portraits per speaker in assets/, and their height at 44 px wide
 
 
 def render_read(entries, R, story, ver):
@@ -514,7 +518,7 @@ def render_timeline(entries, R, ver):
         raise SystemExit(f"teov: timeline events in no group: {missing}")
     R.current = None
     body = ('<h1 class="title">Timeline</h1><p class="crumbs">Every event in <i>The Epic of Vinny</i> in the order it happens, not the order it is told · '
-            f'{len(evs)} events</p><p>The story is set from 1995 to 1996. So far it runs from July 4th to November 2nd, 1995. '
+            f'{len(evs)} events</p><p>The story is set from 1995 to 1996. So far it runs from July 4th to November 28th, 1995 (with a flashback to 1992). '
             'See the <a class="loc-link" href="../timeline.html">Legend Of Chris timeline</a> for where these events sit in the multiverse.</p>' + out)
     return page(entries, "Timeline", body, active="timeline", description="The events of The Epic of Vinny in order.", ver=ver)
 

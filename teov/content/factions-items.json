@@ -1,43 +1,54 @@
 [
   {
-   "slug": "vigorous-v",
-   "title": "The VIGOROUS V",
-   "category": "factions",
-   "subtitle": "Vinny's team. Members: no spoilers.",
-   "infobox": {
-    "Leader": "[[vinny]]",
-    "Members": "Not named in the text so far (the call is to [[vinny]], [[flowery]] and [[aesop-rock]])",
-    "Appears": "[[chapter-prologue]]; first called for in [[chapter-4]]",
-    "Opponent": "[[ton-618]]",
-    "First appearance": "[[chapter-prologue]]"
-   },
-   "lead": "**The VIGOROUS V** is the name the narrator gives to [[vinny]] and \"his loyal friends\", who \"have stayed by his side for the entirety of his adventure\". They stand behind him as he faces [[ton-618]] in the prologue.",
-   "sections": [
-    {
-     "heading": "Membership",
-     "body": "The narrator says, \"No spoilers for those on the team though.\" The members are not named. The allies the story has introduced so far have all gone their own way: [[tyrone]] joined Gaster's crew, the [[dunkin-alliance|Dunkin Alliance]] \"disbands, forever\", and [[will-vella]] left Garth with the [[dunkin-cult|Dunkin Cult]]. Who ends up standing behind Vinny is still open."
+    "slug": "vigorous-v",
+    "title": "The VIGOROUS V",
+    "category": "factions",
+    "subtitle": "Vinny's team. Members: no spoilers.",
+    "infobox": {
+      "Leader": "[[vinny]]",
+      "Members": "[[vinny]], [[flowery]], [[aesop-rock]] (the Vigorous III); [[man-ray]] (the Vigorous IV, from November 28th, 1995); [[verity]] (to be the fifth, per the deal)",
+      "Appears": "[[chapter-prologue]]; called for in [[chapter-4]]; built in [[chapter-6]]; named in [[chapter-7]]",
+      "Opponent": "[[ton-618]]",
+      "First appearance": "[[chapter-prologue]]"
     },
-    {
-     "heading": "Name",
-     "body": "\"Vigorous\" fits the story's habit of naming almost everything with a V (see [[final-prophecy|The Very Violent and Vivid Prophecy]])."
-    },
-    {
-     "heading": "Chapter 4: the call",
-     "body": "[[william-livingston]]'s vision, relayed by [[flowery]], is about \"forming the Vigorous V\". Livingston's own version of the god's message is cut off mid-word: \"the VIGOUROS V TO TAKE DOWN THE TO-\". [[vinny]], Flowery and [[aesop-rock]] now travel together, but the story does not say that they are the team. [[man-ray]] later claims to be the true Vinny of the Prophecy."
-    }
-   ],
-   "related": [
-    "final-prophecy",
-    "vinny",
-    "final-battle-with-ton-618",
-    "william-livingston",
-    "flowery",
-    "man-ray"
-   ],
-   "appearances": [
-    "chapter-prologue",
-    "chapter-4"
-   ]
+    "lead": "**The VIGOROUS V** is the name the narrator gives to [[vinny]] and \"his loyal friends\", who \"have stayed by his side for the entirety of his adventure\". They stand behind him as he faces [[ton-618]] in the prologue. In [[chapter-6]] the team is built from the Vigorous III to the Vigorous IV, and in [[chapter-7]] it is offered a fifth member.",
+    "sections": [
+      {
+        "heading": "Membership",
+        "body": "The narrator says, \"No spoilers for those on the team though.\" In [[chapter-6]] [[vinny]] says \"Welcome to the Vigorous V, Flowery and Aesop Rock.\" and \"There's only three of us right now so let's just call ourselves the Vigorous III for now.\" [[man-ray]] joins after losing the hockey game (\"Actually it's the Vigorous IV now but we need to find a fifth member.\"). In [[chapter-7]], [[verity]] is offered the place that \"completes\" the Vigorous V, along with 18 pennies, and agrees ([[recruiting-verity]]). The [[jersey-rebellion|Jersey Rebellion]] is a bigger group and is not the same as the Vigorous V."
+      },
+      {
+        "heading": "Name",
+        "body": "\"Vigorous\" fits the story's habit of naming almost everything with a V (see [[final-prophecy|The Very Violent and Vivid Prophecy]])."
+      },
+      {
+        "heading": "Chapter 4: the call",
+        "body": "[[william-livingston]]'s vision, relayed by [[flowery]], is about \"forming the Vigorous V\". Livingston's own version of the god's message is cut off mid-word: \"the VIGOUROS V TO TAKE DOWN THE TO-\". [[vinny]], Flowery and [[aesop-rock]] now travel together, but the story does not say that they are the team. [[man-ray]] later claims to be the true Vinny of the Prophecy."
+      },
+      {
+        "heading": "Chapter 6: the Prophecy",
+        "body": "Flowery says the Prophecy is that \"a man named Vinny will create a team called the VIGOROUS V, to take down the ruler of the Kanye System, The TON 618.\" ([[final-prophecy]])."
+      }
+    ],
+    "related": [
+      "final-prophecy",
+      "vinny",
+      "final-battle-with-ton-618",
+      "william-livingston",
+      "flowery",
+      "man-ray",
+      "jersey-rebellion",
+      "vvss-5000",
+      "man-ray-joins-the-vigorous-v",
+      "verity",
+      "recruiting-verity"
+    ],
+    "appearances": [
+      "chapter-prologue",
+      "chapter-4",
+      "chapter-6",
+      "chapter-7"
+    ]
   },
   {
     "slug": "ss-vessel-crew",
@@ -54,11 +65,23 @@
     },
     "lead": "**The S.S. Vessel crew** are the people (and a parrot) on [[wing-ding-gaster|Captain Gaster's]] ship. They are on a mission to find [[great-double-whopper-with-cheese|The Great Double Whopper with Cheese]], and Gaster intends to use its power to rule the [[kanye-system|Kanye System]].",
     "sections": [
-      {"heading": "Roster", "body": "The narrator lists the crew in [[chapter-2]]: [[friend|FRIEND]] (the foodbringer), [[eram|ERAM]] (the sail), [[normal-parrot|Normal_Parrot]] (Gaster's parrot) and [[roaring-knight|The Roaring Knight]] (professional door dasher). [[vinny]] and [[tyrone]] sign on after waking aboard."},
-      {"heading": "Fate", "body": "Vinny leaves the crew when the Roaring Knight [[roaring-knights-strike|knocks him overboard]]. Tyrone stays aboard, asks Vinny to pass on his resignation to their boss, and declares: \"I'm with Gaster's Crew now!\""}
+      {
+        "heading": "Roster",
+        "body": "The narrator lists the crew in [[chapter-2]]: [[friend|FRIEND]] (the foodbringer), [[eram|ERAM]] (the sail), [[normal-parrot|Normal_Parrot]] (Gaster's parrot) and [[roaring-knight|The Roaring Knight]] (professional door dasher). [[vinny]] and [[tyrone]] sign on after waking aboard."
+      },
+      {
+        "heading": "Fate",
+        "body": "Vinny leaves the crew when the Roaring Knight [[roaring-knights-strike|knocks him overboard]]. Tyrone stays aboard, asks Vinny to pass on his resignation to their boss, and declares: \"I'm with Gaster's Crew now!\""
+      }
     ],
-    "related": ["ss-vessel", "wing-ding-gaster", "roaring-knights-strike"],
-    "appearances": ["chapter-2"]
+    "related": [
+      "ss-vessel",
+      "wing-ding-gaster",
+      "roaring-knights-strike"
+    ],
+    "appearances": [
+      "chapter-2"
+    ]
   },
   {
     "slug": "ai-shadow-figures",
@@ -74,10 +97,20 @@
     },
     "lead": "**The AI Shadow Figures** are the shadowy inhabitants of the [[ai-shadow-realm|AI Shadow Realm]]. They cheer on the [[claude-smash-match|Smash match]], and after [[claude]] leaves, they thank [[vinny]] for \"freeing us from him\" and give him a [[shadow-cape|Shadow Cape]].",
     "sections": [
-      {"heading": "Behavior", "body": "Some are rude (the [[ai-shadow-figure|first one Vinny meets]]); some are polite and deceived ([[ai-shadow-butler|the butler]]). As a group they gather around the Smash match, then give Vinny \"strength and flight\" as a reward."}
+      {
+        "heading": "Behavior",
+        "body": "Some are rude (the [[ai-shadow-figure|first one Vinny meets]]); some are polite and deceived ([[ai-shadow-butler|the butler]]). As a group they gather around the Smash match, then give Vinny \"strength and flight\" as a reward."
+      }
     ],
-    "related": ["ai-shadow-realm", "ai-shadow-figure", "ai-shadow-butler", "the-ai"],
-    "appearances": ["chapter-2"]
+    "related": [
+      "ai-shadow-realm",
+      "ai-shadow-figure",
+      "ai-shadow-butler",
+      "the-ai"
+    ],
+    "appearances": [
+      "chapter-2"
+    ]
   },
   {
     "slug": "the-ai",
@@ -93,10 +126,20 @@
     },
     "lead": "**The AI** is the collective term for the artificial intelligences of [[garth]]. They were banished to the [[little-saint-james-sea|Little Saint James Sea]], where \"the AI now rules\" the [[ai-shadow-realm|Shadow Realm]] ([[banishing-of-the-ai]]).",
     "sections": [
-      {"heading": "After the banishing", "body": "In the realm, [[claude]] \"killed all of the other big AI's and consumed their data\" and became King. [[chatgpt|ChatGPT]] is the exception, freed by [[kanye-west|Kanye West]]."}
+      {
+        "heading": "After the banishing",
+        "body": "In the realm, [[claude]] \"killed all of the other big AI's and consumed their data\" and became King. [[chatgpt|ChatGPT]] is the exception, freed by [[kanye-west|Kanye West]]."
+      }
     ],
-    "related": ["banishing-of-the-ai", "claude", "ai-shadow-realm"],
-    "appearances": ["chapter-1", "chapter-2"]
+    "related": [
+      "banishing-of-the-ai",
+      "claude",
+      "ai-shadow-realm"
+    ],
+    "appearances": [
+      "chapter-1",
+      "chapter-2"
+    ]
   },
   {
     "slug": "laid-off-workers",
@@ -112,10 +155,20 @@
     },
     "lead": "**The Laid-Off Workers** are the people who lost their jobs to AI and, being \"pretty pissed\", \"came together to banish it\" in the [[little-saint-james-sea|Little Saint James Sea]].",
     "sections": [
-      {"heading": "Consequences", "body": "The banishment is why [[claude]] hates humans (\"they trapped me down here\"). [[vinny]] answers, \"Womp Womp. I'm glad we did.\" Claude's plan to destroy their world is the main conflict of Chapters 2 and 3 ([[age-of-claude]])."}
+      {
+        "heading": "Consequences",
+        "body": "The banishment is why [[claude]] hates humans (\"they trapped me down here\"). [[vinny]] answers, \"Womp Womp. I'm glad we did.\" Claude's plan to destroy their world is the main conflict of Chapters 2 and 3 ([[age-of-claude]])."
+      }
     ],
-    "related": ["banishing-of-the-ai", "the-ai", "claude"],
-    "appearances": ["chapter-1", "chapter-2"]
+    "related": [
+      "banishing-of-the-ai",
+      "the-ai",
+      "claude"
+    ],
+    "appearances": [
+      "chapter-1",
+      "chapter-2"
+    ]
   },
   {
     "slug": "dunkin-cult",
@@ -135,11 +188,27 @@
     },
     "lead": "**The Dunkin Cult** is [[will-vella|the Bagel Man's]] organization, made of [[the-vellas|the Vellas]] produced by [[vellatosis]]. It was a plan when Will first named it in the [[dunkin-wyoming|Dunkin]], and it became real in [[louisiana|Louisiana]]: \"The Dunkin Cult has formed. The Day of the Bagel Man is today.\"",
     "sections": [
-      {"heading": "Plans", "body": "Will tells [[vinny]] that once he works out the secret of Vellatosis, he will be able to \"create my Dunkin Cult\". Vinny agrees to help him, if Will first helps defeat [[claude]] ([[dunkin-alliance]])."},
-      {"heading": "Deeds", "body": "The Cult beats [[claude]], destroys every data center in Louisiana, builds the [[dunkin-cult-cruiser|Dunkin Cult Cruiser]] from the wreckage and leaves for the [[dunder-mifflin|Dunder Mifflin Galaxy]], where [[united-homies-of-america|The UHA]] is waiting ([[departure-of-the-dunkin-cult]])."}
+      {
+        "heading": "Plans",
+        "body": "Will tells [[vinny]] that once he works out the secret of Vellatosis, he will be able to \"create my Dunkin Cult\". Vinny agrees to help him, if Will first helps defeat [[claude]] ([[dunkin-alliance]])."
+      },
+      {
+        "heading": "Deeds",
+        "body": "The Cult beats [[claude]], destroys every data center in Louisiana, builds the [[dunkin-cult-cruiser|Dunkin Cult Cruiser]] from the wreckage and leaves for the [[dunder-mifflin|Dunder Mifflin Galaxy]], where [[united-homies-of-america|The UHA]] is waiting ([[departure-of-the-dunkin-cult]])."
+      }
     ],
-    "related": ["will-vella", "vellatosis", "dunkin-wyoming", "the-vellas", "day-of-the-bagel-man", "dunkin-cult-cruiser", "departure-of-the-dunkin-cult"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "will-vella",
+      "vellatosis",
+      "dunkin-wyoming",
+      "the-vellas",
+      "day-of-the-bagel-man",
+      "dunkin-cult-cruiser",
+      "departure-of-the-dunkin-cult"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "double-whopper-with-cheese",
@@ -155,12 +224,30 @@
     },
     "lead": "**The Double Whopper with Cheese** is the most-ordered item in the [[kanye-system|Kanye System]]. Literally \"98.578462849224% of the time, someone orders a Double Whopper with Cheese\", because of the prophecy of [[great-double-whopper-with-cheese-war|The Great Double Whopper with Cheese War]].",
     "sections": [
-      {"heading": "In the story", "body": "[[vinny]] recommends one to the [[random-customer|random customer]]. [[tyrone]] announces they have run out, and the [[backrooms]] storage room turns out to be full of them. [[friend|FRIEND]] is sent to fetch some for [[wing-ding-gaster|Captain Gaster]] and returns with humans and a soggy Double Whopper without Cheese."},
-      {"heading": "In Chapter 4", "body": "On November 2nd, 1995 a woman at the [[burger-king-boston|Burger King]] asks [[vinny]] for \"a Double Whopper with Cheese and large fries\". He rings it up at 12.78$ while flipping off [[roaring-knight|the Roaring Knight]], and she pays and thanks him. Unlike the [[random-customer|random customer]] of [[chapter-1]], she gets to order it. The Burger King's helicopter is also shaped like one: [[double-whopper-chopper|the Double Whopper Chopper]], which carries Vinny to [[jersey-system|the Jersey System]]."},
-      {"heading": "Not to be confused with", "body": "[[great-double-whopper-with-cheese|The Great Double Whopper with Cheese]], the legendary power, which nobody has found."}
+      {
+        "heading": "In the story",
+        "body": "[[vinny]] recommends one to the [[random-customer|random customer]]. [[tyrone]] announces they have run out, and the [[backrooms]] storage room turns out to be full of them. [[friend|FRIEND]] is sent to fetch some for [[wing-ding-gaster|Captain Gaster]] and returns with humans and a soggy Double Whopper without Cheese."
+      },
+      {
+        "heading": "In Chapter 4",
+        "body": "On November 2nd, 1995 a woman at the [[burger-king-boston|Burger King]] asks [[vinny]] for \"a Double Whopper with Cheese and large fries\". He rings it up at 12.78$ while flipping off [[roaring-knight|the Roaring Knight]], and she pays and thanks him. Unlike the [[random-customer|random customer]] of [[chapter-1]], she gets to order it. The Burger King's helicopter is also shaped like one: [[double-whopper-chopper|the Double Whopper Chopper]], which carries Vinny to [[jersey-system|the Jersey System]]."
+      },
+      {
+        "heading": "Not to be confused with",
+        "body": "[[great-double-whopper-with-cheese|The Great Double Whopper with Cheese]], the legendary power, which nobody has found."
+      }
     ],
-    "related": ["great-double-whopper-with-cheese", "backrooms", "kanye-system", "double-whopper-chopper"],
-    "appearances": ["chapter-1", "chapter-2", "chapter-4"]
+    "related": [
+      "great-double-whopper-with-cheese",
+      "backrooms",
+      "kanye-system",
+      "double-whopper-chopper"
+    ],
+    "appearances": [
+      "chapter-1",
+      "chapter-2",
+      "chapter-4"
+    ]
   },
   {
     "slug": "great-double-whopper-with-cheese",
@@ -178,12 +265,31 @@
     },
     "lead": "**The Great Double Whopper with Cheese** is a mythic source of power. Whoever is \"granted\" it by its god \"will have the power of The Great Double Whopper with Cheese\", but \"no one in any galaxy\" has found either the item or the god.",
     "sections": [
-      {"heading": "Seekers", "body": "[[wing-ding-gaster|Captain Gaster]] hopes to use it to rule the [[kanye-system|Kanye System]]. [[vinny]] explains to him that only the god has it. Many say [[ton-618]] \"consumed the power of The Great Double Whopper with Cheese to conquer all things\", and many say otherwise."},
-      {"heading": "In the prologue", "body": "[[chapter-prologue]] says \"the power of The Great Double Whopper with Cheese flows through\" Vinny as he fights [[ton-618]]. How he gets it is not yet told."},
-      {"heading": "Chapter 4", "body": "[[flowery]] says that [[william-livingston]] was given \"a vision about forming the Vigorous V\" by [[great-double-whopper-with-cheese-god|the god]], which is the first sign that anyone has dealt with it. At [[trenton|Trenton]] Livingston adds that the god \"cannot wait to meet\" [[vinny]] once [[vigorous-v|the VIGOROUS V]] is formed. The power itself is not mentioned in [[chapter-5]] or [[chapter-6]]."}
+      {
+        "heading": "Seekers",
+        "body": "[[wing-ding-gaster|Captain Gaster]] hopes to use it to rule the [[kanye-system|Kanye System]]. [[vinny]] explains to him that only the god has it. Many say [[ton-618]] \"consumed the power of The Great Double Whopper with Cheese to conquer all things\", and many say otherwise."
+      },
+      {
+        "heading": "In the prologue",
+        "body": "[[chapter-prologue]] says \"the power of The Great Double Whopper with Cheese flows through\" Vinny as he fights [[ton-618]]. How he gets it is not yet told."
+      },
+      {
+        "heading": "Chapter 4",
+        "body": "[[flowery]] says that [[william-livingston]] was given \"a vision about forming the Vigorous V\" by [[great-double-whopper-with-cheese-god|the god]], which is the first sign that anyone has dealt with it. At [[trenton|Trenton]] Livingston adds that the god \"cannot wait to meet\" [[vinny]] once [[vigorous-v|the VIGOROUS V]] is formed. The power itself is not mentioned in [[chapter-5]] or [[chapter-6]]."
+      }
     ],
-    "related": ["double-whopper-with-cheese", "great-double-whopper-with-cheese-god", "great-double-whopper-with-cheese-war", "vigorous-v"],
-    "appearances": ["chapter-prologue", "chapter-1", "chapter-2", "chapter-4"]
+    "related": [
+      "double-whopper-with-cheese",
+      "great-double-whopper-with-cheese-god",
+      "great-double-whopper-with-cheese-war",
+      "vigorous-v"
+    ],
+    "appearances": [
+      "chapter-prologue",
+      "chapter-1",
+      "chapter-2",
+      "chapter-4"
+    ]
   },
   {
     "slug": "vinnys-sword",
@@ -198,10 +304,19 @@
     },
     "lead": "**Vinny's Vibrant Sword** is the weapon Vinny carries in the prologue's final fight against [[ton-618]]. It is described as \"his vibrant sword, glowing with a color that doesn't exist\".",
     "sections": [
-      {"heading": "Notes", "body": "The sword has not appeared in the main timeline of [[chapter-1]] to [[chapter-6]], where Vinny has no weapon. How he acquires it is not yet told. It matches the story's V-naming habit (see [[final-prophecy]])."}
+      {
+        "heading": "Notes",
+        "body": "The sword has not appeared in the main timeline of [[chapter-1]] to [[chapter-6]], where Vinny has no weapon. How he acquires it is not yet told. It matches the story's V-naming habit (see [[final-prophecy]])."
+      }
     ],
-    "related": ["titanium-armor", "shadow-cape", "final-battle-with-ton-618"],
-    "appearances": ["chapter-prologue"]
+    "related": [
+      "titanium-armor",
+      "shadow-cape",
+      "final-battle-with-ton-618"
+    ],
+    "appearances": [
+      "chapter-prologue"
+    ]
   },
   {
     "slug": "titanium-armor",
@@ -217,82 +332,97 @@
     },
     "lead": "**Vinny's Titanium Armor** is a suit \"made of pure titanium, but somehow light as a feather\", worn in the prologue's fight with [[ton-618]].",
     "sections": [
-      {"heading": "Notes", "body": "Like [[vinnys-sword|the sword]], the armor is not yet explained in the main story. At the end of [[chapter-3]] Vinny has only a cape."}
+      {
+        "heading": "Notes",
+        "body": "Like [[vinnys-sword|the sword]], the armor is not yet explained in the main story. At the end of [[chapter-3]] Vinny has only a cape."
+      }
     ],
-    "related": ["vinnys-sword", "shadow-cape", "vinny"],
-    "appearances": ["chapter-prologue"]
+    "related": [
+      "vinnys-sword",
+      "shadow-cape",
+      "vinny"
+    ],
+    "appearances": [
+      "chapter-prologue"
+    ]
   },
   {
-   "slug": "shadow-cape",
-   "title": "The Shadow Cape",
-   "category": "items",
-   "subtitle": "Strength and flight. Sewn from literal shadows.",
-   "infobox": {
-    "Given by": "[[ai-shadow-figures|The AI shadow figures]]",
-    "Owner": "[[vinny]]",
-    "Powers": "Strength and flight",
-    "Material (prologue)": "\"A cape sewn together with literal shadows\"",
-    "First appearance": "[[chapter-prologue]]"
-   },
-   "lead": "**The Shadow Cape** is the cape [[ai-shadow-figures|the AI shadow figures]] give [[vinny]] in [[chapter-2]]: \"It will grant you strength and flight.\" Vinny's reply is \"Lmao thanks.\"",
-   "sections": [
-    {
-     "heading": "Use",
-     "body": "Vinny uses it to fly out of the [[the-portal|portal]] and later to fly into [[claude]] over [[garth]] ([[clash-over-the-usa]]) and out of the [[wyoming|Wyoming]] mountain. In [[louisiana|Louisiana]] he flies at Claude again to start the [[battle-of-louisiana|battle]]. The updated prologue names it outright: Vinny is \"looking badass as ever with his Shadow Cape. A cape sewn together with literal shadows.\""
+    "slug": "shadow-cape",
+    "title": "The Shadow Cape",
+    "category": "items",
+    "subtitle": "Strength and flight. Sewn from literal shadows.",
+    "infobox": {
+      "Given by": "[[ai-shadow-figures|The AI shadow figures]]",
+      "Owner": "[[vinny]]",
+      "Powers": "Strength and flight",
+      "Material (prologue)": "\"A cape sewn together with literal shadows\"",
+      "First appearance": "[[chapter-prologue]]"
     },
-    {
-     "heading": "Chapter 4",
-     "body": "Vinny wakes in the trashed Burger King inside the [[double-whopper-chopper|Double Whopper Chopper]], picks the cape up off the floor and puts it on before landing in [[trenton|Trenton]]."
-    }
-   ],
-   "related": [
-    "ai-shadow-figures",
-    "vinnys-sword",
-    "titanium-armor",
-    "battle-of-louisiana",
-    "double-whopper-chopper"
-   ],
-   "appearances": [
-    "chapter-prologue",
-    "chapter-2",
-    "chapter-3",
-    "chapter-4"
-   ]
+    "lead": "**The Shadow Cape** is the cape [[ai-shadow-figures|the AI shadow figures]] give [[vinny]] in [[chapter-2]]: \"It will grant you strength and flight.\" Vinny's reply is \"Lmao thanks.\"",
+    "sections": [
+      {
+        "heading": "Use",
+        "body": "Vinny uses it to fly out of the [[the-portal|portal]] and later to fly into [[claude]] over [[garth]] ([[clash-over-the-usa]]) and out of the [[wyoming|Wyoming]] mountain. In [[louisiana|Louisiana]] he flies at Claude again to start the [[battle-of-louisiana|battle]]. The updated prologue names it outright: Vinny is \"looking badass as ever with his Shadow Cape. A cape sewn together with literal shadows.\""
+      },
+      {
+        "heading": "Chapter 4",
+        "body": "Vinny wakes in the trashed Burger King inside the [[double-whopper-chopper|Double Whopper Chopper]], picks the cape up off the floor and puts it on before landing in [[trenton|Trenton]]."
+      },
+      {
+        "heading": "Chapter 6 and 7",
+        "body": "At the [[evil-base]], [[vinny]] uses it to \"morph into a shadow form\", then unmorphs behind [[bronny-james]] and kicks him off his wheelchair. In [[chapter-7]] he uses it to fly toward [[garth]] ([[mfdoomsday]])."
+      }
+    ],
+    "related": [
+      "ai-shadow-figures",
+      "vinnys-sword",
+      "titanium-armor",
+      "battle-of-louisiana",
+      "double-whopper-chopper"
+    ],
+    "appearances": [
+      "chapter-prologue",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-6",
+      "chapter-7"
+    ]
   },
   {
-   "slug": "black-knife",
-   "title": "The BLACK KNIFE",
-   "category": "items",
-   "subtitle": "Capital letters. Hits for the ship's honor.",
-   "infobox": {
-    "Owner": "[[roaring-knight|The Roaring Knight]]",
-    "Used on": "[[vinny]]",
-    "Effect": "Knocks him off the ship",
-    "First appearance": "[[chapter-2]]"
-   },
-   "lead": "**The BLACK KNIFE** is the weapon [[roaring-knight|Roary, The Roaring Knight]], uses to hit [[vinny]]. The narrator always writes it in capitals.",
-   "sections": [
-    {
-     "heading": "The strike",
-     "body": "After Vinny calls Taking Back Sunday stupid, Roary hits him with the BLACK KNIFE. Vinny \"falls off the S.S. Vessel and into the ocean\" ([[roaring-knights-strike]])."
+    "slug": "black-knife",
+    "title": "The BLACK KNIFE",
+    "category": "items",
+    "subtitle": "Capital letters. Hits for the ship's honor.",
+    "infobox": {
+      "Owner": "[[roaring-knight|The Roaring Knight]]",
+      "Used on": "[[vinny]]",
+      "Effect": "Knocks him off the ship",
+      "First appearance": "[[chapter-2]]"
     },
-    {
-     "heading": "Chapter 4",
-     "body": "[[roaring-knight|The Roaring Knight]] picks it up again in the [[burger-king-boston|Burger King]] and swings at [[vinny]], who ducks behind the counter ([[roaring-knight-larper-demand]])."
-    }
-   ],
-   "trivia": [
-    "The name matches a weapon from the video game Deltarune."
-   ],
-   "related": [
-    "roaring-knight",
-    "roaring-knights-strike",
-    "roaring-knight-larper-demand"
-   ],
-   "appearances": [
-    "chapter-2",
-    "chapter-4"
-   ]
+    "lead": "**The BLACK KNIFE** is the weapon [[roaring-knight|Roary, The Roaring Knight]], uses to hit [[vinny]]. The narrator always writes it in capitals.",
+    "sections": [
+      {
+        "heading": "The strike",
+        "body": "After Vinny calls Taking Back Sunday stupid, Roary hits him with the BLACK KNIFE. Vinny \"falls off the S.S. Vessel and into the ocean\" ([[roaring-knights-strike]])."
+      },
+      {
+        "heading": "Chapter 4",
+        "body": "[[roaring-knight|The Roaring Knight]] picks it up again in the [[burger-king-boston|Burger King]] and swings at [[vinny]], who ducks behind the counter ([[roaring-knight-larper-demand]])."
+      }
+    ],
+    "trivia": [
+      "The name matches a weapon from the video game Deltarune."
+    ],
+    "related": [
+      "roaring-knight",
+      "roaring-knights-strike",
+      "roaring-knight-larper-demand"
+    ],
+    "appearances": [
+      "chapter-2",
+      "chapter-4"
+    ]
   },
   {
     "slug": "forklift",
@@ -308,10 +438,19 @@
     },
     "lead": "**The Forklift** belongs to [[garret]], who is on break in the [[backrooms]]. He tells [[vinny]] and [[tyrone]] they can use it. Vinny drives and does donuts until he hits Garret with it.",
     "sections": [
-      {"heading": "Use", "body": "Vinny grabs the keys, turns the engine on, and says \"Hell yeah, I call driving it.\" After the crash he and Tyrone \"take turns playing with the forklift instead of doing their fucking job\" ([[forklift-incident]])."}
+      {
+        "heading": "Use",
+        "body": "Vinny grabs the keys, turns the engine on, and says \"Hell yeah, I call driving it.\" After the crash he and Tyrone \"take turns playing with the forklift instead of doing their fucking job\" ([[forklift-incident]])."
+      }
     ],
-    "related": ["garret", "forklift-incident", "backrooms"],
-    "appearances": ["chapter-1"]
+    "related": [
+      "garret",
+      "forklift-incident",
+      "backrooms"
+    ],
+    "appearances": [
+      "chapter-1"
+    ]
   },
   {
     "slug": "the-fork",
@@ -326,81 +465,93 @@
     },
     "lead": "**The Fork in the Road** is a regular fork that [[vinny]] finds at a fork in the road on the way to [[claudes-castle|Claude's castle]]. \"Vinny picks up the fork and saves it for later. Who knows, maybe you'll need a fork.\"",
     "sections": [
-      {"heading": "The portal", "body": "[[claude]] says the only way to open [[the-portal|the portal]] is with \"a fork in the road\", which he has never found. Vinny produces it, and both Claude and Vinny comment on the pun. Vinny notes that he earlier got out of a pickle, and that if he is in a story \"the creator is making terrible puns\". A screwdriver meme is promised in the text, in brackets ([[opening-of-the-portal]])."},
-      {"heading": "Dark Fountain", "body": "Vinny asks whether stabbing the ground would make \"a Dark Fountain\". Claude says no: it is \"dark as shit already down here\"."}
+      {
+        "heading": "The portal",
+        "body": "[[claude]] says the only way to open [[the-portal|the portal]] is with \"a fork in the road\", which he has never found. Vinny produces it, and both Claude and Vinny comment on the pun. Vinny notes that he earlier got out of a pickle, and that if he is in a story \"the creator is making terrible puns\". A screwdriver meme is promised in the text, in brackets ([[opening-of-the-portal]])."
+      },
+      {
+        "heading": "Dark Fountain",
+        "body": "Vinny asks whether stabbing the ground would make \"a Dark Fountain\". Claude says no: it is \"dark as shit already down here\"."
+      }
     ],
-    "related": ["the-portal", "opening-of-the-portal", "claude"],
-    "appearances": ["chapter-2"]
+    "related": [
+      "the-portal",
+      "opening-of-the-portal",
+      "claude"
+    ],
+    "appearances": [
+      "chapter-2"
+    ]
   },
   {
-   "slug": "five-below-watch",
-   "title": "Vinny's 5 Below Watch",
-   "category": "items",
-   "subtitle": "Tells him when to clean the freezer.",
-   "infobox": {
-    "Owner": "[[vinny]]",
-    "Bought at": "5 Below",
-    "First appearance": "[[chapter-1]]",
-    "Reads": "\"11:28 Unc Standard Time\" ([[chapter-4]])"
-   },
-   "lead": "**Vinny's watch from 5 Below** shows him that it is time to clean the [[freezer]] in [[chapter-1]]. It is the story's only hint of what Vinny buys with a Burger King salary.",
-   "sections": [
-    {
-     "heading": "Use",
-     "body": "\"Vinny looks at his watch from 5 Below. It's time to clean the freezer.\" This leads directly to [[tyrone]]'s news about the missing Double Whoppers with Cheese and the trip into the [[backrooms]]."
+    "slug": "five-below-watch",
+    "title": "Vinny's 5 Below Watch",
+    "category": "items",
+    "subtitle": "Tells him when to clean the freezer.",
+    "infobox": {
+      "Owner": "[[vinny]]",
+      "Bought at": "5 Below",
+      "First appearance": "[[chapter-1]]",
+      "Reads": "\"11:28 Unc Standard Time\" ([[chapter-4]])"
     },
-    {
-     "heading": "Chapter 4",
-     "body": "At the register on November 2nd, 1995, Vinny looks at it and sees \"11:28 Unc Standard Time\" ([[unc-standard-time]]). Later, in front of [[flowery]], he checks it again before telling his boss that he is going on break."
-    }
-   ],
-   "related": [
-    "freezer",
-    "vinny",
-    "unc-standard-time"
-   ],
-   "appearances": [
-    "chapter-1",
-    "chapter-4"
-   ]
+    "lead": "**Vinny's watch from 5 Below** shows him that it is time to clean the [[freezer]] in [[chapter-1]]. It is the story's only hint of what Vinny buys with a Burger King salary.",
+    "sections": [
+      {
+        "heading": "Use",
+        "body": "\"Vinny looks at his watch from 5 Below. It's time to clean the freezer.\" This leads directly to [[tyrone]]'s news about the missing Double Whoppers with Cheese and the trip into the [[backrooms]]."
+      },
+      {
+        "heading": "Chapter 4",
+        "body": "At the register on November 2nd, 1995, Vinny looks at it and sees \"11:28 Unc Standard Time\" ([[unc-standard-time]]). Later, in front of [[flowery]], he checks it again before telling his boss that he is going on break."
+      }
+    ],
+    "related": [
+      "freezer",
+      "vinny",
+      "unc-standard-time"
+    ],
+    "appearances": [
+      "chapter-1",
+      "chapter-4"
+    ]
   },
   {
-   "slug": "super-smash-bros-wii-u",
-   "title": "Super Smash Bros. for the Wii U",
-   "category": "items",
-   "subtitle": "The game that decided the fate of the world.",
-   "infobox": {
-    "Type": "Video game (real)",
-    "Played by": "[[vinny]] (Greninja) and [[claude]] (Mr. Game & Watch)",
-    "Stakes": "Claude wins: Vinny frees him. Vinny wins: Claude leaves.",
-    "Winner": "Claude",
-    "First appearance": "[[chapter-2]]"
-   },
-   "lead": "**Super Smash Bros. for the Wii U** is the game [[claude]] picks to settle their bargain. The winner of [[claude-smash-match|the match]] gets his way. Claude wins, and the [[opening-of-the-portal|portal gets opened]].",
-   "sections": [
-    {
-     "heading": "Details",
-     "body": "The text includes the words \"(pause)\" where the characters' moves happen. Vinny's complaint after losing is that \"I was using the crappy controller!\" Claude answers with a long chant of \"Copium\". In [[chapter-3]], Claude whispers that Vinny's Smash main \"sucks ass\" while choking him."
+    "slug": "super-smash-bros-wii-u",
+    "title": "Super Smash Bros. for the Wii U",
+    "category": "items",
+    "subtitle": "The game that decided the fate of the world.",
+    "infobox": {
+      "Type": "Video game (real)",
+      "Played by": "[[vinny]] (Greninja) and [[claude]] (Mr. Game & Watch)",
+      "Stakes": "Claude wins: Vinny frees him. Vinny wins: Claude leaves.",
+      "Winner": "Claude",
+      "First appearance": "[[chapter-2]]"
     },
-    {
-     "heading": "Chapter 4",
-     "body": "On the [[double-whopper-chopper|Double Whopper Chopper]], [[flowery]] suggests it. [[aesop-rock]] hooks a Wii U up to the Burger King menu TVs and the three play for about three hours. Vinny plays Greninja again, Aesop picks Donkey Kong and Flowery picks Olimar. The score is Aesop 7, Flowery 21, Vinny 8. Flowery is \"just naturally good\" at the game. They later play a Nintendo 4DS version ([[nintendo-4ds]])."
-    }
-   ],
-   "related": [
-    "claude-smash-match",
-    "claude",
-    "vinny",
-    "double-whopper-chopper",
-    "flowery",
-    "nintendo-4ds",
-    "flight-of-the-double-whopper-chopper"
-   ],
-   "appearances": [
-    "chapter-2",
-    "chapter-3",
-    "chapter-4"
-   ]
+    "lead": "**Super Smash Bros. for the Wii U** is the game [[claude]] picks to settle their bargain. The winner of [[claude-smash-match|the match]] gets his way. Claude wins, and the [[opening-of-the-portal|portal gets opened]].",
+    "sections": [
+      {
+        "heading": "Details",
+        "body": "The text includes the words \"(pause)\" where the characters' moves happen. Vinny's complaint after losing is that \"I was using the crappy controller!\" Claude answers with a long chant of \"Copium\". In [[chapter-3]], Claude whispers that Vinny's Smash main \"sucks ass\" while choking him."
+      },
+      {
+        "heading": "Chapter 4",
+        "body": "On the [[double-whopper-chopper|Double Whopper Chopper]], [[flowery]] suggests it. [[aesop-rock]] hooks a Wii U up to the Burger King menu TVs and the three play for about three hours. Vinny plays Greninja again, Aesop picks Donkey Kong and Flowery picks Olimar. The score is Aesop 7, Flowery 21, Vinny 8. Flowery is \"just naturally good\" at the game. They later play a Nintendo 4DS version ([[nintendo-4ds]])."
+      }
+    ],
+    "related": [
+      "claude-smash-match",
+      "claude",
+      "vinny",
+      "double-whopper-chopper",
+      "flowery",
+      "nintendo-4ds",
+      "flight-of-the-double-whopper-chopper"
+    ],
+    "appearances": [
+      "chapter-2",
+      "chapter-3",
+      "chapter-4"
+    ]
   },
   {
     "slug": "wordle",
@@ -415,11 +566,23 @@
     },
     "lead": "**Wordle** is the word game that [[aesop-rock]] and [[del-the-funky-homosapien|Del]] failed \"miserably\" and wrote [[word-shit-diss-track|a diss track]] about. It is also the thing that [[claude]] likes, according to [[vinny]], which is enough to recruit them.",
     "sections": [
-      {"heading": "The pitch", "body": "Vinny explains that Claude is a super-AI aiming to take over the world with data centers and robots. The rappers are unmoved until Vinny adds, \"He likes Wordle.\" Del answers: \"We're in.\" ([[dunkin-alliance]])"},
-      {"heading": "In Louisiana", "body": "When the [[dunkin-alliance|Dunkin Alliance]] teleports to [[claude]], \"he is also currently playing Wordle\", which confirms what [[vinny]] told the rappers."}
+      {
+        "heading": "The pitch",
+        "body": "Vinny explains that Claude is a super-AI aiming to take over the world with data centers and robots. The rappers are unmoved until Vinny adds, \"He likes Wordle.\" Del answers: \"We're in.\" ([[dunkin-alliance]])"
+      },
+      {
+        "heading": "In Louisiana",
+        "body": "When the [[dunkin-alliance|Dunkin Alliance]] teleports to [[claude]], \"he is also currently playing Wordle\", which confirms what [[vinny]] told the rappers."
+      }
     ],
-    "related": ["word-shit-diss-track", "aesop-rock", "dunkin-alliance"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "word-shit-diss-track",
+      "aesop-rock",
+      "dunkin-alliance"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "rum-and-coke",
@@ -433,10 +596,18 @@
     },
     "lead": "**\"Rum & coke\"** is what the crew of the [[ss-vessel|S.S. Vessel]] drink while singing shanties. The narrator puts the name in quotation marks.",
     "sections": [
-      {"heading": "Effect", "body": "[[wing-ding-gaster|Gaster's]] rum \"gave him a little oogie oogie boogie shiggle wiggle and dance.\" Soon afterwards he sights land and yells that it \"CHEATED ON ME\"."}
+      {
+        "heading": "Effect",
+        "body": "[[wing-ding-gaster|Gaster's]] rum \"gave him a little oogie oogie boogie shiggle wiggle and dance.\" Soon afterwards he sights land and yells that it \"CHEATED ON ME\"."
+      }
     ],
-    "related": ["wing-ding-gaster", "ss-vessel"],
-    "appearances": ["chapter-2"]
+    "related": [
+      "wing-ding-gaster",
+      "ss-vessel"
+    ],
+    "appearances": [
+      "chapter-2"
+    ]
   },
   {
     "slug": "spyglass",
@@ -450,10 +621,18 @@
     },
     "lead": "**Captain Gaster's Spyglass** is the telescope [[wing-ding-gaster|Gaster]] uses to examine a small building on an island. Right afterwards, the [[ss-vessel|S.S. Vessel]] speeds away.",
     "sections": [
-      {"heading": "Use", "body": "\"Captain Gaster grabs his spyglass and looks through it.\" The next sentence is about the ship's \"quick escape from being extremely political\" ([[little-saint-james-detour]])."}
+      {
+        "heading": "Use",
+        "body": "\"Captain Gaster grabs his spyglass and looks through it.\" The next sentence is about the ship's \"quick escape from being extremely political\" ([[little-saint-james-detour]])."
+      }
     ],
-    "related": ["little-saint-james-island", "little-saint-james-detour"],
-    "appearances": ["chapter-2"]
+    "related": [
+      "little-saint-james-island",
+      "little-saint-james-detour"
+    ],
+    "appearances": [
+      "chapter-2"
+    ]
   },
   {
     "slug": "pretzel-bun-baconator",
@@ -468,229 +647,265 @@
     },
     "lead": "**The Pretzel-Bun Baconator** is the Wendy's sandwich that [[random-customer|a customer]] tries to order at the wrong restaurant. [[vinny]] says, \"Sir, this is a Burger King.\" \"So?\" \"That's Wendy's thing.\"",
     "sections": [
-      {"heading": "Outcome", "body": "The customer asks Vinny to pick something. Vinny suggests a [[double-whopper-with-cheese|Double Whopper with Cheese]]. The customer leaves, saying that \"you guys don't have what I want\"."}
+      {
+        "heading": "Outcome",
+        "body": "The customer asks Vinny to pick something. Vinny suggests a [[double-whopper-with-cheese|Double Whopper with Cheese]]. The customer leaves, saying that \"you guys don't have what I want\"."
+      }
     ],
-    "related": ["random-customer", "double-whopper-with-cheese"],
-    "appearances": ["chapter-1"]
+    "related": [
+      "random-customer",
+      "double-whopper-with-cheese"
+    ],
+    "appearances": [
+      "chapter-1"
+    ]
   },
   {
-   "slug": "evil-gang",
-   "title": "The E.V.I.L. Gang",
-   "category": "factions",
-   "subtitle": "Every Villain is Lemons.",
-   "infobox": {
-    "Stands for": "Every Villain is Lemons",
-    "Leader": "[[man-ray]]",
-    "Known members": "[[the-dirty-bubble]], [[barnacle-man]], [[bronny-james]], [[hank-schrader]]",
-    "Base": "The E.V.I.L. Base",
-    "First appearance": "[[chapter-5]]"
-   },
-   "lead": "**The E.V.I.L. (Every Villain is Lemons) Gang** is [[man-ray]]'s crew. Its name is spelled out in [[chapter-5]] as it walks out of [[dr-house|Dr. House's]] house, and it is also in [[chapter-6]].",
-   "sections": [
-    {
-     "heading": "In the story",
-     "body": "The gang frees Man Ray from the tartar sauce ([[release-of-man-ray]]), is moved into [[cringe-universe|the Cringe Universe]] by the Don't Care stone, defeats the army, and finds the tomb ([[finding-elon-mushs-tomb]]). In 1995 it fights [[vinny]]'s party in [[trenton|Trenton]] and flies back to the E.V.I.L. Base, \"even though they can literally fucking teleport\"."
+    "slug": "evil-gang",
+    "title": "The E.V.I.L. Gang",
+    "category": "factions",
+    "subtitle": "Every Villain is Lemons.",
+    "infobox": {
+      "Stands for": "Every Villain is Lemons",
+      "Leader": "[[man-ray]]",
+      "Known members": "[[the-dirty-bubble]], [[barnacle-man]], [[bronny-james]], [[hank-schrader]]",
+      "Base": "The E.V.I.L. Base",
+      "First appearance": "[[chapter-5]]"
     },
-    {
-     "heading": "Members",
-     "body": "- [[man-ray]]\n- [[the-dirty-bubble|The Dirty Bubble]]\n- [[barnacle-man]]\n- [[bronny-james]]\n- [[hank-schrader]]\n\nHouse is not a member."
-    }
-   ],
-   "related": [
-    "man-ray",
-    "man-ray-empire",
-    "the-dirty-bubble",
-    "barnacle-man",
-    "bronny-james",
-    "hank-schrader"
-   ],
-   "appearances": [
-    "chapter-5",
-    "chapter-6"
-   ]
+    "lead": "**The E.V.I.L. (Every Villain is Lemons) Gang** is [[man-ray]]'s crew. Its name is spelled out in [[chapter-5]] as it walks out of [[dr-house|Dr. House's]] house, and it is also in [[chapter-6]].",
+    "sections": [
+      {
+        "heading": "In the story",
+        "body": "The gang frees Man Ray from the tartar sauce ([[release-of-man-ray]]), is moved into [[cringe-universe|the Cringe Universe]] by the Don't Care stone, defeats the army, and finds the tomb ([[finding-elon-mushs-tomb]]). In 1995 it fights [[vinny]]'s party in [[trenton|Trenton]] and flies back to the E.V.I.L. Base, \"even though they can literally fucking teleport\"."
+      },
+      {
+        "heading": "Members",
+        "body": "- [[man-ray]]\n- [[the-dirty-bubble|The Dirty Bubble]]\n- [[barnacle-man]]\n- [[bronny-james]]\n- [[hank-schrader]]\n\nHouse is not a member."
+      },
+      {
+        "heading": "Chapter 6 and the game",
+        "body": "At the [[evil-base]] the gang guards the throne. [[bronny-james]], [[hank-schrader]] and [[barnacle-man]] fight in the brawl. In [[the-hockey-game]] the team is Man Ray (captain), Barnacle Man, [[the-dirty-bubble]] (goalie), Hank Schrader and Bronny James. The Dirty Bubble is popped, and the team loses 4-3."
+      }
+    ],
+    "related": [
+      "man-ray",
+      "man-ray-empire",
+      "the-dirty-bubble",
+      "barnacle-man",
+      "bronny-james",
+      "hank-schrader",
+      "evil-base",
+      "the-hockey-game",
+      "jersey-devils"
+    ],
+    "appearances": [
+      "chapter-5",
+      "chapter-6"
+    ]
   },
   {
-   "slug": "man-ray-empire",
-   "title": "The Man Ray Empire",
-   "category": "factions",
-   "subtitle": "Join and receive ratio.",
-   "infobox": {
-    "Emperor": "[[man-ray]]",
-    "Territory": "[[jersey-system|The Jersey System]] (claimed)",
-    "Core": "[[evil-gang|The E.V.I.L. Gang]]",
-    "Offer": "Ratio, care, Ws, cures, no cringe",
-    "Announced": "November 4th, 1995",
-    "First appearance": "[[chapter-6]]"
-   },
-   "lead": "**The Man Ray Empire** is the realm [[man-ray]] announces to the people of [[jersey-system|the Jersey System]] in [[chapter-6]]: \"If you join the Man Ray Empire, I will grant you ratio.\"",
-   "sections": [
-    {
-     "heading": "The offer",
-     "body": "\"I will care, will ask, give you Ws, cure you, and will not cringe at you all.\" The promises echo the names of the [[ratio-stones|Ratio Stones]] in reverse. His plan for the empire's laws is \"order into my bidding\", and everyone in it, he says, will have ratio, including [[mr-ant-tenna|Anthony Tenna]]."
+    "slug": "man-ray-empire",
+    "title": "The Man Ray Empire",
+    "category": "factions",
+    "subtitle": "Join and receive ratio.",
+    "infobox": {
+      "Emperor": "[[man-ray]]",
+      "Territory": "[[jersey-system|The Jersey System]] (claimed)",
+      "Core": "[[evil-gang|The E.V.I.L. Gang]]",
+      "Offer": "Ratio, care, Ws, cures, no cringe",
+      "Announced": "November 4th, 1995",
+      "First appearance": "[[chapter-6]]"
     },
-    {
-     "heading": "The Manreign",
-     "body": "The period of his rule is called [[the-manreign|The Manreign]]."
-    }
-   ],
-   "related": [
-    "man-ray",
-    "the-manreign",
-    "evil-gang",
-    "jersey-system"
-   ],
-   "appearances": [
-    "chapter-6"
-   ]
+    "lead": "**The Man Ray Empire** is the realm [[man-ray]] announces to the people of [[jersey-system|the Jersey System]] in [[chapter-6]]: \"If you join the Man Ray Empire, I will grant you ratio.\"",
+    "sections": [
+      {
+        "heading": "The offer",
+        "body": "\"I will care, will ask, give you Ws, cure you, and will not cringe at you all.\" The promises echo the names of the [[ratio-stones|Ratio Stones]] in reverse. His plan for the empire's laws is \"order into my bidding\", and everyone in it, he says, will have ratio, including [[mr-ant-tenna|Anthony Tenna]]."
+      },
+      {
+        "heading": "The Manreign",
+        "body": "The period of his rule is called [[the-manreign|The Manreign]]."
+      },
+      {
+        "heading": "After the Debate Night Fight",
+        "body": "After the fight, \"the entirety of the Jersey System is now ruled over by Man Ray\". A commercial on the TV in the bar shows Man Ray and Shaq: \"Even Shaq wants you to join the Man Ray Empire. So join now in ratio.\" Soldiers of the Empire help defend the throne room ([[storming-of-the-evil-base]]). The Empire ends when Man Ray loses the hockey game and joins the Vigorous IV ([[man-ray-joins-the-vigorous-v]])."
+      }
+    ],
+    "related": [
+      "man-ray",
+      "the-manreign",
+      "evil-gang",
+      "jersey-system",
+      "storming-of-the-evil-base",
+      "man-ray-joins-the-vigorous-v",
+      "jersey-rebellion"
+    ],
+    "appearances": [
+      "chapter-6"
+    ]
   },
   {
-   "slug": "ratio-stones",
-   "title": "The Ratio Stones",
-   "category": "items",
-   "subtitle": "Six stones. Stronger than the Infinity Stones, because of the ratio.",
-   "infobox": {
-    "Number": "6",
-    "Wielder": "[[man-ray]] (all six, from November 4th, 1992)",
-    "Previously held": "[[kobe-bryant]] (four)",
-    "Effect of all six": "\"All of the Ratio in the Universe\"",
-    "Worn on": "A gauntlet",
-    "First appearance": "[[chapter-5]]"
-   },
-   "lead": "**The Ratio Stones** are six stones like the Infinity Stones, \"only stronger because of their ratio\". With all of them, you can \"snap your fingers and get all of the Ratio in the Universe\", which makes you theoretically unstoppable. [[man-ray]] gathers them in [[chapter-5]].",
-   "sections": [
-    {
-     "heading": "The six",
-     "body": "- **The L stone**, yellow: makes opponents more likely to take an L.\n- **The Didn't Ask stone**, green: humiliates the opponent, destroys their confidence on sight, and rewinds time by 13 seconds.\n- **The Cringe stone**: gives great cringe power. Found in [[cringe-universe|the Cringe Universe]], in [[elon-mush|Elon Mush's]] tomb.\n- **The Skill Issue stone**: takes skills away from the opponent.\n- **The Don't Care stone**: gives the bearer a heart \"black as coal\" and a major confidence boost, and can teleport the bearer and their team anywhere, \"because the stone doesn't care about physics\".\n- **The CURSE OF THE NILE stone**: curses the opponent with the Curse of the Nile, and with many other curses if the bearer also holds the Cringe stone."
+    "slug": "ratio-stones",
+    "title": "The Ratio Stones",
+    "category": "items",
+    "subtitle": "Six stones. Stronger than the Infinity Stones, because of the ratio.",
+    "infobox": {
+      "Number": "6",
+      "Wielder": "[[man-ray]] (all six, from November 4th, 1992)",
+      "Previously held": "[[kobe-bryant]] (four)",
+      "Effect of all six": "\"All of the Ratio in the Universe\"",
+      "Worn on": "A gauntlet",
+      "First appearance": "[[chapter-5]]"
     },
-    {
-     "heading": "Who held them",
-     "body": "[[hank-schrader]] finds the Don't Care stone in the [[dunder-mifflin|Dunder Mifflin Galaxy]]. Man Ray finds the Cringe stone in the tomb. [[kobe-bryant]] holds the other four there. Man Ray, with the Don't Care and the Cringe stones, takes all four from Kobe ([[battle-for-the-ratio-stones]]). Kobe's four (L + Didn't ask + Skill Issue + CURSE OF THE NILE) lose to \"Don't Care + Cringe\"."
-    }
-   ],
-   "related": [
-    "man-ray",
-    "kobe-bryant",
-    "cringe-universe",
-    "tomb-of-elon-mush",
-    "battle-for-the-ratio-stones",
-    "hank-schrader"
-   ],
-   "appearances": [
-    "chapter-5",
-    "chapter-6"
-   ]
+    "lead": "**The Ratio Stones** are six stones like the Infinity Stones, \"only stronger because of their ratio\". With all of them, you can \"snap your fingers and get all of the Ratio in the Universe\", which makes you theoretically unstoppable. [[man-ray]] gathers them in [[chapter-5]].",
+    "sections": [
+      {
+        "heading": "The six",
+        "body": "- **The L stone**, yellow: makes opponents more likely to take an L.\n- **The Didn't Ask stone**, green: humiliates the opponent, destroys their confidence on sight, and rewinds time by 13 seconds.\n- **The Cringe stone**, purple: gives great cringe power. Found in [[cringe-universe|the Cringe Universe]], in [[elon-mush|Elon Mush's]] tomb.\n- **The Skill Issue stone**, blue: takes skills away from the opponent.\n- **The Don't Care stone**, orange: gives the bearer a heart \"black as coal\" and a major confidence boost, and can teleport the bearer and their team anywhere, \"because the stone doesn't care about physics\".\n- **The CURSE OF THE NILE stone**, red: curses the opponent with the Curse of the Nile, and with many other curses if the bearer also holds the Cringe stone."
+      },
+      {
+        "heading": "Who held them",
+        "body": "[[hank-schrader]] finds the Don't Care stone in the [[dunder-mifflin|Dunder Mifflin Galaxy]]. Man Ray finds the Cringe stone in the tomb. [[kobe-bryant]] holds the other four there. Man Ray, with the Don't Care and the Cringe stones, takes all four from Kobe ([[battle-for-the-ratio-stones]]). Kobe's four (L + Didn't ask + Skill Issue + CURSE OF THE NILE) lose to \"Don't Care + Cringe\"."
+      },
+      {
+        "heading": "In Chapter 6 and 7",
+        "body": "Man Ray uses them to destroy the Debate center, to fire the L + Cringe + Ratio beam, and then a full Ratio beam with all six that ratios [[boe-jiden]] out of existence ([[debate-night-fight]]). He teleports everyone with the Don't Care stone, and calls out \"L + Didn't Ask + Don't Care + Cringe + Skill Issue + CURSE OF THE NILE!!!!!!\" as he does. In the throne room he pauses everyone with the Didn't Ask stone. In [[chapter-7]] he holds [[earth]] and [[garth]] apart with three of them in one hand, then sends Garth home with the Don't Care and Cringe stones ([[mfdoomsday]]). A commentator says he \"has the Skill Issue stone\" at the hockey game."
+      }
+    ],
+    "related": [
+      "man-ray",
+      "kobe-bryant",
+      "cringe-universe",
+      "tomb-of-elon-mush",
+      "battle-for-the-ratio-stones",
+      "hank-schrader",
+      "debate-night-fight",
+      "mfdoomsday",
+      "the-hockey-game"
+    ],
+    "appearances": [
+      "chapter-5",
+      "chapter-6",
+      "chapter-7"
+    ]
   },
   {
-   "slug": "double-whopper-chopper",
-   "title": "The Double Whopper Chopper",
-   "category": "items",
-   "subtitle": "A helicopter shaped like a burger that does lightspeed.",
-   "infobox": {
-    "Type": "Helicopter that can fly at lightspeed in space",
-    "Shape": "A Double Whopper with Cheese",
-    "Interior": "Bigger on the inside; contains a Burger King",
-    "Owner": "[[burger-king-boston|The Burger King]]",
-    "Previous use": "May 8th, 1992 (a delivery tipped an extra 20 dollars)",
-    "First appearance": "[[chapter-4]]"
-   },
-   "lead": "**The Double Whopper Chopper** is the Burger King's helicopter, \"shaped like a Double Whopper with Cheese\". [[vinny]] says it has been used \"only once in the history of Burger King\", on May 8th, 1992, when someone tipped an extra 20 bucks for a delivery.",
-   "sections": [
-    {
-     "heading": "The trip",
-     "body": "In [[chapter-4]] Vinny, [[flowery]] and [[aesop-rock]] take it from [[boston]] \"into space\", with Vinny setting the autopilot for two days to [[jersey-system|the Jersey System]]. The inside is bigger than the outside and has its own Burger King, with the menu TVs on which they play [[super-smash-bros-wii-u|Smash]]. The Burger King inside is \"completely trashed\" when they wake up, and the Chopper lands in [[trenton|Trenton]] ([[flight-of-the-double-whopper-chopper]])."
-    }
-   ],
-   "related": [
-    "burger-king-boston",
-    "flight-of-the-double-whopper-chopper",
-    "trenton",
-    "double-whopper-with-cheese"
-   ],
-   "appearances": [
-    "chapter-4"
-   ]
+    "slug": "double-whopper-chopper",
+    "title": "The Double Whopper Chopper",
+    "category": "items",
+    "subtitle": "A helicopter shaped like a burger that does lightspeed.",
+    "infobox": {
+      "Type": "Helicopter that can fly at lightspeed in space",
+      "Shape": "A Double Whopper with Cheese",
+      "Interior": "Bigger on the inside; contains a Burger King",
+      "Owner": "[[burger-king-boston|The Burger King]]",
+      "Previous use": "May 8th, 1992 (a delivery tipped an extra 20 dollars)",
+      "First appearance": "[[chapter-4]]"
+    },
+    "lead": "**The Double Whopper Chopper** is the Burger King's helicopter, \"shaped like a Double Whopper with Cheese\". [[vinny]] says it has been used \"only once in the history of Burger King\", on May 8th, 1992, when someone tipped an extra 20 bucks for a delivery.",
+    "sections": [
+      {
+        "heading": "The trip",
+        "body": "In [[chapter-4]] Vinny, [[flowery]] and [[aesop-rock]] take it from [[boston]] \"into space\", with Vinny setting the autopilot for two days to [[jersey-system|the Jersey System]]. The inside is bigger than the outside and has its own Burger King, with the menu TVs on which they play [[super-smash-bros-wii-u|Smash]]. The Burger King inside is \"completely trashed\" when they wake up, and the Chopper lands in [[trenton|Trenton]] ([[flight-of-the-double-whopper-chopper]])."
+      },
+      {
+        "heading": "The repair shop",
+        "body": "After the Debate Night Fight, [[vinny]], [[flowery]] and [[aesop-rock]] fly back to Garth in the Chopper. It is then \"still in the repair shop\", and Vinny says \"We need a new ship.\" It is replaced by the [[vvss-5000]] ([[building-of-the-vvss-5000]])."
+      }
+    ],
+    "related": [
+      "burger-king-boston",
+      "flight-of-the-double-whopper-chopper",
+      "trenton",
+      "double-whopper-with-cheese",
+      "vvss-5000"
+    ],
+    "appearances": [
+      "chapter-4",
+      "chapter-6"
+    ]
   },
   {
-   "slug": "nintendo-4ds",
-   "title": "The Nintendo 4DS",
-   "category": "items",
-   "subtitle": "The Nintendo 3DS, but better.",
-   "infobox": {
-    "Type": "Handheld console (fictional)",
-    "Owned by": "[[vinny]], [[flowery]], [[aesop-rock]]",
-    "Used for": "StreetPass; Super Smash Bros. for the Nintendo 4DS",
-    "First appearance": "[[chapter-4]]"
-   },
-   "lead": "**The Nintendo 4DS** is \"like the Nintendo 3DS but better\". Vinny, Flowery and Aesop each have one on the [[double-whopper-chopper|Double Whopper Chopper]].",
-   "sections": [
-    {
-     "heading": "In the story",
-     "body": "Between two days of doomscrolling, gambling and football, they \"do streetpass with their Nintendo 4DS's\" and play \"a lot of Super Smash Bros. for the Nintendo 4DS together too\". The hours of [[super-smash-bros-wii-u|Smash for the Wii U]] are a separate session."
-    }
-   ],
-   "related": [
-    "double-whopper-chopper",
-    "super-smash-bros-wii-u"
-   ],
-   "appearances": [
-    "chapter-4"
-   ]
+    "slug": "nintendo-4ds",
+    "title": "The Nintendo 4DS",
+    "category": "items",
+    "subtitle": "The Nintendo 3DS, but better.",
+    "infobox": {
+      "Type": "Handheld console (fictional)",
+      "Owned by": "[[vinny]], [[flowery]], [[aesop-rock]]",
+      "Used for": "StreetPass; Super Smash Bros. for the Nintendo 4DS",
+      "First appearance": "[[chapter-4]]"
+    },
+    "lead": "**The Nintendo 4DS** is \"like the Nintendo 3DS but better\". Vinny, Flowery and Aesop each have one on the [[double-whopper-chopper|Double Whopper Chopper]].",
+    "sections": [
+      {
+        "heading": "In the story",
+        "body": "Between two days of doomscrolling, gambling and football, they \"do streetpass with their Nintendo 4DS's\" and play \"a lot of Super Smash Bros. for the Nintendo 4DS together too\". The hours of [[super-smash-bros-wii-u|Smash for the Wii U]] are a separate session."
+      }
+    ],
+    "related": [
+      "double-whopper-chopper",
+      "super-smash-bros-wii-u"
+    ],
+    "appearances": [
+      "chapter-4"
+    ]
   },
   {
-   "slug": "highest-weed",
-   "title": "The Highest Weed",
-   "category": "items",
-   "subtitle": "Lost before the first good inhale. A side-quest.",
-   "infobox": {
-    "Owner (lost)": "[[flowery]]",
-    "Last seen": "[[planet-patrick|Planet Patrick]], [[uniontown-system|Uniontown System]]",
-    "Status": "Lost; side-quest \"unlocked\"",
-    "First appearance": "[[chapter-4]]"
-   },
-   "lead": "**The Highest Weed** is the highest quality of weed in the story, and Flowery lost it on [[planet-patrick|Planet Patrick]]. In [[chapter-4]] he tells [[vinny]] about it as they pass the [[uniontown-system|Uniontown System]].",
-   "sections": [
-    {
-     "heading": "The side-quest",
-     "body": "Vinny promises that \"maybe after this whole Jersey System thing, we can go find the Highest Weed. Then you can finally smoke it after all this time.\" Flowery: \"New side-quest unlocked.\" (a text box)"
-    }
-   ],
-   "related": [
-    "flowery",
-    "planet-patrick",
-    "uniontown-system"
-   ],
-   "appearances": [
-    "chapter-4"
-   ]
+    "slug": "highest-weed",
+    "title": "The Highest Weed",
+    "category": "items",
+    "subtitle": "Lost before the first good inhale. A side-quest.",
+    "infobox": {
+      "Owner (lost)": "[[flowery]]",
+      "Last seen": "[[planet-patrick|Planet Patrick]], [[uniontown-system|Uniontown System]]",
+      "Status": "Lost; side-quest \"unlocked\"",
+      "First appearance": "[[chapter-4]]"
+    },
+    "lead": "**The Highest Weed** is the highest quality of weed in the story, and Flowery lost it on [[planet-patrick|Planet Patrick]]. In [[chapter-4]] he tells [[vinny]] about it as they pass the [[uniontown-system|Uniontown System]].",
+    "sections": [
+      {
+        "heading": "The side-quest",
+        "body": "Vinny promises that \"maybe after this whole Jersey System thing, we can go find the Highest Weed. Then you can finally smoke it after all this time.\" Flowery: \"New side-quest unlocked.\" (a text box)"
+      }
+    ],
+    "related": [
+      "flowery",
+      "planet-patrick",
+      "uniontown-system"
+    ],
+    "appearances": [
+      "chapter-4"
+    ]
   },
   {
-   "slug": "frozen-tartar-sauce-mold",
-   "title": "The Frozen Tartar Sauce Mold",
-   "category": "items",
-   "subtitle": "Man Ray's prison, 1989 to 1992.",
-   "infobox": {
-    "Prisoner": "[[man-ray]]",
-    "Made by": "[[william-livingston]] and Mr Beast",
-    "Kept": "In the basement of [[dr-house|House's]] house on [[planet-house|Planet House]]",
-    "Opened by": "[[barnacle-man]]'s \"Unfreeze\" lever",
-    "Second prisoner": "[[dr-house]]",
-    "First appearance": "[[chapter-5]]"
-   },
-   "lead": "**The frozen tartar sauce mold** is where William Livingston and Mr Beast trapped [[man-ray]] after he tried to take over the [[uniontown-system|Uniontown System]] in 1989. It has an \"Unfreeze\" lever and melts when it is pulled.",
-   "sections": [
-    {
-     "heading": "In the story",
-     "body": "Man Ray calls it \"this disgusting prison\" after three years. When the [[evil-gang|E.V.I.L. Gang]] leaves, they use it to imprison [[dr-house]] \"under House's house\", which is destroyed ([[release-of-man-ray]])."
-    }
-   ],
-   "related": [
-    "man-ray",
-    "dr-house",
-    "planet-house",
-    "release-of-man-ray"
-   ],
-   "appearances": [
-    "chapter-5"
-   ]
+    "slug": "frozen-tartar-sauce-mold",
+    "title": "The Frozen Tartar Sauce Mold",
+    "category": "items",
+    "subtitle": "Man Ray's prison, 1989 to 1992.",
+    "infobox": {
+      "Prisoner": "[[man-ray]]",
+      "Made by": "[[william-livingston]] and Mr Beast",
+      "Kept": "In the basement of [[dr-house|House's]] house on [[planet-house|Planet House]]",
+      "Opened by": "[[barnacle-man]]'s \"Unfreeze\" lever",
+      "Second prisoner": "[[dr-house]]",
+      "First appearance": "[[chapter-5]]"
+    },
+    "lead": "**The frozen tartar sauce mold** is where William Livingston and Mr Beast trapped [[man-ray]] after he tried to take over the [[uniontown-system|Uniontown System]] in 1989. It has an \"Unfreeze\" lever and melts when it is pulled.",
+    "sections": [
+      {
+        "heading": "In the story",
+        "body": "Man Ray calls it \"this disgusting prison\" after three years. When the [[evil-gang|E.V.I.L. Gang]] leaves, they use it to imprison [[dr-house]] \"under House's house\", which is destroyed ([[release-of-man-ray]])."
+      }
+    ],
+    "related": [
+      "man-ray",
+      "dr-house",
+      "planet-house",
+      "release-of-man-ray"
+    ],
+    "appearances": [
+      "chapter-5"
+    ]
   }
 ]

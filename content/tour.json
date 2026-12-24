@@ -92,10 +92,15 @@
     "louisiana":                    { "kind": "region",   "parent": "united-states-of-america" },
     "ss-vessel":                    { "kind": "poi",      "parent": "little-saint-james-sea", "inside": true },
     "jersey-system":                { "kind": "system",   "parent": "multiverse",
-                                      "note": "The spin-off's Jersey System. Whether it is the MASTER FILE's New Jersey System is not said." },
+                                      "note": "The spin-off's Jersey System. At the end of its Chapter 6 it is renamed the New Jersey System, the MASTER FILE's name for it." },
     "planet-house":                 { "kind": "planet",   "parent": "jersey-system" },
     "trenton":                      { "kind": "poi",      "parent": "jersey-system" },
     "chapter-5-season-1-fortnite-map": { "kind": "poi",   "parent": "jersey-system" },
+    "evil-base":                    { "kind": "poi",      "parent": "jersey-system", "inside": true },
+    "prudential-center":            { "kind": "poi",      "parent": "jersey-system", "inside": true,
+                                      "note": "On Planet Newark." },
+    "new-york-city-garth":          { "kind": "poi",      "parent": "united-states-of-america" },
+    "israel":                       { "kind": "region",   "parent": "garth" },
     "cringe-universe":              { "kind": "universe", "parent": "multiverse" },
     "tomb-of-elon-mush":            { "kind": "poi",      "parent": "cringe-universe", "inside": true }
   },
@@ -234,6 +239,12 @@
     "teov-broadcast":            "trenton",
     "teov-boe":                  "trenton",
     "teov-debate":               "chapter-5-season-1-fortnite-map",
+    "teov-debate-fight":         "chapter-5-season-1-fortnite-map",
+    "teov-rebellion":            "evil-base",
+    "teov-hockey":               "prudential-center",
+    "teov-new-jersey":           "prudential-center",
+    "teov-mfdoomsday":           "new-york-city-garth",
+    "teov-verity":               "israel",
     "teov-final-battle":         "kanye-system"
   }
 }

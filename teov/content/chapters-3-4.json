@@ -1,52 +1,52 @@
 [
   {
-   "slug": "john-freedom",
-   "title": "John Freedom",
-   "category": "characters",
-   "subtitle": "Leader of the United Homies of America. Running for president in 2040.",
-   "infobox": {
-    "Role": "Leader, [[united-homies-of-america|The United Homies of America]]",
-    "Known as": "A U.S. based YouTuber and livestreamer with a strong patriotic theme",
-    "Base": "[[bucees-hq|Buc-ee's HQ]], [[austin-texas|Austin, Texas]]",
-    "Vehicle": "[[uha-ford-f150|The UHA Ford-F150]]",
-    "Languages": "English, [[aesopian|Aesopian]]",
-    "Future": "Will run for president in the year 2040",
-    "First appearance": "[[chapter-3]]"
-   },
-   "lead": "**John Freedom** is the leader of [[united-homies-of-america|The United Homies of America]]. The narrator calls him \"the freedom America needs to help the Dunkin Alliance\". He trains [[vinny]]'s team in [[ways-of-freedom|the ways of Freedom]] over three months on the road.",
-   "sections": [
-    {
-     "heading": "Entrance",
-     "body": "He arrives to a shout of \"BY THE SHEER POWER OF FREEDOM!!!!\", a screeching bald eagle, gunshots and a waving American flag, walking down a flight of stairs with his homies. He asks why the visitors have come to \"this AMERICAN home, freedom lovers\"."
+    "slug": "john-freedom",
+    "title": "John Freedom",
+    "category": "characters",
+    "subtitle": "Leader of the United Homies of America. Running for president in 2040.",
+    "infobox": {
+      "Role": "Leader, [[united-homies-of-america|The United Homies of America]]",
+      "Known as": "A U.S. based YouTuber and livestreamer with a strong patriotic theme",
+      "Base": "[[bucees-hq|Buc-ee's HQ]], [[austin-texas|Austin, Texas]]",
+      "Vehicle": "[[uha-ford-f150|The UHA Ford-F150]]",
+      "Languages": "English, [[aesopian|Aesopian]]",
+      "Future": "Will run for president in the year 2040",
+      "First appearance": "[[chapter-3]]"
     },
-    {
-     "heading": "Speaking Aesopian",
-     "body": "When [[aesop-rock]] says \"Technology. Now that is a powerful cat. You can get a robot limb for your blown off limb\", John understands at once: \"Oh shit, Claude has returned?\" He is the only other known speaker of [[aesopian|Aesopian]]. His explanation: \"Freedom is the only thing you need.\""
-    },
-    {
-     "heading": "The road trip",
-     "body": "John drives everyone down Route 66 in the [[uha-ford-f150|Ford-F150]] ([[freedom-road-trip]]). On October 28th he drops the Alliance in [[louisiana|Louisiana]], says \"Your buddy John Freedom will always be here for America, folks\", apologizes for [[uncle-sam]] (\"he's a little TOO American\"), and tells [[will-vella|the Bagel Man]] he will see them in the [[dunder-mifflin|Dunder Mifflin Galaxy]]. Then he pushes a button and the truck floats straight up."
-    },
-    {
-     "heading": "Chapter 4",
-     "body": "[[vinny]], [[flowery]] and [[aesop-rock]] debate on the way to the Jersey System who would make a better president, John Freedom or Flowery. John is not there."
+    "lead": "**John Freedom** is the leader of [[united-homies-of-america|The United Homies of America]]. The narrator calls him \"the freedom America needs to help the Dunkin Alliance\". He trains [[vinny]]'s team in [[ways-of-freedom|the ways of Freedom]] over three months on the road.",
+    "sections": [
+      {
+        "heading": "Entrance",
+        "body": "He arrives to a shout of \"BY THE SHEER POWER OF FREEDOM!!!!\", a screeching bald eagle, gunshots and a waving American flag, walking down a flight of stairs with his homies. He asks why the visitors have come to \"this AMERICAN home, freedom lovers\"."
+      },
+      {
+        "heading": "Speaking Aesopian",
+        "body": "When [[aesop-rock]] says \"Technology. Now that is a powerful cat. You can get a robot limb for your blown off limb\", John understands at once: \"Oh shit, Claude has returned?\" He is the only other known speaker of [[aesopian|Aesopian]]. His explanation: \"Freedom is the only thing you need.\""
+      },
+      {
+        "heading": "The road trip",
+        "body": "John drives everyone down Route 66 in the [[uha-ford-f150|Ford-F150]] ([[freedom-road-trip]]). On October 28th he drops the Alliance in [[louisiana|Louisiana]], says \"Your buddy John Freedom will always be here for America, folks\", apologizes for [[uncle-sam]] (\"he's a little TOO American\"), and tells [[will-vella|the Bagel Man]] he will see them in the [[dunder-mifflin|Dunder Mifflin Galaxy]]. Then he pushes a button and the truck floats straight up."
+      },
+      {
+        "heading": "Chapter 4",
+        "body": "[[vinny]], [[flowery]] and [[aesop-rock]] debate on the way to the Jersey System who would make a better president, John Freedom or Flowery. John is not there."
+      }
+    ],
+    "related": [
+      "united-homies-of-america",
+      "ways-of-freedom",
+      "uha-ford-f150",
+      "aesopian",
+      "freedom-road-trip"
+    ],
+    "appearances": [
+      "chapter-3",
+      "chapter-4"
+    ],
+    "quote": {
+      "text": "WE WILL SAVE AMERICA NO MATTER THE COST!!!",
+      "by": "John Freedom, [[chapter-3]]"
     }
-   ],
-   "related": [
-    "united-homies-of-america",
-    "ways-of-freedom",
-    "uha-ford-f150",
-    "aesopian",
-    "freedom-road-trip"
-   ],
-   "appearances": [
-    "chapter-3",
-    "chapter-4"
-   ],
-   "quote": {
-    "text": "WE WILL SAVE AMERICA NO MATTER THE COST!!!",
-    "by": "John Freedom, [[chapter-3]]"
-   }
   },
   {
     "slug": "bucee",
@@ -62,10 +62,19 @@
     },
     "lead": "**Bucee** is a member of [[united-homies-of-america|The United Homies of America]], introduced as \"the master of Oil-Bending. Famous for his briskets being on the board.\" The headquarters of the team carries his name: [[bucees-hq|Buc-ee's HQ]].",
     "sections": [
-      {"heading": "In the story", "body": "Bucee walks down the stairs with [[john-freedom]] and the other homies and rides along on the [[freedom-road-trip|three-month road trip]]. He has no lines so far."}
+      {
+        "heading": "In the story",
+        "body": "Bucee walks down the stairs with [[john-freedom]] and the other homies and rides along on the [[freedom-road-trip|three-month road trip]]. He has no lines so far."
+      }
     ],
-    "related": ["united-homies-of-america", "bucees-hq", "john-freedom"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "united-homies-of-america",
+      "bucees-hq",
+      "john-freedom"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "kilroy",
@@ -80,10 +89,19 @@
     },
     "lead": "**Kilroy** is a member of [[united-homies-of-america|The United Homies of America]]: \"a WWII Veteran. Knows the ways of being free.\"",
     "sections": [
-      {"heading": "In the story", "body": "Kilroy is the homie who brings up [[will-vella]]'s other business: \"We already know about the plan to find your arch nemesis, the [[macbook-charger|MacBook Charger]].\" So the UHA knew Will before the [[dunkin-alliance|Dunkin Alliance]] did."}
+      {
+        "heading": "In the story",
+        "body": "Kilroy is the homie who brings up [[will-vella]]'s other business: \"We already know about the plan to find your arch nemesis, the [[macbook-charger|MacBook Charger]].\" So the UHA knew Will before the [[dunkin-alliance|Dunkin Alliance]] did."
+      }
     ],
-    "related": ["united-homies-of-america", "macbook-charger", "will-vella"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "united-homies-of-america",
+      "macbook-charger",
+      "will-vella"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "uncle-sam",
@@ -97,10 +115,18 @@
     },
     "lead": "**Uncle Sam** is a member of [[united-homies-of-america|The United Homies of America]]. His roster line reads: \"He wants YOU to fight for Israel.\"",
     "sections": [
-      {"heading": "In the story", "body": "When [[john-freedom]] tells the Alliance he will always be here for America, Uncle Sam screams \"AND ISRAEL!!!\" John whispers an apology: \"Sorry about that, he's a little TOO American.\""}
+      {
+        "heading": "In the story",
+        "body": "When [[john-freedom]] tells the Alliance he will always be here for America, Uncle Sam screams \"AND ISRAEL!!!\" John whispers an apology: \"Sorry about that, he's a little TOO American.\""
+      }
     ],
-    "related": ["united-homies-of-america", "john-freedom"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "united-homies-of-america",
+      "john-freedom"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "scott-the-woz",
@@ -115,17 +141,33 @@
     },
     "lead": "**Scott the Woz** appears on screen in the YouTube tutorial \"How to use the 2-time 2-fingered Teleportation Technique\". He explains [[two-time-teleportation|the technique]], demonstrates it by fading out and back into the chair next to him, and asks viewers to buy a copy of [[wii-play|Wii Play]].",
     "sections": [
-      {"heading": "The tutorial", "body": "\"You see, you just put a peace sign and think of where you want to go, and you instantly teleport there. But you can only use it twice, ok? Twice. Why? Because I put a limit on it. Why? I don't know, sue me. I should stop ending sentences with that.\" He notes that he just spent one of his own two teleports on the demonstration, a secret he could have kept."},
-      {"heading": "Played twice", "body": "[[del-the-funky-homosapien|Del]] was not paying attention, so Will plays the whole video again. The story prints the full tutorial a second time."}
+      {
+        "heading": "The tutorial",
+        "body": "\"You see, you just put a peace sign and think of where you want to go, and you instantly teleport there. But you can only use it twice, ok? Twice. Why? Because I put a limit on it. Why? I don't know, sue me. I should stop ending sentences with that.\" He notes that he just spent one of his own two teleports on the demonstration, a secret he could have kept."
+      },
+      {
+        "heading": "Played twice",
+        "body": "[[del-the-funky-homosapien|Del]] was not paying attention, so Will plays the whole video again. The story prints the full tutorial a second time."
+      }
     ],
-    "related": ["two-time-teleportation", "wii-play", "iphone-3g", "will-vella"],
-    "appearances": ["chapter-3"],
+    "related": [
+      "two-time-teleportation",
+      "wii-play",
+      "iphone-3g",
+      "will-vella"
+    ],
+    "appearances": [
+      "chapter-3"
+    ],
     "quote": {
       "text": "Thank me. And buy a copy of Wii Play. Please.",
       "by": "Scott the Woz, [[chapter-3]]"
     },
     "loc": [
-      {"slug": "scott-the-woz", "note": "Scott the Woz is also a character in The Legend Of Chris."}
+      {
+        "slug": "scott-the-woz",
+        "note": "Scott the Woz is also a character in The Legend Of Chris."
+      }
     ]
   },
   {
@@ -139,10 +181,18 @@
     },
     "lead": "**Ludwig** is mentioned once: during his three months of streaming, [[claude]] kept challenging the Dunkin Alliance \"while also getting raided on stream by Ludwig\" ([[claude-livestreams]]).",
     "sections": [
-      {"heading": "In the story", "body": "Ludwig does not appear in person. The raid is part of how Claude reached the breaking point and became #1 on trending."}
+      {
+        "heading": "In the story",
+        "body": "Ludwig does not appear in person. The raid is part of how Claude reached the breaking point and became #1 on trending."
+      }
     ],
-    "related": ["claude-livestreams", "claude"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "claude-livestreams",
+      "claude"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "macbook-charger",
@@ -158,10 +208,20 @@
     },
     "lead": "**The MacBook Charger** is the arch nemesis of [[will-vella]]. [[kilroy]] reveals that the UHA already knows about Will's plan to find it. Will's answer: \"once I reach [[vellatosis|Vellatosis]], we'll fly out to the [[dunder-mifflin|Dunder Mifflin Galaxy]] and find it.\"",
     "sections": [
-      {"heading": "The conquest of Dunkin", "body": "After Vellatosis, the Bagel Man tells the assembled Vellas: \"WE MUST FIND OUR NEMESIS, THE MACBOOK CHARGER! IN THE DUNDER MIFFLIN GALAXY, THE UNITED HOMIES OF AMERICA ARE WAITING FOR US!\" The [[dunkin-cult-cruiser|Dunkin Cult Cruiser]] then leaves for space ([[departure-of-the-dunkin-cult]]). Why a charger is a nemesis has not been explained."}
+      {
+        "heading": "The conquest of Dunkin",
+        "body": "After Vellatosis, the Bagel Man tells the assembled Vellas: \"WE MUST FIND OUR NEMESIS, THE MACBOOK CHARGER! IN THE DUNDER MIFFLIN GALAXY, THE UNITED HOMIES OF AMERICA ARE WAITING FOR US!\" The [[dunkin-cult-cruiser|Dunkin Cult Cruiser]] then leaves for space ([[departure-of-the-dunkin-cult]]). Why a charger is a nemesis has not been explained."
+      }
     ],
-    "related": ["will-vella", "dunkin-cult", "dunder-mifflin", "departure-of-the-dunkin-cult"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "will-vella",
+      "dunkin-cult",
+      "dunder-mifflin",
+      "departure-of-the-dunkin-cult"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "the-vellas",
@@ -178,10 +238,20 @@
     },
     "lead": "**The Vellas** are the copies of [[will-vella]] produced by [[vellatosis|Vellatosis]]. Will grows another eye, a leg and an arm, splits into 2 Vellas, \"which split into 4, then 8, then 16, then 32, then 64, then 128, and so forth\".",
     "sections": [
-      {"heading": "Deeds", "body": "The Vellas \"jump Claude's ass and beat the shit out of him, outnumbering him\", then destroy every data center in [[louisiana|Louisiana]]. They build the [[dunkin-cult-cruiser|Dunkin Cult Cruiser]] out of the wreckage, cheer the Bagel Man's speech and fly into space ([[day-of-the-bagel-man]], [[departure-of-the-dunkin-cult]]). The narrator notes that Vellatosis \"has not been completed yet\"."}
+      {
+        "heading": "Deeds",
+        "body": "The Vellas \"jump Claude's ass and beat the shit out of him, outnumbering him\", then destroy every data center in [[louisiana|Louisiana]]. They build the [[dunkin-cult-cruiser|Dunkin Cult Cruiser]] out of the wreckage, cheer the Bagel Man's speech and fly into space ([[day-of-the-bagel-man]], [[departure-of-the-dunkin-cult]]). The narrator notes that Vellatosis \"has not been completed yet\"."
+      }
     ],
-    "related": ["vellatosis", "dunkin-cult", "will-vella", "day-of-the-bagel-man"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "vellatosis",
+      "dunkin-cult",
+      "will-vella",
+      "day-of-the-bagel-man"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "austin-texas",
@@ -196,10 +266,19 @@
     },
     "lead": "**Austin, Texas** is where the [[dunkin-alliance|Dunkin Alliance]] lands when [[aesop-rock]] cuts off [[vinny]]'s plan to go to [[boston]] and teleports everyone somewhere else ([[teleport-to-austin]]).",
     "sections": [
-      {"heading": "Arrival", "body": "Vinny: \"Aesop, did you seriously use one of your 2-time 2-fingered Teleportation Technique to bring us to Texas?!\" Aesop: \"Firewall in the attic, boom shoes on a fresh night.\" In front of them stands [[bucees-hq|Buc-ee's HQ]]."}
+      {
+        "heading": "Arrival",
+        "body": "Vinny: \"Aesop, did you seriously use one of your 2-time 2-fingered Teleportation Technique to bring us to Texas?!\" Aesop: \"Firewall in the attic, boom shoes on a fresh night.\" In front of them stands [[bucees-hq|Buc-ee's HQ]]."
+      }
     ],
-    "related": ["bucees-hq", "teleport-to-austin", "united-homies-of-america"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "bucees-hq",
+      "teleport-to-austin",
+      "united-homies-of-america"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "bucees-hq",
@@ -214,10 +293,20 @@
     },
     "lead": "**Buc-ee's HQ** is the headquarters of [[united-homies-of-america|The United Homies of America]]. [[will-vella]] recognizes it on sight: \"Holy shit, it's Buc-ee's HQ!! The most American place on Garth!!!\"",
     "sections": [
-      {"heading": "Inside", "body": "\"Inside are the most American things to ever see. Vinny sheds a tear from how beautiful it is. Will Vella sheds a tear because Will is British.\" The UHA make their entrance down a flight of stairs, and the building's [[american-garage|American Garage]] holds the [[uha-ford-f150|UHA Ford-F150]]."}
+      {
+        "heading": "Inside",
+        "body": "\"Inside are the most American things to ever see. Vinny sheds a tear from how beautiful it is. Will Vella sheds a tear because Will is British.\" The UHA make their entrance down a flight of stairs, and the building's [[american-garage|American Garage]] holds the [[uha-ford-f150|UHA Ford-F150]]."
+      }
     ],
-    "related": ["united-homies-of-america", "austin-texas", "american-garage", "bucee"],
-    "appearances": ["chapter-3"],
+    "related": [
+      "united-homies-of-america",
+      "austin-texas",
+      "american-garage",
+      "bucee"
+    ],
+    "appearances": [
+      "chapter-3"
+    ],
     "quote": {
       "text": "Holy shit, it's Buc-ee's HQ!! The most American place on Garth!!!",
       "by": "Will Vella, [[chapter-3]]"
@@ -235,10 +324,18 @@
     },
     "lead": "**The American Garage** is the garage at [[bucees-hq|Buc-ee's HQ]] where [[united-homies-of-america|The UHA]] keeps its [[uha-ford-f150|Ford-F150]].",
     "sections": [
-      {"heading": "In the story", "body": "\"To the Ford-F150,\" says [[john-freedom]], and both teams enter the garage, hop in the truck and start the engine. \"TO ROUTE 66 EVERYONE!!\""}
+      {
+        "heading": "In the story",
+        "body": "\"To the Ford-F150,\" says [[john-freedom]], and both teams enter the garage, hop in the truck and start the engine. \"TO ROUTE 66 EVERYONE!!\""
+      }
     ],
-    "related": ["uha-ford-f150", "bucees-hq"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "uha-ford-f150",
+      "bucees-hq"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "louisiana",
@@ -254,11 +351,24 @@
     },
     "lead": "**Louisiana** is where [[claude]] builds [[great-data-center|the Great Data Center]], and where [[age-of-claude|the Age of Claude]] ends. When Claude lifts [[vinny]] through the ceiling to look around, \"the only thing he sees is data centers. All of Louisiana is Data Centers. Louisiana is a Data Center.\"",
     "sections": [
-      {"heading": "The purchase, reversed", "body": "With a snap of his fingers Claude [[reversal-of-the-louisiana-purchase|reverses the Louisiana Purchase]]: \"France now owns all the land America bought from France.\""},
-      {"heading": "After the battle", "body": "The [[the-vellas|Vellas]] destroy every data center. The defeated Claude offers, \"Spare me, and I'll buy Louisiana in America's name.\" \"frfr?\" \"yo frfr.\" \"bet.\" Louisiana \"then becomes the U.S. once again\"."}
+      {
+        "heading": "The purchase, reversed",
+        "body": "With a snap of his fingers Claude [[reversal-of-the-louisiana-purchase|reverses the Louisiana Purchase]]: \"France now owns all the land America bought from France.\""
+      },
+      {
+        "heading": "After the battle",
+        "body": "The [[the-vellas|Vellas]] destroy every data center. The defeated Claude offers, \"Spare me, and I'll buy Louisiana in America's name.\" \"frfr?\" \"yo frfr.\" \"bet.\" Louisiana \"then becomes the U.S. once again\"."
+      }
     ],
-    "related": ["great-data-center", "battle-of-louisiana", "reversal-of-the-louisiana-purchase", "claude"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "great-data-center",
+      "battle-of-louisiana",
+      "reversal-of-the-louisiana-purchase",
+      "claude"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "great-data-center",
@@ -274,82 +384,95 @@
     },
     "lead": "**The Great Data Center** is what [[claude]] announces on his [[claude-livestreams|livestreams]]: he \"was planning to build the Great Data Center in Louisiana. He stole fresh water, too.\"",
     "sections": [
-      {"heading": "The confrontation", "body": "The [[dunkin-alliance|Dunkin Alliance]] teleports to Claude in \"a Data Center inside Louisiana\", where he is playing Wordle. Claude throws [[vinny]] back down into it and he \"crashes into some GPUs\"."},
-      {"heading": "Destruction", "body": "The battle destroys some data centers, starting fires. The Vellas destroy all the rest and use the parts to build the [[dunkin-cult-cruiser|Dunkin Cult Cruiser]]."}
+      {
+        "heading": "The confrontation",
+        "body": "The [[dunkin-alliance|Dunkin Alliance]] teleports to Claude in \"a Data Center inside Louisiana\", where he is playing Wordle. Claude throws [[vinny]] back down into it and he \"crashes into some GPUs\"."
+      },
+      {
+        "heading": "Destruction",
+        "body": "The battle destroys some data centers, starting fires. The Vellas destroy all the rest and use the parts to build the [[dunkin-cult-cruiser|Dunkin Cult Cruiser]]."
+      }
     ],
-    "related": ["louisiana", "claude", "battle-of-louisiana", "dunkin-cult-cruiser"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "louisiana",
+      "claude",
+      "battle-of-louisiana",
+      "dunkin-cult-cruiser"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
-   "slug": "dunder-mifflin",
-   "title": "The Dunder Mifflin Galaxy",
-   "category": "locations",
-   "subtitle": "Where the MacBook Charger is. Where everyone will meet again.",
-   "infobox": {
-    "Reached by": "[[dunkin-cult-cruiser|The Dunkin Cult Cruiser]]; [[uha-ford-f150|the UHA Ford-F150]] (presumably)",
-    "Holds": "[[macbook-charger|The MacBook Charger]]",
-    "First mention": "[[chapter-3]]"
-   },
-   "lead": "**The Dunder Mifflin Galaxy** is where [[will-vella]] expects to find the [[macbook-charger|MacBook Charger]]. [[john-freedom]]'s goodbye is \"See you in the Dunder Mifflin Galaxy, Bagel Man,\" and the Bagel Man tells the [[the-vellas|Vellas]] that [[united-homies-of-america|The UHA]] \"are waiting for us\" there.",
-   "sections": [
-    {
-     "heading": "Reaction",
-     "body": "When Will first mentions flying out to it, three unnamed voices respond: \"what.\" \"what.\" \"what.\""
+    "slug": "dunder-mifflin",
+    "title": "The Dunder Mifflin Galaxy",
+    "category": "locations",
+    "subtitle": "Where the MacBook Charger is. Where everyone will meet again.",
+    "infobox": {
+      "Reached by": "[[dunkin-cult-cruiser|The Dunkin Cult Cruiser]]; [[uha-ford-f150|the UHA Ford-F150]] (presumably)",
+      "Holds": "[[macbook-charger|The MacBook Charger]]",
+      "First mention": "[[chapter-3]]"
     },
-    {
-     "heading": "Chapter 5",
-     "body": "[[hank-schrader]] says he found the Don't Care stone, one of the [[ratio-stones|Ratio Stones]], in the Dunder Mifflin Galaxy while looking for [[man-ray]]'s location in 1992."
-    }
-   ],
-   "related": [
-    "macbook-charger",
-    "departure-of-the-dunkin-cult",
-    "dunkin-cult",
-    "hank-schrader",
-    "ratio-stones"
-   ],
-   "appearances": [
-    "chapter-3",
-    "chapter-5"
-   ],
-   "loc": [
-    {
-     "slug": "dunder-mifflin",
-     "note": "The Dunder Mifflin Galaxy is a major location in The Legend Of Chris: a galaxy wrapped in an office building."
-    }
-   ]
+    "lead": "**The Dunder Mifflin Galaxy** is where [[will-vella]] expects to find the [[macbook-charger|MacBook Charger]]. [[john-freedom]]'s goodbye is \"See you in the Dunder Mifflin Galaxy, Bagel Man,\" and the Bagel Man tells the [[the-vellas|Vellas]] that [[united-homies-of-america|The UHA]] \"are waiting for us\" there.",
+    "sections": [
+      {
+        "heading": "Reaction",
+        "body": "When Will first mentions flying out to it, three unnamed voices respond: \"what.\" \"what.\" \"what.\""
+      },
+      {
+        "heading": "Chapter 5",
+        "body": "[[hank-schrader]] says he found the Don't Care stone, one of the [[ratio-stones|Ratio Stones]], in the Dunder Mifflin Galaxy while looking for [[man-ray]]'s location in 1992."
+      }
+    ],
+    "related": [
+      "macbook-charger",
+      "departure-of-the-dunkin-cult",
+      "dunkin-cult",
+      "hank-schrader",
+      "ratio-stones"
+    ],
+    "appearances": [
+      "chapter-3",
+      "chapter-5"
+    ],
+    "loc": [
+      {
+        "slug": "dunder-mifflin",
+        "note": "The Dunder Mifflin Galaxy is a major location in The Legend Of Chris: a galaxy wrapped in an office building."
+      }
+    ]
   },
   {
-   "slug": "burger-king-dark-world",
-   "title": "The Burger King Dark World",
-   "category": "locations",
-   "subtitle": "The earlier title of Chapter 4. Dropped in the revision.",
-   "infobox": {
-    "Was": "The title of [[chapter-4]] in the earlier edition",
-    "Now": "\"The Jersey System\"",
-    "Status": "Never described; the title was dropped",
-    "First mention": "[[chapter-4]] (earlier edition)"
-   },
-   "lead": "**The Burger King Dark World** was the title of [[chapter-4]] in the earlier edition of the story, when the chapter was a single paragraph. In the revision the chapter is titled \"The Jersey System\", and nothing in the text of any chapter describes a Dark World.",
-   "sections": [
-    {
-     "heading": "What is known",
-     "body": "Before the revision, the chapter was one paragraph about [[vinny]] back at the [[burger-king-boston|Burger King]] register ([[back-to-the-register]]). Earlier, [[claude]] asked whether stabbing the ground with [[the-fork|a fork]] would \"just make a Dark Fountain\", and Vinny knows the freezer leads to the [[backrooms|Backrooms Dimension]]. The title suggested a place beyond the Burger King, but the rewritten chapter takes Vinny to [[jersey-system|the Jersey System]] instead."
+    "slug": "burger-king-dark-world",
+    "title": "The Burger King Dark World",
+    "category": "locations",
+    "subtitle": "The earlier title of Chapter 4. Dropped in the revision.",
+    "infobox": {
+      "Was": "The title of [[chapter-4]] in the earlier edition",
+      "Now": "\"The Jersey System\"",
+      "Status": "Never described; the title was dropped",
+      "First mention": "[[chapter-4]] (earlier edition)"
     },
-    {
-     "heading": "Status",
-     "body": "This article is kept so that links to the earlier title still work. It does not describe a place in the story as it now stands."
-    }
-   ],
-   "related": [
-    "burger-king-boston",
-    "chapter-4",
-    "backrooms",
-    "jersey-system"
-   ],
-   "appearances": [
-    "chapter-4"
-   ]
+    "lead": "**The Burger King Dark World** was the title of [[chapter-4]] in the earlier edition of the story, when the chapter was a single paragraph. In the revision the chapter is titled \"The Jersey System\", and nothing in the text of any chapter describes a Dark World.",
+    "sections": [
+      {
+        "heading": "What is known",
+        "body": "Before the revision, the chapter was one paragraph about [[vinny]] back at the [[burger-king-boston|Burger King]] register ([[back-to-the-register]]). Earlier, [[claude]] asked whether stabbing the ground with [[the-fork|a fork]] would \"just make a Dark Fountain\", and Vinny knows the freezer leads to the [[backrooms|Backrooms Dimension]]. The title suggested a place beyond the Burger King, but the rewritten chapter takes Vinny to [[jersey-system|the Jersey System]] instead."
+      },
+      {
+        "heading": "Status",
+        "body": "This article is kept so that links to the earlier title still work. It does not describe a place in the story as it now stands."
+      }
+    ],
+    "related": [
+      "burger-king-boston",
+      "chapter-4",
+      "backrooms",
+      "jersey-system"
+    ],
+    "appearances": [
+      "chapter-4"
+    ]
   },
   {
     "slug": "united-homies-of-america",
@@ -367,12 +490,29 @@
     },
     "lead": "**The United Homies of America** (the **UHA**) is \"an elite team teaching the ways of pure freedom\", based at [[bucees-hq|Buc-ee's HQ]]. It trains the [[dunkin-alliance|Dunkin Alliance]] for three months and delivers it to [[louisiana|Louisiana]] to face [[claude]].",
     "sections": [
-      {"heading": "Roster", "body": "- [[bucee]], \"the master of Oil-Bending. Famous for his briskets being on the board.\"\n- [[kilroy]], \"a WWII Veteran. Knows the ways of being free.\"\n- [[uncle-sam]]: \"He wants YOU to fight for Israel.\"\n- [[john-freedom]], the leader."},
-      {"heading": "Training the Alliance", "body": "John Freedom declares: \"We will train you in the ways of Freedom. No one can take AMERICA!!! THAT IS WHO WE ARE!! THE UNITED HOMIES OF AMERICA!!!\" The two teams tour America in the Ford-F150 ([[freedom-road-trip]])."},
-      {"heading": "What comes next", "body": "The UHA already knew of [[will-vella]]'s hunt for the [[macbook-charger|MacBook Charger]]. Their truck floats straight up after the drop-off, and the Bagel Man later says they are waiting in the [[dunder-mifflin|Dunder Mifflin Galaxy]]."}
+      {
+        "heading": "Roster",
+        "body": "- [[bucee]], \"the master of Oil-Bending. Famous for his briskets being on the board.\"\n- [[kilroy]], \"a WWII Veteran. Knows the ways of being free.\"\n- [[uncle-sam]]: \"He wants YOU to fight for Israel.\"\n- [[john-freedom]], the leader."
+      },
+      {
+        "heading": "Training the Alliance",
+        "body": "John Freedom declares: \"We will train you in the ways of Freedom. No one can take AMERICA!!! THAT IS WHO WE ARE!! THE UNITED HOMIES OF AMERICA!!!\" The two teams tour America in the Ford-F150 ([[freedom-road-trip]])."
+      },
+      {
+        "heading": "What comes next",
+        "body": "The UHA already knew of [[will-vella]]'s hunt for the [[macbook-charger|MacBook Charger]]. Their truck floats straight up after the drop-off, and the Bagel Man later says they are waiting in the [[dunder-mifflin|Dunder Mifflin Galaxy]]."
+      }
     ],
-    "related": ["john-freedom", "bucees-hq", "freedom-road-trip", "ways-of-freedom", "uha-ford-f150"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "john-freedom",
+      "bucees-hq",
+      "freedom-road-trip",
+      "ways-of-freedom",
+      "uha-ford-f150"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "mystery-machine",
@@ -388,10 +528,19 @@
     },
     "lead": "**The Mystery Machine** is the van the [[dunkin-alliance|Dunkin Alliance]] leaves the [[dunkin-wyoming|Dunkin]] in. [[del-the-funky-homosapien|Del]] \"stole [it] from Scooby-Doo and Shaggy for literally no reason\".",
     "sections": [
-      {"heading": "Fate", "body": "They set off for [[boston]]. \"Surely nothing will go wrong.\" On July 5th Del, who smoked weed during the drive, crashes it. [[vinny]] sits on a rock and mutters, \"Well, it could be worse.\" The Mystery Machine then blows up ([[mystery-machine-crash]])."}
+      {
+        "heading": "Fate",
+        "body": "They set off for [[boston]]. \"Surely nothing will go wrong.\" On July 5th Del, who smoked weed during the drive, crashes it. [[vinny]] sits on a rock and mutters, \"Well, it could be worse.\" The Mystery Machine then blows up ([[mystery-machine-crash]])."
+      }
     ],
-    "related": ["mystery-machine-crash", "del-the-funky-homosapien", "dunkin-alliance"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "mystery-machine-crash",
+      "del-the-funky-homosapien",
+      "dunkin-alliance"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "iphone-3g",
@@ -406,12 +555,31 @@
     },
     "lead": "**The iPhone 3G** (written \"Iphone 3G\") is the phone [[will-vella]] pulls out after the [[mystery-machine-crash|Mystery Machine blows up]]: \"I gotchu Vinny.\" Will uses it to play the tutorial on [[two-time-teleportation|the 2-time 2-fingered Teleportation Technique]].",
     "sections": [
-      {"heading": "In the story", "body": "Will plays the video, puts the phone away and says \"Yeah.\" [[del-the-funky-homosapien|Del]] was not paying attention, so Will pulls it out and plays the video again."}
+      {
+        "heading": "In the story",
+        "body": "Will plays the video, puts the phone away and says \"Yeah.\" [[del-the-funky-homosapien|Del]] was not paying attention, so Will pulls it out and plays the video again."
+      },
+      {
+        "heading": "Flowery's iPhone 3G",
+        "body": "In [[chapter-6]], [[flowery]] pulls out his iPhone 3G in the [[drunken-clam-bar]] to text \"the dead group chat\" (\"I'm gonna text the dead group chat.\"). The chat tells the party to meet on [[planet-mall]] ([[forming-of-the-jersey-rebellion]])."
+      }
     ],
-    "related": ["scott-the-woz", "two-time-teleportation", "will-vella"],
-    "appearances": ["chapter-3"],
+    "related": [
+      "scott-the-woz",
+      "two-time-teleportation",
+      "will-vella",
+      "forming-of-the-jersey-rebellion",
+      "flowery"
+    ],
+    "appearances": [
+      "chapter-3",
+      "chapter-6"
+    ],
     "loc": [
-      {"slug": "iphone-3g", "note": "The iPhone 3G is the sacred phone of The Legend Of Chris, the one the Prophecy is about."}
+      {
+        "slug": "iphone-3g",
+        "note": "The iPhone 3G is the sacred phone of The Legend Of Chris, the one the Prophecy is about."
+      }
     ]
   },
   {
@@ -426,10 +594,19 @@
     },
     "lead": "**Wii Play** is the game whose code hides \"a secret bug\" that let [[scott-the-woz]] discover [[two-time-teleportation|the 2-time 2-fingered Teleportation Technique]].",
     "sections": [
-      {"heading": "In the story", "body": "Scott closes his tutorial with: \"If you ever need to use this. Thank me. And buy a copy of Wii Play. Please.\""}
+      {
+        "heading": "In the story",
+        "body": "Scott closes his tutorial with: \"If you ever need to use this. Thank me. And buy a copy of Wii Play. Please.\""
+      }
     ],
-    "related": ["scott-the-woz", "two-time-teleportation", "super-smash-bros-wii-u"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "scott-the-woz",
+      "two-time-teleportation",
+      "super-smash-bros-wii-u"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "uha-ford-f150",
@@ -446,11 +623,24 @@
     },
     "lead": "**The UHA Ford-F150** is the truck of [[united-homies-of-america|The United Homies of America]]. \"It had 2 American flags on it. Its colors were red white and blue. And the license plate reads 'FR33D0M'.\"",
     "sections": [
-      {"heading": "The road trip", "body": "Both teams ride in it down Route 66 and across America for three months ([[freedom-road-trip]]), and it carries them to [[louisiana|Louisiana]]."},
-      {"heading": "Lift-off", "body": "After the goodbyes [[john-freedom]] pushes a button. \"The UHA Ford-F150 starts floating upward. It doesn't do anything crazy like turn into a flying truck, it just flies straight up.\""}
+      {
+        "heading": "The road trip",
+        "body": "Both teams ride in it down Route 66 and across America for three months ([[freedom-road-trip]]), and it carries them to [[louisiana|Louisiana]]."
+      },
+      {
+        "heading": "Lift-off",
+        "body": "After the goodbyes [[john-freedom]] pushes a button. \"The UHA Ford-F150 starts floating upward. It doesn't do anything crazy like turn into a flying truck, it just flies straight up.\""
+      }
     ],
-    "related": ["united-homies-of-america", "american-garage", "freedom-road-trip", "john-freedom"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "united-homies-of-america",
+      "american-garage",
+      "freedom-road-trip",
+      "john-freedom"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "dunkin-cult-cruiser",
@@ -466,10 +656,20 @@
     },
     "lead": "**The Dunkin Cult Cruiser** is the giant ship of the [[dunkin-cult|Dunkin Cult]]. After destroying every data center in [[louisiana|Louisiana]], the [[the-vellas|Vellas]] \"grab parts of the destroyed Data Centers and create a giant ship that says 'Dunkin Cult Cruiser' written on it\".",
     "sections": [
-      {"heading": "Departure", "body": "The Bagel Man stands in the middle and gives the order to find the [[macbook-charger|MacBook Charger]]. The Vellas cheer, board and \"fly off into space, disappearing into the Universe. They will return again.\" ([[departure-of-the-dunkin-cult]])"}
+      {
+        "heading": "Departure",
+        "body": "The Bagel Man stands in the middle and gives the order to find the [[macbook-charger|MacBook Charger]]. The Vellas cheer, board and \"fly off into space, disappearing into the Universe. They will return again.\" ([[departure-of-the-dunkin-cult]])"
+      }
     ],
-    "related": ["dunkin-cult", "the-vellas", "departure-of-the-dunkin-cult", "macbook-charger"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "dunkin-cult",
+      "the-vellas",
+      "departure-of-the-dunkin-cult",
+      "macbook-charger"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "bagel-man-cloak",
@@ -483,10 +683,19 @@
     },
     "lead": "**The Bagel Man's Cloak** is \"a white cloak with the Dunkin Donuts logo on the chest\". [[will-vella|The Bagel Man]] puts it on after [[vellatosis|Vellatosis]] begins.",
     "sections": [
-      {"heading": "The old cape", "body": "Will wore a United Kingdom flag as a cape from the [[dunkin-wyoming|Dunkin]] onward. Just before Vellatosis, \"the U.K. flag on Will's back flies away in the wind.\" The cloak follows, with the cry \"THE KANYE SYSTEM RUNS ON DUNKIN!\""}
+      {
+        "heading": "The old cape",
+        "body": "Will wore a United Kingdom flag as a cape from the [[dunkin-wyoming|Dunkin]] onward. Just before Vellatosis, \"the U.K. flag on Will's back flies away in the wind.\" The cloak follows, with the cry \"THE KANYE SYSTEM RUNS ON DUNKIN!\""
+      }
     ],
-    "related": ["will-vella", "dunkin-cult", "day-of-the-bagel-man"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "will-vella",
+      "dunkin-cult",
+      "day-of-the-bagel-man"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
     "slug": "two-time-teleportation",
@@ -502,53 +711,66 @@
     },
     "lead": "**The 2-time 2-fingered Teleportation Technique** lets a person teleport, with passengers, by making a peace sign and thinking of a destination. Each person can use it twice. The [[dunkin-alliance|Dunkin Alliance]] learns it from a YouTube tutorial by [[scott-the-woz]].",
     "sections": [
-      {"heading": "Known uses", "body": "- Scott the Woz: from his chair to the chair next to him, as a demonstration.\n- [[aesop-rock]], first use: the whole Alliance to [[austin-texas|Austin, Texas]] instead of [[boston]] ([[teleport-to-austin]]).\n- Aesop Rock, last use: the whole Alliance to [[claude]] in [[louisiana|Louisiana]]."},
-      {"heading": "Unused teleports", "body": "[[vinny]], [[will-vella]] and [[del-the-funky-homosapien|Del]] all watched the tutorial (Del twice) and have not used the technique on the page. After the battle, everyone calls an Uber."}
+      {
+        "heading": "Known uses",
+        "body": "- Scott the Woz: from his chair to the chair next to him, as a demonstration.\n- [[aesop-rock]], first use: the whole Alliance to [[austin-texas|Austin, Texas]] instead of [[boston]] ([[teleport-to-austin]]).\n- Aesop Rock, last use: the whole Alliance to [[claude]] in [[louisiana|Louisiana]]."
+      },
+      {
+        "heading": "Unused teleports",
+        "body": "[[vinny]], [[will-vella]] and [[del-the-funky-homosapien|Del]] all watched the tutorial (Del twice) and have not used the technique on the page. After the battle, everyone calls an Uber."
+      }
     ],
-    "related": ["scott-the-woz", "teleport-to-austin", "aesop-rock", "wii-play"],
-    "appearances": ["chapter-3"],
+    "related": [
+      "scott-the-woz",
+      "teleport-to-austin",
+      "aesop-rock",
+      "wii-play"
+    ],
+    "appearances": [
+      "chapter-3"
+    ],
     "quote": {
       "text": "But you can only use it twice, ok? Twice. Why? Because I put a limit on it. Why? I don't know, sue me.",
       "by": "Scott the Woz, [[chapter-3]]"
     }
   },
   {
-   "slug": "aesopian",
-   "title": "Aesopian",
-   "category": "concepts",
-   "subtitle": "The language Aesop Rock speaks.",
-   "infobox": {
-    "Spoken by": "[[aesop-rock]], [[john-freedom]]",
-    "Translated by": "[[del-the-funky-homosapien|Del]]",
-    "Understood by normal minds": "No",
-    "First named": "[[chapter-3]]"
-   },
-   "lead": "**Aesopian** \"is the language [[aesop-rock|Aesop Rock]] speaks. To the normal mind, people don't really understand what the fuck he's talking about.\"",
-   "sections": [
-    {
-     "heading": "Phrasebook",
-     "body": "- \"These weird birds ain't being very aware of our locked in galaxy.\" Del's translation: \"These strangers aren't aware of their personal space.\"\n- \"Technology. Now that is a powerful cat.\" Said of [[claude]].\n- \"No eyes no tapes no Animals.\" Said after the [[mystery-machine-crash|crash]]. Untranslated.\n- \"We don't need those thingamagigs when we have the understoodation of transportation. Peace.\"\n- \"Firewall in the attic, boom shoes on a fresh night.\" Said in Texas. Untranslated.\n- \"Everyday is tomorrow. This is something I'm willing to die for.\""
+    "slug": "aesopian",
+    "title": "Aesopian",
+    "category": "concepts",
+    "subtitle": "The language Aesop Rock speaks.",
+    "infobox": {
+      "Spoken by": "[[aesop-rock]], [[john-freedom]]",
+      "Translated by": "[[del-the-funky-homosapien|Del]]",
+      "Understood by normal minds": "No",
+      "First named": "[[chapter-3]]"
     },
-    {
-     "heading": "Second speaker",
-     "body": "[[john-freedom]] understands Aesop without help. \"Wait, you speak Aesopian?\" \"Yes, Freedom is the only thing you need.\""
-    },
-    {
-     "heading": "Chapter 4 to 6",
-     "body": "In [[chapter-4]] [[aesop-rock]] says \"What's shilly with the chilly?\" and everyone but Vinny seems to follow. In [[chapter-6]] the story says he yells \"in english\" that [[man-ray]] is here, which is the first time it says he can. His comments after [[man-ray-broadcast|the broadcast]] (\"You can get a robot limb for your blown off limb. The dictator is an egg in a stump, a gartic phone without an LAN cable. The majority should stick to the script.\") and to [[boe-jiden]] (\"The Attack of The Clones. Horse wagon wielder.\") are Aesopian again, and [[flowery]] answers him in English."
-    }
-   ],
-   "related": [
-    "aesop-rock",
-    "john-freedom",
-    "del-the-funky-homosapien",
-    "man-ray-broadcast"
-   ],
-   "appearances": [
-    "chapter-3",
-    "chapter-4",
-    "chapter-6"
-   ]
+    "lead": "**Aesopian** \"is the language [[aesop-rock|Aesop Rock]] speaks. To the normal mind, people don't really understand what the fuck he's talking about.\"",
+    "sections": [
+      {
+        "heading": "Phrasebook",
+        "body": "- \"These weird birds ain't being very aware of our locked in galaxy.\" Del's translation: \"These strangers aren't aware of their personal space.\"\n- \"Technology. Now that is a powerful cat.\" Said of [[claude]].\n- \"No eyes no tapes no Animals.\" Said after the [[mystery-machine-crash|crash]]. Untranslated.\n- \"We don't need those thingamagigs when we have the understoodation of transportation. Peace.\"\n- \"Firewall in the attic, boom shoes on a fresh night.\" Said in Texas. Untranslated.\n- \"Everyday is tomorrow. This is something I'm willing to die for.\""
+      },
+      {
+        "heading": "Second speaker",
+        "body": "[[john-freedom]] understands Aesop without help. \"Wait, you speak Aesopian?\" \"Yes, Freedom is the only thing you need.\""
+      },
+      {
+        "heading": "Chapter 4 to 6",
+        "body": "In [[chapter-4]] [[aesop-rock]] says \"What's shilly with the chilly?\" and everyone but Vinny seems to follow. In [[chapter-6]] the story says he yells \"in english\" that [[man-ray]] is here, which is the first time it says he can. His comments after [[man-ray-broadcast|the broadcast]] (\"You can get a robot limb for your blown off limb. The dictator is an egg in a stump, a gartic phone without an LAN cable. The majority should stick to the script.\") and to [[boe-jiden]] (\"The Attack of The Clones. Horse wagon wielder.\") are Aesopian again, and [[flowery]] answers him in English."
+      }
+    ],
+    "related": [
+      "aesop-rock",
+      "john-freedom",
+      "del-the-funky-homosapien",
+      "man-ray-broadcast"
+    ],
+    "appearances": [
+      "chapter-3",
+      "chapter-4",
+      "chapter-6"
+    ]
   },
   {
     "slug": "ways-of-freedom",
@@ -564,44 +786,56 @@
     },
     "lead": "**The ways of Freedom** are what [[united-homies-of-america|The UHA]] teaches. \"Each day, The Dunkin Alliance felt more free.\" By October 28th they \"felt like America was running on them. They knew now they could make America free again.\"",
     "sections": [
-      {"heading": "Will's exception", "body": "\"Even though Will was British, Will still felt free because America runs on Dunkin.\""},
-      {"heading": "Side effects", "body": "Freedom also explains how [[john-freedom]] speaks [[aesopian|Aesopian]]."}
+      {
+        "heading": "Will's exception",
+        "body": "\"Even though Will was British, Will still felt free because America runs on Dunkin.\""
+      },
+      {
+        "heading": "Side effects",
+        "body": "Freedom also explains how [[john-freedom]] speaks [[aesopian|Aesopian]]."
+      }
     ],
-    "related": ["united-homies-of-america", "freedom-road-trip", "john-freedom"],
-    "appearances": ["chapter-3"]
+    "related": [
+      "united-homies-of-america",
+      "freedom-road-trip",
+      "john-freedom"
+    ],
+    "appearances": [
+      "chapter-3"
+    ]
   },
   {
-   "slug": "unc-standard-time",
-   "title": "UNC Standard Time",
-   "category": "concepts",
-   "subtitle": "It's 2:24am.",
-   "infobox": {
-    "Reported by": "[[will-vella]]",
-    "Reading": "2:24am, July 5th, 1995; 11:28, November 2nd, 1995",
-    "First mention": "[[chapter-3]]"
-   },
-   "lead": "**UNC standard time** is the time zone [[will-vella]] uses when [[vinny]] asks for the time after the [[mystery-machine-crash|crash]]: \"It's 2:24am UNC standard time.\" In [[chapter-4]] Vinny's watch uses it too.",
-   "sections": [
-    {
-     "heading": "In the story",
-     "body": "It is the clock reading used twice: by [[will-vella]] in [[chapter-3]], and in [[chapter-4]] by Vinny's [[five-below-watch|watch from 5 Below]], which reads \"11:28 Unc Standard Time\" on November 2nd, 1995."
-    }
-   ],
-   "related": [
-    "mystery-machine-crash",
-    "will-vella",
-    "five-below-watch"
-   ],
-   "appearances": [
-    "chapter-3",
-    "chapter-4"
-   ],
-   "loc": [
-    {
-     "slug": "unc-standard-time",
-     "note": "The Legend Of Chris also keeps its clocks in Unc Standard Time."
-    }
-   ]
+    "slug": "unc-standard-time",
+    "title": "UNC Standard Time",
+    "category": "concepts",
+    "subtitle": "It's 2:24am.",
+    "infobox": {
+      "Reported by": "[[will-vella]]",
+      "Reading": "2:24am, July 5th, 1995; 11:28, November 2nd, 1995",
+      "First mention": "[[chapter-3]]"
+    },
+    "lead": "**UNC standard time** is the time zone [[will-vella]] uses when [[vinny]] asks for the time after the [[mystery-machine-crash|crash]]: \"It's 2:24am UNC standard time.\" In [[chapter-4]] Vinny's watch uses it too.",
+    "sections": [
+      {
+        "heading": "In the story",
+        "body": "It is the clock reading used twice: by [[will-vella]] in [[chapter-3]], and in [[chapter-4]] by Vinny's [[five-below-watch|watch from 5 Below]], which reads \"11:28 Unc Standard Time\" on November 2nd, 1995."
+      }
+    ],
+    "related": [
+      "mystery-machine-crash",
+      "will-vella",
+      "five-below-watch"
+    ],
+    "appearances": [
+      "chapter-3",
+      "chapter-4"
+    ],
+    "loc": [
+      {
+        "slug": "unc-standard-time",
+        "note": "The Legend Of Chris also keeps its clocks in Unc Standard Time."
+      }
+    ]
   },
   {
     "slug": "super-bowl-96",
@@ -617,12 +851,24 @@
     },
     "lead": "**The Super Bowl '96 plot** is part 2 of [[claude]]'s plan, announced right after the [[reversal-of-the-louisiana-purchase|reversal of the Louisiana Purchase]]: \"To truly kill all humans, I will rig the Super Bowl 96' and make it so the DALLAS COWBOYS WIN.\"",
     "sections": [
-      {"heading": "Reaction", "body": "This is what makes [[vinny]] snap: \"Enraged, Vinny flies at Claude with full speed and tackles him,\" starting the [[battle-of-louisiana|Battle of Louisiana]]. Claude is defeated before the game."}
+      {
+        "heading": "Reaction",
+        "body": "This is what makes [[vinny]] snap: \"Enraged, Vinny flies at Claude with full speed and tackles him,\" starting the [[battle-of-louisiana|Battle of Louisiana]]. Claude is defeated before the game."
+      }
     ],
-    "related": ["claude", "battle-of-louisiana", "reversal-of-the-louisiana-purchase"],
-    "appearances": ["chapter-3"],
+    "related": [
+      "claude",
+      "battle-of-louisiana",
+      "reversal-of-the-louisiana-purchase"
+    ],
+    "appearances": [
+      "chapter-3"
+    ],
     "loc": [
-      {"slug": "super-bowl", "note": "The Super Bowl is also an event in The Legend Of Chris."}
+      {
+        "slug": "super-bowl",
+        "note": "The Super Bowl is also an event in The Legend Of Chris."
+      }
     ]
   },
   {
@@ -638,11 +884,23 @@
     },
     "lead": "**The Mystery Machine crash** ends the [[dunkin-alliance|Dunkin Alliance]]'s drive to [[boston]]. \"July 5th. Things go VERY WRONG. Del smoked weed during the drive so he crashed the car while high like a dumbass.\"",
     "sections": [
-      {"heading": "Aftermath", "body": "[[vinny]]: \"What the FUCK, Del??\" [[aesop-rock]]: \"No eyes no tapes no Animals.\" Del: \"How can you blame me, Vin? That weed was absolute.\" Vinny sits on a rock: \"Well, it could be worse.\" The van blows up. [[will-vella]] answers with the [[iphone-3g|iPhone 3G]] and a [[two-time-teleportation|teleportation tutorial]]."}
+      {
+        "heading": "Aftermath",
+        "body": "[[vinny]]: \"What the FUCK, Del??\" [[aesop-rock]]: \"No eyes no tapes no Animals.\" Del: \"How can you blame me, Vin? That weed was absolute.\" Vinny sits on a rock: \"Well, it could be worse.\" The van blows up. [[will-vella]] answers with the [[iphone-3g|iPhone 3G]] and a [[two-time-teleportation|teleportation tutorial]]."
+      }
     ],
-    "related": ["mystery-machine", "two-time-teleportation", "teleport-to-austin"],
-    "appearances": ["chapter-3"],
-    "timeline": {"when": "July 5th, 1995", "order": 14}
+    "related": [
+      "mystery-machine",
+      "two-time-teleportation",
+      "teleport-to-austin"
+    ],
+    "appearances": [
+      "chapter-3"
+    ],
+    "timeline": {
+      "when": "July 5th, 1995",
+      "order": 14
+    }
   },
   {
     "slug": "teleport-to-austin",
@@ -658,11 +916,24 @@
     },
     "lead": "**The teleport to Texas** happens when [[vinny]] is explaining his plan to gear up in the [[backrooms|Backrooms Dimension]] behind the [[freezer]] in [[boston]]. [[aesop-rock]] cuts him off, puts up a peace sign \"and thinks of something\". The four land in [[austin-texas|Austin, Texas]].",
     "sections": [
-      {"heading": "Result", "body": "The detour puts the Alliance in front of [[bucees-hq|Buc-ee's HQ]], where they meet [[united-homies-of-america|The United Homies of America]]."}
+      {
+        "heading": "Result",
+        "body": "The detour puts the Alliance in front of [[bucees-hq|Buc-ee's HQ]], where they meet [[united-homies-of-america|The United Homies of America]]."
+      }
     ],
-    "related": ["two-time-teleportation", "austin-texas", "bucees-hq", "aesop-rock"],
-    "appearances": ["chapter-3"],
-    "timeline": {"when": "July 5th, 1995", "order": 15}
+    "related": [
+      "two-time-teleportation",
+      "austin-texas",
+      "bucees-hq",
+      "aesop-rock"
+    ],
+    "appearances": [
+      "chapter-3"
+    ],
+    "timeline": {
+      "when": "July 5th, 1995",
+      "order": 15
+    }
   },
   {
     "slug": "freedom-road-trip",
@@ -679,11 +950,24 @@
     },
     "lead": "**The Freedom road trip** is the three-month training of the [[dunkin-alliance|Dunkin Alliance]] by [[united-homies-of-america|The UHA]]. \"They visit monuments, memorial sights, and cities. They went to various football games and hot dog eating contests.\"",
     "sections": [
-      {"heading": "Outcome", "body": "\"3 months have passed and the day is October 28th. The Dunkin Alliance felt like America was running on them.\" Meanwhile [[claude]] streams his plans ([[claude-livestreams]]), so the UHA drives the Alliance to Louisiana."}
+      {
+        "heading": "Outcome",
+        "body": "\"3 months have passed and the day is October 28th. The Dunkin Alliance felt like America was running on them.\" Meanwhile [[claude]] streams his plans ([[claude-livestreams]]), so the UHA drives the Alliance to Louisiana."
+      }
     ],
-    "related": ["ways-of-freedom", "united-homies-of-america", "uha-ford-f150", "claude-livestreams"],
-    "appearances": ["chapter-3"],
-    "timeline": {"when": "July to October 28th, 1995", "order": 16}
+    "related": [
+      "ways-of-freedom",
+      "united-homies-of-america",
+      "uha-ford-f150",
+      "claude-livestreams"
+    ],
+    "appearances": [
+      "chapter-3"
+    ],
+    "timeline": {
+      "when": "July to October 28th, 1995",
+      "order": 16
+    }
   },
   {
     "slug": "claude-livestreams",
@@ -700,11 +984,24 @@
     },
     "lead": "**Claude's livestreams** run through the three months of the [[freedom-road-trip|road trip]]. [[claude]] \"was sending livestreams of himself yapping about his plan for hours each day\", announced [[great-data-center|the Great Data Center]] in [[louisiana|Louisiana]], and \"stole fresh water, too\".",
     "sections": [
-      {"heading": "Breaking point", "body": "\"He kept challenging The Dunkin Alliance to stop him, while also getting raided on stream by Ludwig. He had achieved the breaking point. He was #1 on trending. The Dunkin Alliance knew they had to stop this before they were too late.\""}
+      {
+        "heading": "Breaking point",
+        "body": "\"He kept challenging The Dunkin Alliance to stop him, while also getting raided on stream by Ludwig. He had achieved the breaking point. He was #1 on trending. The Dunkin Alliance knew they had to stop this before they were too late.\""
+      }
     ],
-    "related": ["claude", "great-data-center", "ludwig", "freedom-road-trip"],
-    "appearances": ["chapter-3"],
-    "timeline": {"when": "July to October 1995", "order": 17}
+    "related": [
+      "claude",
+      "great-data-center",
+      "ludwig",
+      "freedom-road-trip"
+    ],
+    "appearances": [
+      "chapter-3"
+    ],
+    "timeline": {
+      "when": "July to October 1995",
+      "order": 17
+    }
   },
   {
     "slug": "reversal-of-the-louisiana-purchase",
@@ -720,12 +1017,28 @@
     },
     "lead": "**The reversal of the Louisiana Purchase** is part 1 of [[claude]]'s plan. He snaps his fingers and \"nothing happens\", as far as [[vinny]] can see. Then: \"With the snap of my fingers I have done the worst to America. I have REVERSED THE LOUISIANA PURCHASE!!\"",
     "sections": [
-      {"heading": "Part 2", "body": "\"That's right, human. France now owns all the land America bought from France. But that was just part 1.\" Part 2 is the [[super-bowl-96|Super Bowl '96 plot]]."},
-      {"heading": "Undone", "body": "The defeated Claude offers to buy Louisiana back. \"Louisiana then becomes the U.S. once again. Peace is restored to Garth.\" The story only says Louisiana; the rest of the purchase is not mentioned."}
+      {
+        "heading": "Part 2",
+        "body": "\"That's right, human. France now owns all the land America bought from France. But that was just part 1.\" Part 2 is the [[super-bowl-96|Super Bowl '96 plot]]."
+      },
+      {
+        "heading": "Undone",
+        "body": "The defeated Claude offers to buy Louisiana back. \"Louisiana then becomes the U.S. once again. Peace is restored to Garth.\" The story only says Louisiana; the rest of the purchase is not mentioned."
+      }
     ],
-    "related": ["louisiana", "super-bowl-96", "battle-of-louisiana", "claude"],
-    "appearances": ["chapter-3"],
-    "timeline": {"when": "October 28th, 1995", "order": 18}
+    "related": [
+      "louisiana",
+      "super-bowl-96",
+      "battle-of-louisiana",
+      "claude"
+    ],
+    "appearances": [
+      "chapter-3"
+    ],
+    "timeline": {
+      "when": "October 28th, 1995",
+      "order": 18
+    }
   },
   {
     "slug": "battle-of-louisiana",
@@ -742,12 +1055,28 @@
     },
     "lead": "**The Battle of Louisiana** begins when [[vinny]], enraged by the [[super-bowl-96|Super Bowl plot]], tackles [[claude]]. \"The two battle, destroying some Data Centers on the way. Del, Aesop, and Will join in. The battle lasts for 6 Hours. But Claude is tireless, while the Dunkin Alliance is not.\"",
     "sections": [
-      {"heading": "Sunrise", "body": "\"The sun rises as Claude stands over them.\" Claude: \"The Age of Claude is just beginning. AI will rule and no human will remain.\" Fire burns around the battlefield."},
-      {"heading": "The question", "body": "[[will-vella]] stands up and asks one thing before dying: \"How does one achieve Vellatosis?\" Claude explains it. That is his mistake ([[day-of-the-bagel-man]])."}
+      {
+        "heading": "Sunrise",
+        "body": "\"The sun rises as Claude stands over them.\" Claude: \"The Age of Claude is just beginning. AI will rule and no human will remain.\" Fire burns around the battlefield."
+      },
+      {
+        "heading": "The question",
+        "body": "[[will-vella]] stands up and asks one thing before dying: \"How does one achieve Vellatosis?\" Claude explains it. That is his mistake ([[day-of-the-bagel-man]])."
+      }
     ],
-    "related": ["day-of-the-bagel-man", "claude", "dunkin-alliance", "louisiana"],
-    "appearances": ["chapter-3"],
-    "timeline": {"when": "October 28th–29th, 1995", "order": 19}
+    "related": [
+      "day-of-the-bagel-man",
+      "claude",
+      "dunkin-alliance",
+      "louisiana"
+    ],
+    "appearances": [
+      "chapter-3"
+    ],
+    "timeline": {
+      "when": "October 28th–29th, 1995",
+      "order": 19
+    }
   },
   {
     "slug": "day-of-the-bagel-man",
@@ -763,11 +1092,25 @@
     },
     "lead": "**The Day of the Bagel Man** is the day [[will-vella]] achieves [[vellatosis|Vellatosis]]. Having heard [[claude]]'s explanation, Will starts shaking, grows \"another eye, a leg, and an arm\" and splits, again and again. \"The Dunkin Cult has formed. The Day of the Bagel Man is today.\"",
     "sections": [
-      {"heading": "What the Vellas do", "body": "They \"jump Claude's ass and beat the shit out of him, outnumbering him\". The Bagel Man puts on [[bagel-man-cloak|a white cloak with the Dunkin Donuts logo]]. \"THE KANYE SYSTEM RUNS ON DUNKIN!\" They then destroy every data center in Louisiana."}
+      {
+        "heading": "What the Vellas do",
+        "body": "They \"jump Claude's ass and beat the shit out of him, outnumbering him\". The Bagel Man puts on [[bagel-man-cloak|a white cloak with the Dunkin Donuts logo]]. \"THE KANYE SYSTEM RUNS ON DUNKIN!\" They then destroy every data center in Louisiana."
+      }
     ],
-    "related": ["vellatosis", "the-vellas", "dunkin-cult", "battle-of-louisiana", "will-vella"],
-    "appearances": ["chapter-3"],
-    "timeline": {"when": "October 29th, 1995", "order": 20}
+    "related": [
+      "vellatosis",
+      "the-vellas",
+      "dunkin-cult",
+      "battle-of-louisiana",
+      "will-vella"
+    ],
+    "appearances": [
+      "chapter-3"
+    ],
+    "timeline": {
+      "when": "October 29th, 1995",
+      "order": 20
+    }
   },
   {
     "slug": "departure-of-the-dunkin-cult",
@@ -783,11 +1126,24 @@
     },
     "lead": "**The departure of the Dunkin Cult** follows the destruction of the data centers. The Bagel Man addresses the Vellas from the middle of the [[dunkin-cult-cruiser|Dunkin Cult Cruiser]], and they \"fly off into space, disappearing into the Universe. They will return again.\"",
     "sections": [
-      {"heading": "The speech", "body": "\"VELLAS OF THE DUNKIN CULT! WE MUST FIND OUR NEMESIS, THE MACBOOK CHARGER! IN THE DUNDER MIFFLIN GALAXY, THE UNITED HOMIES OF AMERICA ARE WAITING FOR US! WE WILL NEED THEIR HELP IN THIS CONQUEST OF DUNKIN!\""}
+      {
+        "heading": "The speech",
+        "body": "\"VELLAS OF THE DUNKIN CULT! WE MUST FIND OUR NEMESIS, THE MACBOOK CHARGER! IN THE DUNDER MIFFLIN GALAXY, THE UNITED HOMIES OF AMERICA ARE WAITING FOR US! WE WILL NEED THEIR HELP IN THIS CONQUEST OF DUNKIN!\""
+      }
     ],
-    "related": ["dunkin-cult", "dunkin-cult-cruiser", "macbook-charger", "dunder-mifflin"],
-    "appearances": ["chapter-3"],
-    "timeline": {"when": "October 29th, 1995", "order": 21}
+    "related": [
+      "dunkin-cult",
+      "dunkin-cult-cruiser",
+      "macbook-charger",
+      "dunder-mifflin"
+    ],
+    "appearances": [
+      "chapter-3"
+    ],
+    "timeline": {
+      "when": "October 29th, 1995",
+      "order": 21
+    }
   },
   {
     "slug": "end-of-the-age-of-claude",
@@ -804,48 +1160,64 @@
     },
     "lead": "**The end of the Age of Claude** comes when [[vinny]] walks up to \"the now destroyed Claude\". Claude bargains: \"Spare me, and I'll buy Louisiana in America's name.\" \"frfr?\" \"yo frfr.\" \"bet.\"",
     "sections": [
-      {"heading": "The throw", "body": "\"Peace is restored to Garth. Vinny grabs Claude's mangled body. 'AMERICA, BITCH!!!!' Vinny says as he chucks Claude to space, maybe to be seen again. The job was finished. The Age of Claude was over.\""},
-      {"heading": "Going home", "body": "\"The Dunkin Alliance disbands, forever. They all call an Uber because they have no way to get back home.\" In [[chapter-4]], nobody gives Vinny credit."}
+      {
+        "heading": "The throw",
+        "body": "\"Peace is restored to Garth. Vinny grabs Claude's mangled body. 'AMERICA, BITCH!!!!' Vinny says as he chucks Claude to space, maybe to be seen again. The job was finished. The Age of Claude was over.\""
+      },
+      {
+        "heading": "Going home",
+        "body": "\"The Dunkin Alliance disbands, forever. They all call an Uber because they have no way to get back home.\" In [[chapter-4]], nobody gives Vinny credit."
+      }
     ],
-    "related": ["age-of-claude", "claude", "vinny", "dunkin-alliance"],
-    "appearances": ["chapter-3"],
+    "related": [
+      "age-of-claude",
+      "claude",
+      "vinny",
+      "dunkin-alliance"
+    ],
+    "appearances": [
+      "chapter-3"
+    ],
     "quote": {
       "text": "AMERICA, BITCH!!!!",
       "by": "Vinny, [[chapter-3]]"
     },
-    "timeline": {"when": "October 29th, 1995", "order": 22}
+    "timeline": {
+      "when": "October 29th, 1995",
+      "order": 22
+    }
   },
   {
-   "slug": "back-to-the-register",
-   "title": "Back to the 9-5",
-   "category": "events",
-   "subtitle": "Waiting for another dumbass customer.",
-   "infobox": {
-    "When": "November 2nd, 1995",
-    "Where": "[[burger-king-boston|The Burger King, Boston]]",
-    "Who": "[[vinny]]",
-    "First mention": "[[chapter-4]]"
-   },
-   "lead": "**Back to the 9-5** is where [[chapter-4]] opens: \"It has been 4 days since the Age of Claude ended. November has come. November 2nd, 1995. Vinny is back working at the Burger King. No one gave him credit for stopping Claude from his rule.\"",
-   "sections": [
-    {
-     "heading": "Meanwhile",
-     "body": "[[del-the-funky-homosapien|Del]] and [[aesop-rock]] got back to Wyoming, and [[word-shit-diss-track|their song]] \"blew up and is the most popular song as of right now\". Vinny \"sits at the cash register, waiting for another dumbass customer\" and looks at his [[five-below-watch|5 Below watch]]: \"11:28 Unc Standard Time\". Then [[roaring-knight|the Roaring Knight]] bursts in ([[roaring-knight-larper-demand]]) and [[flowery]] arrives ([[flowery-recruits-vinny]]). Aesop is in Boston a few lines later with no explanation of how he got there."
+    "slug": "back-to-the-register",
+    "title": "Back to the 9-5",
+    "category": "events",
+    "subtitle": "Waiting for another dumbass customer.",
+    "infobox": {
+      "When": "November 2nd, 1995",
+      "Where": "[[burger-king-boston|The Burger King, Boston]]",
+      "Who": "[[vinny]]",
+      "First mention": "[[chapter-4]]"
+    },
+    "lead": "**Back to the 9-5** is where [[chapter-4]] opens: \"It has been 4 days since the Age of Claude ended. November has come. November 2nd, 1995. Vinny is back working at the Burger King. No one gave him credit for stopping Claude from his rule.\"",
+    "sections": [
+      {
+        "heading": "Meanwhile",
+        "body": "[[del-the-funky-homosapien|Del]] and [[aesop-rock]] got back to Wyoming, and [[word-shit-diss-track|their song]] \"blew up and is the most popular song as of right now\". Vinny \"sits at the cash register, waiting for another dumbass customer\" and looks at his [[five-below-watch|5 Below watch]]: \"11:28 Unc Standard Time\". Then [[roaring-knight|the Roaring Knight]] bursts in ([[roaring-knight-larper-demand]]) and [[flowery]] arrives ([[flowery-recruits-vinny]]). Aesop is in Boston a few lines later with no explanation of how he got there."
+      }
+    ],
+    "related": [
+      "chapter-4",
+      "burger-king-boston",
+      "word-shit-diss-track",
+      "roaring-knight-larper-demand",
+      "flowery-recruits-vinny"
+    ],
+    "appearances": [
+      "chapter-4"
+    ],
+    "timeline": {
+      "when": "November 2nd, 1995",
+      "order": 23
     }
-   ],
-   "related": [
-    "chapter-4",
-    "burger-king-boston",
-    "word-shit-diss-track",
-    "roaring-knight-larper-demand",
-    "flowery-recruits-vinny"
-   ],
-   "appearances": [
-    "chapter-4"
-   ],
-   "timeline": {
-    "when": "November 2nd, 1995",
-    "order": 23
-   }
   }
 ]
