@@ -106,10 +106,16 @@ BOX = [[['', 'CHIPS AHOYETH, LANDF*****S!!!!!']],
        [['', 'New side-quest unlocked.']],
        [['', 'What the fuck happened here?']],
        [['', 'ma-ma-ma-ma-ma-ma-ma-ma-ma.']],
-       [['', 'WELCOME FOLKS TO LEFT RIGHT DEBATE NIGHT!!!']]]
-WHO = ['gaster'] * 5 + ['flowery'] * 7 + ['tenna']     # whose face is in each box
+       [['', 'WELCOME FOLKS TO LEFT RIGHT DEBATE NIGHT!!!']],
+       [['', 'LOOKS LIKE WE GOT OURSELVES A DEBATE NIGHT FIGHT!!!!']],
+       [['', 'Tight.']],
+       [['', 'It is '], ['bx-b', 'The Very Violent and Vivid Prophecy'], ['', '.']],
+       [['', 'LMAO YOU THOUGHT.']]]
+WHO = ['gaster'] * 5 + ['flowery'] * 7 + ['tenna'] * 2 + ['flowery'] * 2 + ['gaster']     # whose face is in each box
 PICS = [('story-island.jpg', 'An island with a small building on top of a hill.', 960, 540),
-        ('story-man-ray.jpg', 'Man Ray, arms raised, floating in a beam of green light.', 474, 359)]
+        ('story-man-ray.jpg', 'Man Ray, arms raised, floating in a beam of green light.', 474, 359),
+        ('story-shaq-poster.jpg', 'A Man Ray Empire recruiting poster: "Join the Man Ray Empire. Help him ball. Shaq wants you to join", with 99.9 Hawk and 1010 WINS logos.', 680, 816),
+        ('story-hat-trick.jpg', 'A bright banner reading "Flowery\'s Hat Trick Game 4-3?????", with three cheering fans.', 1024, 576)]
 story = {'title': 'The Epic of Vinny', 'chapters': []}
 SLUG = {'?': 'chapter-prologue'}
 ch, nbox, npic = None, 0, 0
@@ -143,7 +149,19 @@ def split_runs(runs, marker):
         else: (b if done else a).append([k, t])
     return (a, b) if done and a else None
 for c in story['chapters']:
-    for marker in ['Bucee, the master of Oil-Bending', 'Kilroy, a WWII Veteran', 'Buc-ee’s HQ is the home of']:
+    for i in range(len(c['blocks']) - 1):                # Tyler's "[1]" footnote mark drops below its line and splits his talk in two
+        b = c['blocks'][i]
+        if b['k'] == 'p' and b['text'].endswith(' [1]') and c['blocks'][i + 1]['k'] == 'p':
+            b['runs'][-1][1] = b['runs'][-1][1][:-4]
+            nxt = c['blocks'].pop(i + 1)['runs']
+            for r in nxt: r[1] = r[1].replace('2 Liters. ', '2 Liters.[1] ', 1)
+            b['runs'] += [['', ' ']] + nxt
+            break
+    for i, b in enumerate(c['blocks']):                  # the hockey roster: "(Referees)" lands on the line before it
+        if b['k'] == 'p' and b['text'] == '-Flowery (Referees)':
+            c['blocks'][i:i + 1] = [{'k': 'p', 'text': '-Flowery', 'runs': [['', '-Flowery']]}, {'k': 'p', 'text': '(Referees)', 'runs': [['', '(Referees)']]}]
+            break
+    for marker in ['Bucee, the master of Oil-Bending', 'Kilroy, a WWII Veteran', 'Buc-ee’s HQ is the home of', 'The audience cheers louder.']:
         for i, b in enumerate(c['blocks']):
             if b['k'] == 'p' and marker in b['text'] and not b['text'].startswith(marker):
                 r = split_runs(b['runs'], marker)
@@ -153,6 +171,7 @@ for c in story['chapters']:
     for b in c['blocks']:
         if b['k'] == 'p':
             for r in b['runs']: r[1] = r[1].replace('C opium', 'Copium')
+            if b['runs']: b['runs'][-1][1] = b['runs'][-1][1].rstrip()
             b['text'] = ''.join(t for _, t in b['runs'])
 assert nbox == len(BOX) and npic == len(PICS), ('boxes', nbox, len(BOX), 'pictures', npic, len(PICS))
 json.dump(story, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

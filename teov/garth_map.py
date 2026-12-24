@@ -130,6 +130,7 @@ def lead(a, b, fill=INK):
 
 boston, wyo, austin, lou, lsj = p(-71.06, 42.36), p(-107.55, 43.0), p(-97.74, 30.27), p(-92.2, 31.1), p(-64.83, 18.30)
 r66 = p(-101.83, 35.22)
+nyc = p(-74.0, 40.71)
 
 # the Little Saint James Sea (the sea beside the Virgin Islands): a dashed region
 cx, cy, rx, ry = lsj[0] - 30, lsj[1] - 22, 150, 78
@@ -164,17 +165,21 @@ lead(lou, (lou[0] + 60, lou[1] + 190), fill=ON_SEA)
 label((lou[0] - 60, lou[1] + 196), [("Louisiana", True), ("Louisiana is a Data Center.", False), ("Briefly French. The Age of", False), ("Claude ends here.", False)], fill=ON_SEA, sfill=SEA_STROKE)
 stop(lou, 6)
 
+lead(nyc, (1640, 600), fill=ON_SEA)
+label((1650, 582), [("New York City", True), ("Garth nearly crashes into Earth.", False), ("Claude fights ChatGPT. Gaster's", False), ("crew stops Kanye's bomb.", False), ("MF DOOM escapes.", False)], fill=ON_SEA, sfill=SEA_STROKE)
+stop(nyc, 8)
+
 # title + notes
 d.rectangle((26, H - 236, 800, H - 24), fill=PAPER, outline=INK, width=3)
 d.rectangle((26, H - 236, 800, H - 228), fill=ACCENT)
 text((46, H - 218), "The Epic of Vinny: Garth", 30, stroke=0)
 for i, s in enumerate([
-    "July 4th to November 2nd, 1995. The numbers follow Vinny's route.",
+    "July 4th to November 28th, 1995. The numbers follow Vinny's route.",
     "The story never describes Garth's geography. This map assumes",
     "Garth's United States has the same shape as the real one, and",
     "that Route 66 runs where the real one does. The places the team",
     "visits between Route 66 and Louisiana are not named.",
-    "Borders: Natural Earth (public domain).",
+    "Israel, the last stop so far, is off the map. Borders: Natural Earth.",
 ]):
     text((46, H - 174 + i * 24), s, 17, face=REG, stroke=0)
 img.save(out)
